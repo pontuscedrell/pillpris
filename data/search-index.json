@@ -10809,22 +10809,6 @@
   },
   {
     "id": "112138",
-    "size_id": "T18",
-    "sub": "Entakapon",
-    "form": "Tablett",
-    "str": "200 mg",
-    "size": "30 st",
-    "names": [
-      "Comtess®"
-    ],
-    "vnr": [
-      "432229"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "112138",
     "size_id": "T23",
     "sub": "Entakapon",
     "form": "Tablett",
@@ -10832,16 +10816,11 @@
     "size": "100 st",
     "names": [
       "Comtan",
-      "Comtess®",
-      "Entacapone Orion",
       "Entacapone Teva",
       "Entacapone Viatris"
     ],
     "vnr": [
-      "143507",
       "152798",
-      "433250",
-      "445550",
       "469906",
       "70980",
       "98198"
