@@ -8096,6 +8096,48 @@
     "packagingMap": {}
   },
   {
+    "id": "112201",
+    "size_id": "T18",
+    "sub": "Desloratadin",
+    "form": "Munsönderfallande tablett",
+    "str": "2,5 mg",
+    "size": "30 st",
+    "names": [
+      "Caredin",
+      "Deslofox",
+      "Desloratadin Ebb",
+      "Desloratadin Orion"
+    ],
+    "vnr": [
+      "392419",
+      "425204",
+      "458775",
+      "510494"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "112201",
+    "size_id": "T23",
+    "sub": "Desloratadin",
+    "form": "Munsönderfallande tablett",
+    "str": "2,5 mg",
+    "size": "100 st",
+    "names": [
+      "Caredin",
+      "Desloratadin Ebb",
+      "Desloratadin Orion"
+    ],
+    "vnr": [
+      "152345",
+      "36553",
+      "511539"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "112202",
     "size_id": "T18",
     "sub": "Desloratadin",
@@ -16881,6 +16923,54 @@
       "196443",
       "402472",
       "441679"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "113408",
+    "size_id": "G30",
+    "sub": "Ivermektin",
+    "form": "Kräm",
+    "str": "10 mg/g",
+    "size": "30 g",
+    "names": [
+      "Soolantra"
+    ],
+    "vnr": [
+      "119528"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "113408",
+    "size_id": "G45",
+    "sub": "Ivermektin",
+    "form": "Kräm",
+    "str": "10 mg/g",
+    "size": "45 g",
+    "names": [
+      "Ivermectin Newbury"
+    ],
+    "vnr": [
+      "449806"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "113408",
+    "size_id": "G60",
+    "sub": "Ivermektin",
+    "form": "Kräm",
+    "str": "10 mg/g",
+    "size": "60 g",
+    "names": [
+      "Soolantra"
+    ],
+    "vnr": [
+      "58790"
     ],
     "packaging": [],
     "packagingMap": {}

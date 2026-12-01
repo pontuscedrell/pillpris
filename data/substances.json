@@ -1220,6 +1220,11 @@
                 ]
             },
             "Munsönderfallande tablett": {
+                "2,5 mg": [
+                    "30",
+                    "90",
+                    "100"
+                ],
                 "5 mg": [
                     "30",
                     "60",
@@ -6518,6 +6523,15 @@
             "Nässpray, suspension": {
                 "27,5 mikrogram/spray": [
                     "120"
+                ]
+            }
+        },
+        "Ivermektin": {
+            "Kräm": {
+                "10 mg/g": [
+                    "30",
+                    "45",
+                    "60"
                 ]
             }
         },
