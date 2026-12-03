@@ -23217,6 +23217,56 @@
     "packagingMap": {}
   },
   {
+    "id": "117170",
+    "size_id": "T18",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "2 mg (Grupp C)",
+    "size": "30 st",
+    "names": [
+      "Aritonin"
+    ],
+    "vnr": [
+      "158955"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "117170",
+    "size_id": "T20",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "2 mg (Grupp C)",
+    "size": "50 st",
+    "names": [
+      "Aritonin"
+    ],
+    "vnr": [
+      "407654"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "117170",
+    "size_id": "T23",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "2 mg (Grupp C)",
+    "size": "100 st",
+    "names": [
+      "Aritonin",
+      "Ninotira"
+    ],
+    "vnr": [
+      "411443",
+      "441496"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "117169",
     "size_id": "T18",
     "sub": "Melatonin",
@@ -23252,6 +23302,56 @@
       "388698",
       "390529",
       "508779"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "116459",
+    "size_id": "T18",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "3 mg (Grupp C)",
+    "size": "30 st",
+    "names": [
+      "Aritonin"
+    ],
+    "vnr": [
+      "457558"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "116459",
+    "size_id": "T20",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "3 mg (Grupp C)",
+    "size": "50 st",
+    "names": [
+      "Aritonin"
+    ],
+    "vnr": [
+      "498192"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "116459",
+    "size_id": "T23",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "3 mg (Grupp C)",
+    "size": "100 st",
+    "names": [
+      "Aritonin",
+      "Ninotira"
+    ],
+    "vnr": [
+      "171138",
+      "392256"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -23295,6 +23395,24 @@
     "packagingMap": {}
   },
   {
+    "id": "117174",
+    "size_id": "T23",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "4 mg (Grupp C)",
+    "size": "100 st",
+    "names": [
+      "Aritonin",
+      "Ninotira"
+    ],
+    "vnr": [
+      "450594",
+      "570327"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "117168",
     "size_id": "T18",
     "sub": "Melatonin",
@@ -23328,6 +23446,24 @@
       "529286",
       "542681",
       "576721"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "117172",
+    "size_id": "T23",
+    "sub": "Melatonin",
+    "form": "Tablett",
+    "str": "5 mg (Grupp C)",
+    "size": "100 st",
+    "names": [
+      "Aritonin",
+      "Ninotira"
+    ],
+    "vnr": [
+      "498176",
+      "548247"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -30352,9 +30488,9 @@
       "Pantoprazol Viatris"
     ],
     "vnr": [
+      "100241",
       "184742",
-      "36267",
-      "424089"
+      "36267"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -35377,9 +35513,9 @@
     ],
     "vnr": [
       "139680",
+      "165772",
       "186735",
-      "397588",
-      "414076"
+      "397588"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -35441,10 +35577,10 @@
       "Rizatriptan STADA"
     ],
     "vnr": [
+      "134901",
       "396051",
       "414879",
       "572901",
-      "573179",
       "80725"
     ],
     "packaging": [],
@@ -40619,9 +40755,9 @@
     "vnr": [
       "152653",
       "175612",
-      "32930",
       "35999",
       "376595",
+      "408814",
       "529448",
       "553668",
       "79484"
@@ -40644,11 +40780,11 @@
       "Valaciklovir Ebb"
     ],
     "vnr": [
-      "142533",
       "180462",
       "425787",
       "533645",
       "569074",
+      "575341",
       "58659"
     ],
     "packaging": [],
@@ -40674,8 +40810,8 @@
       "129472",
       "152664",
       "184598",
-      "385469",
       "426607",
+      "439054",
       "552902",
       "69582",
       "73149"
@@ -40707,7 +40843,7 @@
       "377333",
       "433635",
       "546427",
-      "575091",
+      "63962",
       "76882"
     ],
     "packaging": [],
@@ -40731,8 +40867,8 @@
     "vnr": [
       "135667",
       "152687",
-      "155254",
       "156936",
+      "158176",
       "497242",
       "58671",
       "73172"
