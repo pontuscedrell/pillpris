@@ -2338,25 +2338,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Allopurinol Sandoz",
-        "Varunummer":585747,
-        "Styrka":"100 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Allopurinol",
-        "Beredningsform":"Tablett",
-        "Storlek":105.0,
-        "Apotekens inköpspris":41.46,
-        "Försäljningspris":98.81,
-        "Inköpspris per minsta enhet":0.39,
-        "Försäljningspris per minsta enhet":0.94,
-        "NPL ID":20150602000015,
-        "NPL pack ID":20150916100203,
-        "Ursprung":"Generics",
-        "Företag":"Sandoz A\/S",
-        "Utbytesgrupps ID":112542
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Allopurinol Orifarm",
         "Varunummer":127319,
         "Styrka":"100 mg",
@@ -2375,7 +2356,7 @@
         "Utbytesgrupps ID":112542
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Allopurinol Orion",
         "Varunummer":596699,
         "Styrka":"100 mg",
@@ -2429,6 +2410,25 @@
         "NPL pack ID":20171020100262,
         "Ursprung":"Generics",
         "Företag":"Accord Healthcare AB",
+        "Utbytesgrupps ID":112542
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Allopurinol Sandoz",
+        "Varunummer":585747,
+        "Styrka":"100 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Allopurinol",
+        "Beredningsform":"Tablett",
+        "Storlek":105.0,
+        "Apotekens inköpspris":41.46,
+        "Försäljningspris":98.81,
+        "Inköpspris per minsta enhet":0.39,
+        "Försäljningspris per minsta enhet":0.94,
+        "NPL ID":20150602000015,
+        "NPL pack ID":20150916100203,
+        "Ursprung":"Generics",
+        "Företag":"Sandoz A\/S",
         "Utbytesgrupps ID":112542
     },
     {
@@ -2508,7 +2508,7 @@
         "Utbytesgrupps ID":112542
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Allopurinol Sandoz",
         "Varunummer":548398,
         "Styrka":"300 mg",
@@ -75370,6 +75370,44 @@
         "NPL pack ID":20111026100040,
         "Ursprung":"Original",
         "Företag":"Laboratoires Théa",
+        "Utbytesgrupps ID":112271
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Monoprost",
+        "Varunummer":497060,
+        "Styrka":"50 mikrogram\/ml",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Latanoprost",
+        "Beredningsform":"Ögondroppar, endosbehållare",
+        "Storlek":90.0,
+        "Apotekens inköpspris":377.1,
+        "Försäljningspris":447.78,
+        "Inköpspris per minsta enhet":4.19,
+        "Försäljningspris per minsta enhet":4.98,
+        "NPL ID":20260526000036,
+        "NPL pack ID":20261103100057,
+        "Ursprung":"ParallelImport",
+        "Företag":"Abacus Medicine A\/S",
+        "Utbytesgrupps ID":112271
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Monoprost",
+        "Varunummer":497060,
+        "Styrka":"50 mikrogram\/ml",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Latanoprost",
+        "Beredningsform":"Ögondroppar, endosbehållare",
+        "Storlek":90.0,
+        "Apotekens inköpspris":377.1,
+        "Försäljningspris":447.78,
+        "Inköpspris per minsta enhet":4.19,
+        "Försäljningspris per minsta enhet":4.98,
+        "NPL ID":20260504000171,
+        "NPL pack ID":20261104100216,
+        "Ursprung":"ParallelImport",
+        "Företag":"Abacus Medicine A\/S",
         "Utbytesgrupps ID":112271
     },
     {
@@ -148728,7 +148766,7 @@
         "NPL ID":20081003000154,
         "NPL pack ID":20090211100044,
         "Ursprung":"Generics",
-        "Företag":"Aristo Pharma GmbH",
+        "Företag":"Oresund  Pharma ApS",
         "Utbytesgrupps ID":111548
     },
     {
@@ -148880,7 +148918,7 @@
         "NPL ID":20081003000154,
         "NPL pack ID":20090211100051,
         "Ursprung":"Generics",
-        "Företag":"Aristo Pharma GmbH",
+        "Företag":"Oresund  Pharma ApS",
         "Utbytesgrupps ID":111548
     },
     {
@@ -149032,7 +149070,7 @@
         "NPL ID":20081003000154,
         "NPL pack ID":20090211100075,
         "Ursprung":"Generics",
-        "Företag":"Aristo Pharma GmbH",
+        "Företag":"Oresund  Pharma ApS",
         "Utbytesgrupps ID":111548
     },
     {
@@ -149165,7 +149203,7 @@
         "NPL ID":20081003000154,
         "NPL pack ID":20090211100082,
         "Ursprung":"Generics",
-        "Företag":"Aristo Pharma GmbH",
+        "Företag":"Oresund  Pharma ApS",
         "Utbytesgrupps ID":111548
     },
     {
@@ -149374,7 +149412,7 @@
         "NPL ID":20081003000154,
         "NPL pack ID":20090211100105,
         "Ursprung":"Generics",
-        "Företag":"Aristo Pharma GmbH",
+        "Företag":"Oresund  Pharma ApS",
         "Utbytesgrupps ID":111548
     },
     {
