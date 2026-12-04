@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:42:53.876714+00:00",
+  "generatedAt": "2026-12-04T19:35:12.322807+00:00",
   "months": [
     2612,
     2611,
@@ -678489,10 +678489,6 @@
           "packaging": "Burk",
           "shortages": [],
           "history": {
-            "2612": {
-              "status": "PV",
-              "price": 87.44
-            },
             "2611": {
               "status": "R2",
               "price": 182.54
@@ -678628,6 +678624,20 @@
             "2401": {
               "status": "R1",
               "price": 229.04
+            }
+          }
+        },
+        {
+          "vnr": "599106",
+          "name": "Methylphenidate Sandoz",
+          "company": "Sandoz A/S",
+          "origin": "Generics",
+          "packaging": "",
+          "shortages": [],
+          "history": {
+            "2612": {
+              "status": "PV",
+              "price": 87.44
             }
           }
         },
@@ -679415,7 +679425,7 @@
           "shortages": [],
           "history": {
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 558.01
             },
             "2611": {
