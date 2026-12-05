@@ -30647,25 +30647,6 @@
         "Utbytesgrupps ID":112201
     },
     {
-        "Status":"PV",
-        "Produktnamn":"Deslofox",
-        "Varunummer":392419,
-        "Styrka":"2,5 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Desloratadin",
-        "Beredningsform":"Munsönderfallande tablett",
-        "Storlek":30.0,
-        "Apotekens inköpspris":83.71,
-        "Försäljningspris":131.89,
-        "Inköpspris per minsta enhet":2.79,
-        "Försäljningspris per minsta enhet":4.4,
-        "NPL ID":20240422000040,
-        "NPL pack ID":20240821100273,
-        "Ursprung":"ParallelImport",
-        "Företag":"Orifarm AB",
-        "Utbytesgrupps ID":112201
-    },
-    {
         "Status":"R1",
         "Produktnamn":"Desloratadin Orion",
         "Varunummer":510494,
@@ -30682,6 +30663,25 @@
         "NPL pack ID":20241021100926,
         "Ursprung":"Generics",
         "Företag":"Orion Pharma AB",
+        "Utbytesgrupps ID":112201
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Deslofox",
+        "Varunummer":392419,
+        "Styrka":"2,5 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Desloratadin",
+        "Beredningsform":"Munsönderfallande tablett",
+        "Storlek":30.0,
+        "Apotekens inköpspris":83.71,
+        "Försäljningspris":131.89,
+        "Inköpspris per minsta enhet":2.79,
+        "Försäljningspris per minsta enhet":4.4,
+        "NPL ID":20240422000040,
+        "NPL pack ID":20240821100273,
+        "Ursprung":"ParallelImport",
+        "Företag":"Orifarm AB",
         "Utbytesgrupps ID":112201
     },
     {

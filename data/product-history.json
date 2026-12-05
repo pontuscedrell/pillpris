@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:35:12.322807+00:00",
+  "generatedAt": "2026-12-05T13:59:13.089651+00:00",
   "months": [
     2612,
     2611,
@@ -20250,7 +20250,7 @@
               "start_text": "2026-10-21",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Allopurinol Teva, Allopurinol Accord, Allopurinol Sandoz, Allopurinol Orion, Allopurinol Nordic Drugs.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAllopurinol Sandoz - Burk, 105 tabletter\nAllopurinol Accord - Blister, 100 tabletter\nAllopurinol Orion - Blister, 100 tabletter\nAllopurinol Teva - Blister, 100 tabletter (Pågående restsituation)\nAllopurinol Nordic Drugs - Blister, 100 x 1 tablett (endos)",
+              "alternatives_info": "Utbytbara läkemedel: Allopurinol Teva, Allopurinol Accord, Allopurinol Sandoz, Allopurinol Orion, Allopurinol Nordic Drugs.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAllopurinol Sandoz - Burk, 105 tabletter\nAllopurinol Accord - Blister, 100 tabletter\nAllopurinol Orion - Blister, 100 tabletter\nAllopurinol Teva - Blister, 100 tabletter\nAllopurinol Nordic Drugs - Blister, 100 x 1 tablett (endos)",
               "updated_at": "2026-10-20"
             }
           ],
@@ -20703,19 +20703,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-15",
-              "end_date": "2027-01-10",
-              "start_text": "2026-11-15",
-              "end_text": "2027-01-10 (Prognos)",
-              "reason": "Oväntat stor efterfrågan på läkemedlet",
-              "alternatives_info": "Utbytbara läkemedel: Allopurinol Sandoz, Allopurinol Accord, Allopurinol Orion, Allopurinol Nordic Drugs.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAllopurinol Sandoz - Burk, 105 tabletter\nAllopurinol Accord - Blister, 100 tabletter\nAllopurinol Orion - Blister, 100 tabletter\nAllopurinol Nordic Drugs - Blister, 100 x 1 tablett (endos)\n\nAlternativ styrka: 100 mg",
-              "updated_at": "2026-10-30"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2612": {
               "status": "NEJ",
@@ -85875,7 +85863,7 @@
               "start_text": "2025-03-28",
               "end_text": "2027-01-08 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Atorvastatin Teva B.V., Atorvastatin Krka (parallellimporterat av Ebb Medical AB), Atorvastatin Viatris, Atorvastatin Oresund Pharma, Atorbir, Atorvastatin Accord, Atorvastatin Amarox, Atorvastatin Xiromed, Atorvastatin Krka, Atorvastatin SUN, Lipitor, Lipistad.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtorvastatin Xiromed - Burk, 105 tabletter\nAtorvastatin Oresund Pharma - Burk, 100 tabletter\nAtorvastatin Teva B.V. - Blister, 105 tabletter (Al)\nAtorvastatin Krka - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nLipitor - Blister, 100 tabletter\nAtorvastatin Krka - Blister, 100 tabletter\nAtorbir - Burk, 100 tabletter\nAtorvastatin SUN - Blister, 100 tabletter\nAtorvastatin Viatris - Blister, 100 tabletter (Al) (Pågående restsituation)\nLipistad - Blister, 100 tabletter\nAtorvastatin Accord - Blister, 100 tabletter\nAtorvastatin Xiromed - Blister, 98 tabletter (Al)\nAtorvastatin Amarox - Blister, 100 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Atorvastatin Teva B.V., Atorvastatin Krka (parallellimporterat av Ebb Medical AB), Atorvastatin Viatris, Atorvastatin Oresund Pharma, Atorbir, Atorvastatin Accord, Atorvastatin Amarox, Atorvastatin Xiromed, Atorvastatin Krka, Atorvastatin SUN, Lipitor, Lipistad.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtorvastatin Xiromed - Burk, 105 tabletter\nAtorvastatin Oresund Pharma - Burk, 100 tabletter\nAtorvastatin Teva B.V. - Blister, 105 tabletter (Al)\nAtorvastatin Krka - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nLipitor - Blister, 100 tabletter\nAtorvastatin Krka - Blister, 100 tabletter\nAtorbir - Burk, 100 tabletter\nAtorvastatin SUN - Blister, 100 tabletter\nAtorvastatin Viatris - Blister, 100 tabletter (Al)\nLipistad - Blister, 100 tabletter\nAtorvastatin Accord - Blister, 100 tabletter\nAtorvastatin Xiromed - Blister, 98 tabletter (Al)\nAtorvastatin Amarox - Blister, 100 tabletter",
               "updated_at": "2025-11-24"
             }
           ],
@@ -223745,7 +223733,7 @@
           "shortages": [],
           "history": {
             "2612": {
-              "status": "PV",
+              "status": "R2",
               "price": 131.89
             }
           }
@@ -276811,19 +276799,7 @@
           "company": "Pensa Pharma AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-11-19)",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-01-01",
-              "end_date": "2026-12-31",
-              "start_text": "2026-01-01",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Osäkerhet om läkemedlet kommer säljas framöver",
-              "alternatives_info": "Avregistreringsdatum: 2026-11-19\n\nInte utbytbart",
-              "updated_at": "2026-04-25"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2610": {
               "status": "NEJ",
@@ -520265,19 +520241,7 @@
           "company": "SanoSwiss UAB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-11-24)",
-              "shortage_type": "Restsituation",
-              "start_date": "2022-01-28",
-              "end_date": "2027-12-31",
-              "start_text": "2022-01-28",
-              "end_text": "2027-12-31 (Prognos)",
-              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Avregistreringsdatum: 2026-11-24\n\nInte utbytbart",
-              "updated_at": "2026-01-07"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2610": {
               "status": "NEJ",
@@ -521829,19 +521793,7 @@
           "company": "SanoSwiss UAB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-11-24)",
-              "shortage_type": "Restsituation",
-              "start_date": "2025-09-01",
-              "end_date": "2026-12-31",
-              "start_text": "2025-09-01",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Ändring eller hinder i produktionsprocessen",
-              "alternatives_info": "Avregistreringsdatum: 2026-11-24\n\nInte utbytbart\n\nLicens: Förskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
-              "updated_at": "Ingen ändring sedan 2025-11-13"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2610": {
               "status": "NEJ",
@@ -610500,12 +610452,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-11-02",
-              "end_date": "2026-12-08",
+              "end_date": "2026-12-15",
               "start_text": "2026-11-02",
-              "end_text": "2026-12-08 (Prognos)",
+              "end_text": "2026-12-15 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Loperamide Grindeks, Loperamid ABECE, Loperamid Punkt, Loperamid Viatris, Loperamid Apofri, Loperamid Brown, Imolopera, Loperamide Medical Valley, Dimor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nLoperamide Medical Valley - Burk, 105 tabletter\nLoperamid Brown - Blister, 100 kapslar, Alu-PVC/Aclar (Pågående restsituation)\nImolopera - Blister, 100 tabletter\nDimor - Blister, 100 x 1 tabletter (endos)\n\nAlternativ förpackning: Imodium - Blister, 16 tabletter",
-              "updated_at": "2026-11-30"
+              "updated_at": "2026-12-04"
             }
           ],
           "history": {
@@ -620519,7 +620471,7 @@
               "start_text": "2027-05-31 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Losartan Krka, Losartan Medical Valley, Losartan STADA, Losartan Viatris, Cozaar, Losartan Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nLosartan STADA - Blister, 100 tabletter\nLosartan Medical Valley - Burk, 105 tabletter\nLosartan Sandoz - Blister, 104 tabletter\nLosartan Krka - Blister, 98 tabletter\nLosartan Medical Valley - Blister, 100 tabletter\nCozaar - Blister, 98 tabletter\nLosartan Viatris - Blister, 98 tabletter\nLosartan Sandoz - Blister, 100 tabletter\n\nAlternativ förpackning: Losartan Teva - Burk, 250 tabletter (dosdispensering)",
+              "alternatives_info": "Utbytbara läkemedel: Losartan Krka, Losartan Medical Valley, Losartan STADA, Losartan Viatris, Cozaar, Losartan Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCozaar - Blister, 98 tabletter\nLosartan Medical Valley - Blister, 100 tabletter\nLosartan Viatris - Blister, 98 tabletter\nLosartan Sandoz - Blister, 100 tabletter\nLosartan Krka - Blister, 98 tabletter\nLosartan Sandoz - Blister, 104 tabletter\nLosartan Teva - Blister, 105 tabletter\nLosartan STADA - Blister, 100 tabletter\nLosartan Medical Valley - Burk, 105 tabletter\n\nAlternativ förpackning: Losartan Teva - Burk, 250 tabletter (dosdispensering)\nLosartan Teva - Blister, 105 tabletter",
               "updated_at": "2026-04-08"
             }
           ],
@@ -947643,19 +947595,7 @@
           "company": "Bayer AB",
           "origin": "Original",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-01",
-              "end_date": "2027-02-26",
-              "start_text": "2026-11-01",
-              "end_text": "2027-02-26 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Medical Valley, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban STADA, Rivaroxaban Teva, Rivaroxaban Krka, Rivaroxaban Sandoz, Rivaroxaban Orion, Rivaroxaban Avansor, Rivaroxaban Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Krka - Blister, 56 tabletter (kalenderförpackning)\nRivaroxaban Sandoz - Blister, 56 tabletter\nRivaroxaban STADA - Blister, 56 tabletter\nRivaroxaban Medical Valley - Blister, 56 tabletter\nRivaroxaban Zentiva - Blister, 56 tabletter",
-              "updated_at": "2026-11-24"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2505": {
               "status": "NEJ",
@@ -948503,7 +948443,7 @@
               "start_text": "2028-07-31 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Accord, Rivaxa, Rivaroxaban Orion, Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban Krka, Rivaroxaban Avansor, Rivaroxaban STADA, Rivaroxaban Medical Valley, Rivaroxaban Zentiva, Xarelto, Rivaroxaban Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Zentiva - Blister, 100 tabletter\nRivaroxaban Sandoz - Blister, 98 tabletter\nRivaroxaban Krka - Blister, 100 tabletter\nRivaroxaban Accord - Blister, 100 tabletter\nRivaroxaban Orion - Blister, 100 tabletter\nRivaroxaban Avansor - Blister, 98 tabletter\nRivaroxaban Medical Valley - Blister, 100 tabletter\nRivaroxaban STADA - Blister, 100 tabletter\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 196 x 1 tabletter (endos) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Accord, Rivaroxaban Medical Valley, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban STADA, Rivaroxaban Krka, Rivaroxaban Sandoz, Rivaroxaban Orion, Rivaroxaban Avansor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Krka - Blister, 100 tabletter\nRivaroxaban Accord - Blister, 100 tabletter\nRivaroxaban Sandoz - Blister, 98 tabletter\nRivaroxaban Avansor - Blister, 98 tabletter\nRivaroxaban Orion - Blister, 100 tabletter\nRivaroxaban STADA - Blister, 100 tabletter\nRivaroxaban Medical Valley - Blister, 100 tabletter\nRivaroxaban Zentiva - Blister, 100 tabletter\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 196 x 1 tabletter (endos) (Kommande restsituation)",
               "updated_at": "2026-08-11"
             }
           ],
@@ -949509,7 +949449,7 @@
               "start_text": "2028-07-31 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Accord, Rivaroxaban Medical Valley, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Xarelto, Rivaroxaban STADA, Rivaroxaban Krka, Rivaroxaban Sandoz, Rivaroxaban Orion, Rivaroxaban Avansor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Accord - Blister, 196 tabletter\nRivaroxaban Krka - Blister, 196 tabletter (kalenderförpackning)\nRivaroxaban Sandoz - Blister, 196 tabletter\nRivaroxaban Orion - Blister, 196 tabletter\nRivaroxaban STADA - Blister, 196 tabletter\nRivaroxaban Medical Valley - Blister, 196 tabletter\nRivaxa - Blister, 196 tabletter\nRivaroxaban Zentiva - Blister, 196 tabletter\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 100 x 1 tabletter (endos) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Accord, Rivaroxaban Medical Valley, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban STADA, Rivaroxaban Krka, Rivaroxaban Sandoz, Rivaroxaban Orion, Rivaroxaban Avansor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Accord - Blister, 196 tabletter\nRivaroxaban Krka - Blister, 196 tabletter (kalenderförpackning)\nRivaroxaban Sandoz - Blister, 196 tabletter\nRivaroxaban Orion - Blister, 196 tabletter\nRivaroxaban STADA - Blister, 196 tabletter\nRivaroxaban Medical Valley - Blister, 196 tabletter\nRivaxa - Blister, 196 tabletter\nRivaroxaban Zentiva - Blister, 196 tabletter\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 100 x 1 tabletter (endos) (Kommande restsituation)",
               "updated_at": "2026-08-11"
             }
           ],
@@ -999986,7 +999926,7 @@
               "start_text": "2026-12-01",
               "end_text": "2027-03-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertrone, Sertralin Zentiva, Sertraline Orifarm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nZoloft - Blister, 98 tabletter (Kommande restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertrone, Sertralin Zentiva, Sertraline Orifarm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-10-19"
             }
           ],
@@ -1000298,7 +1000238,7 @@
               "start_text": "2026-05-01",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Kommande restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)",
               "updated_at": "2026-09-29"
             }
           ],
@@ -1000432,7 +1000372,7 @@
               "start_text": "2026-05-01",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Kommande restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-09-29"
             }
           ],
@@ -1000586,7 +1000526,7 @@
               "start_text": "2025-03-06",
               "end_text": "2026-12-10 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Kommande restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 30 tabletter (Pågående restsituation)\nSertrone - Blister, 7 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 30 tabletter (Pågående restsituation)\nSertrone - Blister, 7 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-03"
             }
           ],
@@ -1000741,11 +1000681,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-05",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-05 (Prognos)",
+              "start_text": "2026-12-05",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Sertralin Amarox, Sertralin Zentiva, Sertrone.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Zoloft - Blister, 28 tabletter",
