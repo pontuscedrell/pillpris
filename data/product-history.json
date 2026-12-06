@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:34:58.694970+00:00",
+  "generatedAt": "2026-12-06T14:09:42.031404+00:00",
   "months": [
     2612,
     2611,
@@ -709253,11 +709253,11 @@
           "packaging": "Tub",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-06",
               "end_date": "2027-02-26",
-              "start_text": "2026-12-06 (Prognos)",
+              "start_text": "2026-12-06",
               "end_text": "2027-02-26 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Mometasone Teva, Mometason Glenmark.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMometason Glenmark - Tub, 100 g\nMometasone Teva - Tub, 100 g\n\nAlternativ förpackning: Elocon - Tub, 30 g (Kommande restsituation)",
@@ -709733,7 +709733,7 @@
               "start_text": "2026-12-19 (Prognos)",
               "end_text": "2027-02-26 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Mometason Glenmark, Mometasone Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMometason Glenmark - Tub, 30 g\nMometasone Teva - Tub, 30 g\n\nAlternativ förpackning: Elocon - Tub, 100 g (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Mometason Glenmark, Mometasone Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMometason Glenmark - Tub, 30 g\nMometasone Teva - Tub, 30 g\n\nAlternativ förpackning: Elocon - Tub, 100 g (Pågående restsituation)",
               "updated_at": "2026-12-03"
             }
           ],
@@ -1078099,11 +1078099,11 @@
           "packaging": "Burk",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-06",
               "end_date": "2027-03-04",
-              "start_text": "2026-12-06 (Prognos)",
+              "start_text": "2026-12-06",
               "end_text": "2027-03-04 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir disoproxil STADA, Tenofovir Disoproxil Viatris, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir disoproxil STADA - Burk, 30 tabletter\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
