@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:36:59.206128+00:00",
+  "generatedAt": "2026-12-07T16:38:00.403360+00:00",
   "months": [
     2612,
     2611,
@@ -80145,7 +80145,7 @@
               "start_text": "2026-01-26",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetin Viatris, Atomoxetine Sandoz, Atomoxetine Accord, Atomoxetine STADA, Atomoxetin Glenmark, Atomoxetin Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al) (Kommande restsituation)\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al)",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetin Viatris, Atomoxetine Sandoz, Atomoxetine Accord, Atomoxetine STADA, Atomoxetin Glenmark, Atomoxetin Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al) (Pågående restsituation)\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al)",
               "updated_at": "2026-06-29"
             }
           ],
@@ -80760,11 +80760,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-07",
               "end_date": "2027-06-11",
-              "start_text": "2026-12-07 (Prognos)",
+              "start_text": "2026-12-07",
               "end_text": "2027-06-11 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetin Medical Valley, Atomoxetin Viatris, Atomoxetin Glenmark, Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al)\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al) (Pågående restsituation)",
@@ -180419,7 +180419,7 @@
               "start_text": "2024-10-15",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Orion, Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet Teva, Cinacalcet Amarox, Cinacalcet STADA, Cinacalcet Viatris.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet Viatris - Blister, 28 tabletter (Kommande restsituation)\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Orion - Blister, 28 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Teva - Burk, 30 tabletter\nCinacalcet Amarox - Blister, 28 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Orion, Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet Teva, Cinacalcet Amarox, Cinacalcet STADA, Cinacalcet Viatris.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet Viatris - Blister, 28 tabletter (Pågående restsituation)\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Orion - Blister, 28 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Teva - Burk, 30 tabletter\nCinacalcet Amarox - Blister, 28 tabletter",
               "updated_at": "2026-10-01"
             }
           ],
@@ -181518,11 +181518,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-07",
               "end_date": "2027-06-01",
-              "start_text": "2026-12-07 (Prognos)",
+              "start_text": "2026-12-07",
               "end_text": "2027-06-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Cinacalcet Orion, Cinacalcet Amarox, Cinacalcet Accordpharma, Cinacalcet Teva, Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet Orion - Blister, 28 tabletter\nCinacalcet Accordpharma - Blister, 28 tabletter (Pågående restsituation)\nCinacalcet Teva - Burk, 30 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Amarox - Blister, 28 tabletter\n\nAlternativ förpackning: Cinacalcet Viatris - Burk, 100 tabletter (med kartong) (Kommande restsituation)",
@@ -182318,7 +182318,7 @@
               "start_text": "2027-01-25 (Prognos)",
               "end_text": "2027-05-01 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet STADA, Cinacalcet Amarox, Cinacalcet Accordpharma, Cinacalcet Teva, Cinacalcet Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Amarox - Blister, 98 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Cinacalcet Viatris - Blister, 28 tabletter (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet STADA, Cinacalcet Amarox, Cinacalcet Accordpharma, Cinacalcet Teva, Cinacalcet Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Amarox - Blister, 98 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Cinacalcet Viatris - Blister, 28 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-23"
             }
           ],
@@ -328389,7 +328389,7 @@
               "start_text": "2026-05-13",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Etoricoxib Sandoz, Etoricoxib STADA, Etoricoxib Krka, Etoricoxib Strides, Etoricoxib Orion, Arcoxia (parallellimporterat av Medartuum AB), Etoricoxib Ebb (parallellimporterat av Ebb Medical AB), Arcoxia, Etoricoxib Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEtoricoxib Strides - Blister, 28 tabletter\nEtoricoxib Krka - Blister, 30 tabletter\nEtoricoxib Ebb - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nEtoricoxib Sandoz - Blister, 28 tabletter\nArcoxia - Blister, 28 tabletter (Kommande restsituation)\nEtoricoxib Teva - Blister, 30 tabletter\nEtoricoxib Orion - Blister, 30 tabletter  (Al)\nEtoricoxib STADA - Blister, 30 tabletter\n\nAlternativ förpackning: Etoricoxib Brown - Blister, 100 tabletter (Pågående restsituation)\nEtoricoxib Brown - Blister, 7 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Etoricoxib Sandoz, Etoricoxib STADA, Etoricoxib Krka, Etoricoxib Strides, Etoricoxib Orion, Arcoxia (parallellimporterat av Medartuum AB), Etoricoxib Ebb (parallellimporterat av Ebb Medical AB), Arcoxia, Etoricoxib Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEtoricoxib Strides - Blister, 28 tabletter\nEtoricoxib Krka - Blister, 30 tabletter\nEtoricoxib Ebb - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nEtoricoxib Sandoz - Blister, 28 tabletter\nArcoxia - Blister, 28 tabletter (Pågående restsituation)\nEtoricoxib Teva - Blister, 30 tabletter\nEtoricoxib Orion - Blister, 30 tabletter  (Al)\nEtoricoxib STADA - Blister, 30 tabletter\n\nAlternativ förpackning: Etoricoxib Brown - Blister, 100 tabletter (Pågående restsituation)\nEtoricoxib Brown - Blister, 7 tabletter (Pågående restsituation)",
               "updated_at": "2026-05-13"
             }
           ],
@@ -656562,11 +656562,11 @@
           "packaging": "Burk",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-07",
               "end_date": "2026-12-22",
-              "start_text": "2026-12-07 (Prognos)",
+              "start_text": "2026-12-07",
               "end_text": "2026-12-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Methenamine hippurate Orion, Methenamine hippurate EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethenamine hippurate EQL Pharma - Burk, 100 tabletter\nMethenamine hippurate Orion - Burk, 100 tabletter",
