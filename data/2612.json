@@ -69711,7 +69711,7 @@
         "Utbytesgrupps ID":469
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Clozapine STADA",
         "Varunummer":388153,
         "Styrka":"25 mg",
@@ -84626,7 +84626,7 @@
         "Utbytesgrupps ID":117170
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Aritonin",
         "Varunummer":407654,
         "Styrka":"2 mg (Grupp C)",
@@ -84854,7 +84854,7 @@
         "Utbytesgrupps ID":116459
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Aritonin",
         "Varunummer":498192,
         "Styrka":"3 mg (Grupp C)",
@@ -89168,25 +89168,6 @@
     },
     {
         "Status":"R1",
-        "Produktnamn":"Methotrexate Afortas",
-        "Varunummer":85152,
-        "Styrka":"2,5 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Metotrexat",
-        "Beredningsform":"Tablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":100.78,
-        "Försäljningspris":162.56,
-        "Inköpspris per minsta enhet":1.01,
-        "Försäljningspris per minsta enhet":1.63,
-        "NPL ID":20231024000057,
-        "NPL pack ID":20240115100477,
-        "Ursprung":"Generics",
-        "Företag":"2Care4 Generics ApS",
-        "Utbytesgrupps ID":709
-    },
-    {
-        "Status":"R2",
         "Produktnamn":"Ebetrex",
         "Varunummer":68558,
         "Styrka":"2,5 mg",
@@ -89202,6 +89183,25 @@
         "NPL pack ID":20221206100026,
         "Ursprung":"Original",
         "Företag":"Sandoz A\/S",
+        "Utbytesgrupps ID":709
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Methotrexate Afortas",
+        "Varunummer":85152,
+        "Styrka":"2,5 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Metotrexat",
+        "Beredningsform":"Tablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":100.78,
+        "Försäljningspris":162.56,
+        "Inköpspris per minsta enhet":1.01,
+        "Försäljningspris per minsta enhet":1.63,
+        "NPL ID":20231024000057,
+        "NPL pack ID":20240115100477,
+        "Ursprung":"Generics",
+        "Företag":"2Care4 Generics ApS",
         "Utbytesgrupps ID":709
     },
     {
@@ -103475,25 +103475,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Ondansetron Bluefish",
-        "Varunummer":374672,
-        "Styrka":"4 mg",
-        "Förpackningsstorleksgrupp":"T20",
-        "Substans":"Ondansetron",
-        "Beredningsform":"Tablett",
-        "Storlek":50.0,
-        "Apotekens inköpspris":111.0,
-        "Försäljningspris":173.14,
-        "Inköpspris per minsta enhet":2.22,
-        "Försäljningspris per minsta enhet":3.46,
-        "NPL ID":20060718000031,
-        "NPL pack ID":20060810101957,
-        "Ursprung":"Generics",
-        "Företag":"Bluefish Pharmaceuticals AB",
-        "Utbytesgrupps ID":111178
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Zofran®",
         "Varunummer":68214,
         "Styrka":"4 mg",
@@ -103512,7 +103493,7 @@
         "Utbytesgrupps ID":111178
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Ondansetron Teva",
         "Varunummer":27186,
         "Styrka":"4 mg",
@@ -103528,6 +103509,44 @@
         "NPL pack ID":20041207101071,
         "Ursprung":"Generics",
         "Företag":"Teva Sweden AB",
+        "Utbytesgrupps ID":111178
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Ondansetron Aurobindo",
+        "Varunummer":147243,
+        "Styrka":"4 mg",
+        "Förpackningsstorleksgrupp":"T20",
+        "Substans":"Ondansetron",
+        "Beredningsform":"Tablett",
+        "Storlek":50.0,
+        "Apotekens inköpspris":890.23,
+        "Försäljningspris":973.74,
+        "Inköpspris per minsta enhet":17.8,
+        "Försäljningspris per minsta enhet":19.47,
+        "NPL ID":20120424000050,
+        "NPL pack ID":20120612100364,
+        "Ursprung":"Generics",
+        "Företag":"Orion Pharma AB",
+        "Utbytesgrupps ID":111178
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Ondansetron Bluefish",
+        "Varunummer":374672,
+        "Styrka":"4 mg",
+        "Förpackningsstorleksgrupp":"T20",
+        "Substans":"Ondansetron",
+        "Beredningsform":"Tablett",
+        "Storlek":50.0,
+        "Apotekens inköpspris":111.0,
+        "Försäljningspris":173.14,
+        "Inköpspris per minsta enhet":2.22,
+        "Försäljningspris per minsta enhet":3.46,
+        "NPL ID":20060718000031,
+        "NPL pack ID":20060810101957,
+        "Ursprung":"Generics",
+        "Företag":"Bluefish Pharmaceuticals AB",
         "Utbytesgrupps ID":111178
     },
     {
@@ -103566,25 +103585,6 @@
         "NPL pack ID":20050929100095,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
-        "Utbytesgrupps ID":111178
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Ondansetron Aurobindo",
-        "Varunummer":147243,
-        "Styrka":"4 mg",
-        "Förpackningsstorleksgrupp":"T20",
-        "Substans":"Ondansetron",
-        "Beredningsform":"Tablett",
-        "Storlek":50.0,
-        "Apotekens inköpspris":890.23,
-        "Försäljningspris":973.74,
-        "Inköpspris per minsta enhet":17.8,
-        "Försäljningspris per minsta enhet":19.47,
-        "NPL ID":20120424000050,
-        "NPL pack ID":20120612100364,
-        "Ursprung":"Generics",
-        "Företag":"Orion Pharma AB",
         "Utbytesgrupps ID":111178
     },
     {
@@ -134597,25 +134597,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Simvastatin Teva",
-        "Varunummer":129674,
-        "Styrka":"20 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Simvastatin",
-        "Beredningsform":"Tablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":14.92,
-        "Försäljningspris":69.49,
-        "Inköpspris per minsta enhet":0.15,
-        "Försäljningspris per minsta enhet":0.69,
-        "NPL ID":20070316000050,
-        "NPL pack ID":20070509101175,
-        "Ursprung":"Generics",
-        "Företag":"Teva Sweden AB",
-        "Utbytesgrupps ID":271
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Simvastatin SUN",
         "Varunummer":64623,
         "Styrka":"20 mg",
@@ -134634,7 +134615,7 @@
         "Utbytesgrupps ID":271
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Simvastatin Krka",
         "Varunummer":23685,
         "Styrka":"20 mg",
@@ -134653,7 +134634,7 @@
         "Utbytesgrupps ID":271
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Simvastatin Bluefish",
         "Varunummer":513195,
         "Styrka":"20 mg",
@@ -134669,6 +134650,25 @@
         "NPL pack ID":20080507100735,
         "Ursprung":"Generics",
         "Företag":"Bluefish Pharmaceuticals AB",
+        "Utbytesgrupps ID":271
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Simvastatin Teva",
+        "Varunummer":129674,
+        "Styrka":"20 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Simvastatin",
+        "Beredningsform":"Tablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":14.92,
+        "Försäljningspris":69.49,
+        "Inköpspris per minsta enhet":0.15,
+        "Försäljningspris per minsta enhet":0.69,
+        "NPL ID":20070316000050,
+        "NPL pack ID":20070509101175,
+        "Ursprung":"Generics",
+        "Företag":"Teva Sweden AB",
         "Utbytesgrupps ID":271
     },
     {
@@ -138757,25 +138757,6 @@
         "Utbytesgrupps ID":112358
     },
     {
-        "Status":"PV",
-        "Produktnamn":"Sumatriptan Bluefish",
-        "Varunummer":193122,
-        "Styrka":"50 mg",
-        "Förpackningsstorleksgrupp":"T12",
-        "Substans":"Sumatriptan",
-        "Beredningsform":"Tablett",
-        "Storlek":12.0,
-        "Apotekens inköpspris":57.0,
-        "Försäljningspris":115.99,
-        "Inköpspris per minsta enhet":4.75,
-        "Försäljningspris per minsta enhet":9.67,
-        "NPL ID":20070201000028,
-        "NPL pack ID":20070405100364,
-        "Ursprung":"Generics",
-        "Företag":"Bluefish Pharmaceuticals AB",
-        "Utbytesgrupps ID":358
-    },
-    {
         "Status":"Nej",
         "Produktnamn":"Sumore",
         "Varunummer":376851,
@@ -138792,6 +138773,25 @@
         "NPL pack ID":20100521103335,
         "Ursprung":"Generics",
         "Företag":"Oresund  Pharma ApS",
+        "Utbytesgrupps ID":358
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Sumatriptan Bluefish",
+        "Varunummer":193122,
+        "Styrka":"50 mg",
+        "Förpackningsstorleksgrupp":"T12",
+        "Substans":"Sumatriptan",
+        "Beredningsform":"Tablett",
+        "Storlek":12.0,
+        "Apotekens inköpspris":57.0,
+        "Försäljningspris":115.99,
+        "Inköpspris per minsta enhet":4.75,
+        "Försäljningspris per minsta enhet":9.67,
+        "NPL ID":20070201000028,
+        "NPL pack ID":20070405100364,
+        "Ursprung":"Generics",
+        "Företag":"Bluefish Pharmaceuticals AB",
         "Utbytesgrupps ID":358
     },
     {
