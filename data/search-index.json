@@ -837,11 +837,9 @@
     "str": "0,5 mg",
     "size": "20 st",
     "names": [
-      "Alprazolam Krka",
-      "Xanor® Depot"
+      "Alprazolam Krka"
     ],
     "vnr": [
-      "12674",
       "87491"
     ],
     "packaging": [],
@@ -873,11 +871,9 @@
     "str": "1 mg",
     "size": "20 st",
     "names": [
-      "Alprazolam Krka",
-      "Xanor® Depot"
+      "Alprazolam Krka"
     ],
     "vnr": [
-      "12906",
       "87514"
     ],
     "packaging": [],
@@ -909,11 +905,9 @@
     "str": "2 mg",
     "size": "20 st",
     "names": [
-      "Alprazolam Krka",
-      "Xanor® Depot"
+      "Alprazolam Krka"
     ],
     "vnr": [
-      "13110",
       "87537"
     ],
     "packaging": [],
@@ -928,13 +922,11 @@
     "size": "100 st",
     "names": [
       "Alprazolam Krka d.d.",
-      "Alprazolam Orion",
-      "Xanor®"
+      "Alprazolam Orion"
     ],
     "vnr": [
       "195135",
-      "33517",
-      "77057"
+      "33517"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -957,22 +949,6 @@
       "394499",
       "396048",
       "467706"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "111994",
-    "size_id": "TN200",
-    "sub": "Alprazolam",
-    "form": "Tablett",
-    "str": "0,25 mg",
-    "size": "200 st",
-    "names": [
-      "Xanor®"
-    ],
-    "vnr": [
-      "124586"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -1009,11 +985,9 @@
     "names": [
       "Alprazolam Grindeks",
       "Alprazolam Krka d.d.",
-      "Alprazolam Orion",
-      "Xanor®"
+      "Alprazolam Orion"
     ],
     "vnr": [
-      "150474",
       "421470",
       "467976",
       "548557"
@@ -1068,12 +1042,10 @@
     "size": "20 st",
     "names": [
       "Alprazolam Krka d.d.",
-      "Alprazolam Orion",
-      "Xanor®"
+      "Alprazolam Orion"
     ],
     "vnr": [
       "104440",
-      "164699",
       "590717"
     ],
     "packaging": [],
@@ -1127,22 +1099,6 @@
     "vnr": [
       "449707",
       "93310"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "114208",
-    "size_id": "TN200",
-    "sub": "Alprazolam",
-    "form": "Tablett",
-    "str": "2 mg",
-    "size": "200 st",
-    "names": [
-      "Xanor®"
-    ],
-    "vnr": [
-      "93344"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -1739,7 +1695,6 @@
       "Amoxicillin Sandoz"
     ],
     "vnr": [
-      "422196",
       "567416",
       "77111"
     ],
@@ -5097,6 +5052,22 @@
     "packagingMap": {}
   },
   {
+    "id": "111174",
+    "size_id": "T29",
+    "sub": "Bisoprolol",
+    "form": "Tablett",
+    "str": "10 mg",
+    "size": "300 st",
+    "names": [
+      "Bisoprolol Medical Valley"
+    ],
+    "vnr": [
+      "575558"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "111176",
     "size_id": "T18",
     "sub": "Bisoprolol",
@@ -7444,10 +7415,12 @@
       "Betolvan",
       "Betolvex®",
       "Betolvidon®",
+      "Cyanocobalamin Farmacia",
       "Novavita"
     ],
     "vnr": [
       "166499",
+      "445514",
       "532849",
       "533471",
       "538584",
@@ -8343,8 +8316,10 @@
     "vnr": [
       "174877",
       "197935",
+      "432343",
       "440001",
       "543789",
+      "55261",
       "98311"
     ],
     "packaging": [],
@@ -8374,6 +8349,7 @@
       "507433",
       "513844",
       "541597",
+      "570615",
       "598139",
       "78713",
       "94162"
@@ -8397,6 +8373,7 @@
     "vnr": [
       "142537",
       "26263",
+      "391174",
       "483808",
       "552876",
       "83777"
@@ -8427,6 +8404,7 @@
       "416473",
       "438422",
       "441406",
+      "511247",
       "559601",
       "80647"
     ],
@@ -8449,9 +8427,11 @@
     "vnr": [
       "15198",
       "152924",
+      "427851",
       "448525",
       "556533",
-      "81022"
+      "81022",
+      "97223"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -8473,6 +8453,7 @@
       "Desmopressin Zentiva"
     ],
     "vnr": [
+      "114309",
       "138595",
       "153209",
       "443090",
@@ -8727,13 +8708,11 @@
     "str": "10 mg",
     "size": "50 st",
     "names": [
-      "Attentin",
       "Dexamfetamin Sea Pharma",
       "Dexatin",
       "Dexfarm"
     ],
     "vnr": [
-      "140377",
       "144142",
       "403160",
       "546703",
@@ -8777,6 +8756,22 @@
       "453832",
       "554496",
       "70266"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "114105",
+    "size_id": "TN40",
+    "sub": "Dexamfetamin",
+    "form": "Tablett",
+    "str": "20 mg",
+    "size": "40 st",
+    "names": [
+      "Attentin"
+    ],
+    "vnr": [
+      "410103"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -8841,6 +8836,22 @@
       "454532",
       "535579",
       "588526"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "114146",
+    "size_id": "TN40",
+    "sub": "Dexamfetamin",
+    "form": "Tablett",
+    "str": "5 mg",
+    "size": "40 st",
+    "names": [
+      "Attentin"
+    ],
+    "vnr": [
+      "542590"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -9201,6 +9212,7 @@
       "Dimethyl fumarate Glenmark",
       "Dimethyl fumarate Newbury",
       "Dimethyl fumarate STADA",
+      "Dimethyl fumarate Vivanta",
       "Dimethyl fumarate Zentiva",
       "Tecfidera"
     ],
@@ -9213,6 +9225,7 @@
       "466013",
       "491796",
       "507975",
+      "548235",
       "94985"
     ],
     "packaging": [],
@@ -9271,6 +9284,7 @@
     "names": [
       "Dimethyl fumarate Mylan",
       "Dimethyl fumarate Teva GmbH",
+      "Dimethyl fumarate Vivanta",
       "Tecfidera"
     ],
     "vnr": [
@@ -9278,6 +9292,7 @@
       "427562",
       "483957",
       "497280",
+      "501933",
       "76381"
     ],
     "packaging": [],
@@ -9917,13 +9932,15 @@
       "Duloxetine Accord",
       "Duloxetine Krka",
       "Duloxetine Medical Valley",
-      "Duloxetine Viatris"
+      "Duloxetine Viatris",
+      "Duloxetine Zentiva"
     ],
     "vnr": [
       "128047",
       "165280",
       "21721",
       "28061",
+      "436136",
       "436489",
       "438898",
       "458468",
@@ -10413,7 +10430,6 @@
       "Emtricitabine/Tenofovir disoproxil Sandoz",
       "Emtricitabine/Tenofovir disoproxil Teva",
       "Emtricitabine/Tenofovir disoproxil Tillomed",
-      "Emtricitabine/Tenofovir disoproxil Zentiva",
       "Emtricitabine/tenofovir disoproxil Krka",
       "Oremten",
       "Truvada"
@@ -10428,7 +10444,6 @@
       "560959",
       "568087",
       "571617",
-      "585354",
       "69851",
       "82002",
       "95982"
@@ -11753,6 +11768,22 @@
     "packagingMap": {}
   },
   {
+    "id": "111126",
+    "size_id": "T28",
+    "sub": "Esomeprazol",
+    "form": "Enterotablett/enterokapsel",
+    "str": "40 mg",
+    "size": "250 st",
+    "names": [
+      "Esomeprazol Actavis"
+    ],
+    "vnr": [
+      "442055"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "810",
     "size_id": "T18",
     "sub": "Estradiol + noretisteronacetat",
@@ -12665,6 +12696,7 @@
     "names": [
       "Felodipin HEXAL",
       "Felodipin Holsten",
+      "Felodipin Omet Pharma",
       "Felodipin STADA®",
       "Felodipin Teva",
       "Plendil®"
@@ -12676,6 +12708,7 @@
       "28012",
       "404645",
       "547489",
+      "598212",
       "599705"
     ],
     "packaging": [],
@@ -13787,6 +13820,7 @@
       "Fexofenadin Cipla",
       "Fexofenadin Ebb",
       "Fexofenadine Amarox",
+      "Fexofenadine Viatris",
       "Nefoxef",
       "Telfast®"
     ],
@@ -13795,6 +13829,7 @@
       "178563",
       "511322",
       "51358",
+      "536558",
       "579456",
       "86108"
     ],
@@ -13909,6 +13944,26 @@
     ],
     "vnr": [
       "155899"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "111481",
+    "size_id": "T23",
+    "sub": "Fludrokortisonacetat",
+    "form": "Tablett",
+    "str": "0,1 mg",
+    "size": "100 st",
+    "names": [
+      "Cortiflix",
+      "Florinef",
+      "Florinef®"
+    ],
+    "vnr": [
+      "183871",
+      "46768",
+      "582347"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -16288,6 +16343,7 @@
     "size": "150 st",
     "names": [
       "Combivent®",
+      "Ipratropium/Salbutamol Neutec",
       "Ipratropium/Salbutamol Orion",
       "Salipra",
       "Sapimol"
@@ -16296,6 +16352,7 @@
       "136131",
       "167811",
       "395723",
+      "450857",
       "472131"
     ],
     "packaging": [],
@@ -18846,6 +18903,22 @@
     "packagingMap": {}
   },
   {
+    "id": "111297",
+    "size_id": "T29",
+    "sub": "Klopidogrel",
+    "form": "Tablett",
+    "str": "75 mg",
+    "size": "300 st",
+    "names": [
+      "Clopidogrel STADA"
+    ],
+    "vnr": [
+      "189611"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "114825",
     "size_id": "T20",
     "sub": "Klorzoxazon",
@@ -18993,6 +19066,22 @@
     ],
     "vnr": [
       "3880"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "549",
+    "size_id": "T18",
+    "sub": "Klozapin",
+    "form": "Tablett",
+    "str": "25 mg",
+    "size": "30 st",
+    "names": [
+      "Clozapine STADA"
+    ],
+    "vnr": [
+      "498986"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -19863,6 +19952,38 @@
   },
   {
     "id": "112092",
+    "size_id": "T18",
+    "sub": "Kvetiapin",
+    "form": "Tablett",
+    "str": "25 mg",
+    "size": "30 st",
+    "names": [
+      "Quetiapine Accord"
+    ],
+    "vnr": [
+      "30489"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "112092",
+    "size_id": "T20",
+    "sub": "Kvetiapin",
+    "form": "Tablett",
+    "str": "25 mg",
+    "size": "50 st",
+    "names": [
+      "Quetiapine Accord"
+    ],
+    "vnr": [
+      "589776"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "112092",
     "size_id": "T23",
     "sub": "Kvetiapin",
     "form": "Tablett",
@@ -19882,7 +20003,8 @@
       "37845",
       "459812",
       "494407",
-      "77858"
+      "77858",
+      "95107"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -20249,54 +20371,6 @@
   },
   {
     "id": "111461",
-    "size_id": "EK5497",
-    "sub": "Lanreotid",
-    "form": "Injektionsvätska, förfylld spruta",
-    "str": "120 mg",
-    "size": "0,4 st",
-    "names": [
-      "Somatuline Autogel"
-    ],
-    "vnr": [
-      "397698"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "111461",
-    "size_id": "EK5498",
-    "sub": "Lanreotid",
-    "form": "Injektionsvätska, förfylld spruta",
-    "str": "120 mg",
-    "size": "0,4 st",
-    "names": [
-      "Somatuline Autogel"
-    ],
-    "vnr": [
-      "397698"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "111461",
-    "size_id": "EK5499",
-    "sub": "Lanreotid",
-    "form": "Injektionsvätska, förfylld spruta",
-    "str": "120 mg",
-    "size": "0,4 st",
-    "names": [
-      "Somatuline Autogel"
-    ],
-    "vnr": [
-      "397698"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "111461",
     "size_id": "F0D4A",
     "sub": "Lanreotid",
     "form": "Injektionsvätska, förfylld spruta",
@@ -20314,6 +20388,7 @@
       "187291",
       "29291",
       "393639",
+      "397698",
       "412782",
       "436503",
       "6941"
@@ -20625,12 +20700,14 @@
     "names": [
       "Latanoprost Actavis",
       "Latanoprost STADA",
-      "Xalatan®"
+      "Xalatan®",
+      "Xatamont"
     ],
     "vnr": [
       "123367",
       "124735",
-      "547702"
+      "547702",
+      "75163"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -23190,11 +23267,13 @@
     "str": "1 mg/ml (Grupp B)",
     "size": "100 ml",
     "names": [
+      "Melatonin NET",
       "Melatonin Unimedic Pharma",
       "Mellozzan"
     ],
     "vnr": [
       "501748",
+      "584603",
       "58759"
     ],
     "packaging": [],
@@ -23208,10 +23287,12 @@
     "str": "1 mg/ml (Grupp B)",
     "size": "150 ml",
     "names": [
+      "Melatonin NET",
       "Melatonin Unimedic Pharma"
     ],
     "vnr": [
-      "135310"
+      "135310",
+      "166177"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -23512,8 +23593,9 @@
     "sub": "Memantin",
     "form": "Tablett",
     "str": "10 mg",
-    "size": "30 st",
+    "size": "28 st",
     "names": [
+      "Alsemora",
       "Ebixa",
       "Marbodin",
       "Memantine Accord",
@@ -23526,6 +23608,7 @@
       "16422",
       "418557",
       "516703",
+      "529025",
       "557617",
       "62202",
       "79272"
@@ -23541,6 +23624,7 @@
     "str": "10 mg",
     "size": "56 st",
     "names": [
+      "Alsemora",
       "Ebixa",
       "Marbodin",
       "Memantine Accord",
@@ -23554,6 +23638,7 @@
       "412311",
       "424336",
       "575769",
+      "595994",
       "596050"
     ],
     "packaging": [],
@@ -23567,6 +23652,7 @@
     "str": "10 mg",
     "size": "98 st",
     "names": [
+      "Alsemora",
       "Ebixa",
       "Marbodin",
       "Memantine Accord",
@@ -23582,6 +23668,7 @@
       "16417",
       "193285",
       "195147",
+      "408253",
       "434091",
       "541780",
       "55115",
@@ -23598,10 +23685,12 @@
     "str": "10 mg",
     "size": "112 st",
     "names": [
+      "Alsemora",
       "Memantine Sandoz"
     ],
     "vnr": [
-      "380438"
+      "380438",
+      "556510"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -23662,6 +23751,7 @@
     "str": "20 mg",
     "size": "28 st",
     "names": [
+      "Alsemora",
       "Ebixa®",
       "Marbodin",
       "Memantine Accord",
@@ -23672,6 +23762,7 @@
       "151518",
       "169733",
       "194091",
+      "418030",
       "483903",
       "549255",
       "92517"
@@ -23687,6 +23778,7 @@
     "str": "20 mg",
     "size": "98 st",
     "names": [
+      "Alsemora",
       "Ebixa®",
       "Marbodin",
       "Memantine Accord",
@@ -23701,6 +23793,7 @@
       "151529",
       "406960",
       "428248",
+      "469476",
       "47668",
       "491901",
       "573436",
@@ -24042,6 +24135,7 @@
     ],
     "vnr": [
       "162863",
+      "193496",
       "25107",
       "485817",
       "95241",
@@ -24213,6 +24307,7 @@
     ],
     "vnr": [
       "108279",
+      "137472",
       "162852",
       "385202",
       "409589",
@@ -25364,7 +25459,7 @@
     "names": [
       "Miglustat Bluefish",
       "Miglustat Dipharma",
-      "Miglustat Gen. Orph",
+      "Veanibek",
       "Yargesa",
       "Zavesca"
     ],
@@ -25374,6 +25469,22 @@
       "449978",
       "470327",
       "489418"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "112694",
+    "size_id": "G30",
+    "sub": "Mikonazol + hydrokortison",
+    "form": "Kräm",
+    "str": "20 mg/g + 10 mg/g",
+    "size": "30 g",
+    "names": [
+      "Daktacort®"
+    ],
+    "vnr": [
+      "156584"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -26973,6 +27084,7 @@
       "388966",
       "408031",
       "43260",
+      "474724",
       "545595",
       "549616",
       "568704",
@@ -27065,7 +27177,8 @@
       "463724",
       "503150",
       "519607",
-      "554382"
+      "554382",
+      "55762"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -30601,6 +30714,22 @@
     "vnr": [
       "447072",
       "556093"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "111041",
+    "size_id": "EK5511",
+    "sub": "Pantoprazol",
+    "form": "Pulver till injektionsvätska",
+    "str": "40 mg",
+    "size": "10 st",
+    "names": [
+      "Pantoprazol SUN Pharma"
+    ],
+    "vnr": [
+      "99586"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -36239,6 +36368,7 @@
     ],
     "vnr": [
       "111548",
+      "39584",
       "55332"
     ],
     "packaging": [],
@@ -37970,22 +38100,6 @@
   },
   {
     "id": "112655",
-    "size_id": "T2",
-    "sub": "Sumatriptan",
-    "form": "Nässpray",
-    "str": "20 mg",
-    "size": "2 st",
-    "names": [
-      "Imigran®"
-    ],
-    "vnr": [
-      "198747"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "112655",
     "size_id": "T6",
     "sub": "Sumatriptan",
     "form": "Nässpray",
@@ -38301,10 +38415,12 @@
     "size": "30 g",
     "names": [
       "Protopic",
+      "Tacrolimus Winmed",
       "Takrolimus Accord"
     ],
     "vnr": [
       "145158",
+      "145865",
       "439201",
       "514912"
     ],
@@ -38320,11 +38436,13 @@
     "size": "10 g",
     "names": [
       "Protopic",
+      "Tacrolimus Winmed",
       "Takrolimus Accord"
     ],
     "vnr": [
       "125688",
-      "442297"
+      "442297",
+      "445895"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -38338,13 +38456,16 @@
     "size": "30 g",
     "names": [
       "Protopic",
+      "Tacrolimus Winmed",
       "Takrolimus 2care4",
       "Takrolimus Abacus Medicine",
       "Takrolimus Accord"
     ],
     "vnr": [
+      "114183",
       "149598",
       "155206",
+      "190895",
       "473968",
       "525112",
       "531278",
@@ -38363,15 +38484,18 @@
     "size": "60 g",
     "names": [
       "Protopic",
+      "Tacrolimus Winmed",
       "Takrolimus 2care4",
       "Takrolimus Abacus Medicine",
       "Takrolimus Accord"
     ],
     "vnr": [
       "154025",
+      "159479",
       "180043",
       "180419",
       "393665",
+      "395592",
       "410017",
       "532464",
       "84987"
@@ -38991,11 +39115,9 @@
       "Tenofovir disoproxil Glenmark",
       "Tenofovir disoproxil STADA",
       "Tenofovir disoproxil Sandoz",
-      "Tenofovir disoproxil Teva",
-      "Tenofovir disoproxil Zentiva"
+      "Tenofovir disoproxil Teva"
     ],
     "vnr": [
-      "113666",
       "141979",
       "510951",
       "549837",
@@ -39120,7 +39242,8 @@
       "165655",
       "384161",
       "545089",
-      "56922"
+      "56922",
+      "80714"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -41196,22 +41319,6 @@
   },
   {
     "id": "112006",
-    "size_id": "T17",
-    "sub": "Vareniklin",
-    "form": "Tablett",
-    "str": "0,5 mg + 1 mg",
-    "size": "25 st",
-    "names": [
-      "CHAMPIX®"
-    ],
-    "vnr": [
-      "57978"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "112006",
     "size_id": "T20",
     "sub": "Vareniklin",
     "form": "Tablett",
@@ -41247,14 +41354,12 @@
     "str": "0,5 mg + 1 mg",
     "size": "165 st",
     "names": [
-      "CHAMPIX®",
       "Varenicline Bluefish",
       "Varenicline Teva"
     ],
     "vnr": [
       "133639",
-      "29285",
-      "441056"
+      "29285"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -41267,12 +41372,10 @@
     "str": "1 mg",
     "size": "28 st",
     "names": [
-      "CHAMPIX®",
       "Varenicline Glenmark"
     ],
     "vnr": [
-      "26726",
-      "57987"
+      "26726"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -41297,8 +41400,7 @@
       "471149",
       "474166",
       "551164",
-      "57357",
-      "57996"
+      "57357"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -41328,7 +41430,6 @@
       "397754",
       "493663",
       "51852",
-      "58014",
       "581913",
       "584958",
       "67379"
