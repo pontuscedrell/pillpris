@@ -16281,6 +16281,45 @@
     "packagingMap": {}
   },
   {
+    "id": "112311",
+    "size_id": "T18",
+    "sub": "Indakaterol + glykopyrronium",
+    "form": "Inhalationspulver, kapsel",
+    "str": "85 mikrogram/43 mikrogram",
+    "size": "30 st",
+    "names": [
+      "Plungymed",
+      "Ultibro Breezhaler"
+    ],
+    "vnr": [
+      "381733",
+      "458314",
+      "473807"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
+    "id": "112311",
+    "size_id": "T23",
+    "sub": "Indakaterol + glykopyrronium",
+    "form": "Inhalationspulver, kapsel",
+    "str": "85 mikrogram/43 mikrogram",
+    "size": "90 st",
+    "names": [
+      "Plungymed",
+      "Ultibro Breezhaler"
+    ],
+    "vnr": [
+      "169596",
+      "175218",
+      "371570",
+      "527688"
+    ],
+    "packaging": [],
+    "packagingMap": {}
+  },
+  {
     "id": "112315",
     "size_id": "T27",
     "sub": "Ipratropium",
@@ -16294,7 +16333,6 @@
     "vnr": [
       "158354",
       "196962",
-      "45060",
       "75054"
     ],
     "packaging": [],
