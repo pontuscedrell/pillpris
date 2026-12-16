@@ -38514,25 +38514,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Eltrombopag Avansor",
-        "Varunummer":516445,
-        "Styrka":"25 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Eltrombopag",
-        "Beredningsform":"Tablett",
-        "Storlek":28.0,
-        "Apotekens inköpspris":74.0,
-        "Försäljningspris":134.77,
-        "Inköpspris per minsta enhet":2.64,
-        "Försäljningspris per minsta enhet":4.81,
-        "NPL ID":20240404000198,
-        "NPL pack ID":20240530100540,
-        "Ursprung":"Generics",
-        "Företag":"Avansor Pharma Oy",
-        "Utbytesgrupps ID":113301
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Eltrombopag Viatris",
         "Varunummer":398184,
         "Styrka":"25 mg",
@@ -38551,7 +38532,7 @@
         "Utbytesgrupps ID":113301
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Eltrombopag Bioglan",
         "Varunummer":514219,
         "Styrka":"25 mg",
@@ -38570,7 +38551,7 @@
         "Utbytesgrupps ID":113301
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Eltrombopag Glenmark",
         "Varunummer":394971,
         "Styrka":"25 mg",
@@ -38586,6 +38567,25 @@
         "NPL pack ID":20220113100242,
         "Ursprung":"Generics",
         "Företag":"Glenmark Pharmaceuticals Nordic AB",
+        "Utbytesgrupps ID":113301
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Eltrombopag Avansor",
+        "Varunummer":516445,
+        "Styrka":"25 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Eltrombopag",
+        "Beredningsform":"Tablett",
+        "Storlek":28.0,
+        "Apotekens inköpspris":74.0,
+        "Försäljningspris":134.77,
+        "Inköpspris per minsta enhet":2.64,
+        "Försäljningspris per minsta enhet":4.81,
+        "NPL ID":20240404000198,
+        "NPL pack ID":20240530100540,
+        "Ursprung":"Generics",
+        "Företag":"Avansor Pharma Oy",
         "Utbytesgrupps ID":113301
     },
     {
@@ -112462,25 +112462,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Paroxetin HEXAL",
-        "Varunummer":491140,
-        "Styrka":"10 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Paroxetin",
-        "Beredningsform":"Tablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":84.29,
-        "Försäljningspris":145.49,
-        "Inköpspris per minsta enhet":0.84,
-        "Försäljningspris per minsta enhet":1.45,
-        "NPL ID":20060316000051,
-        "NPL pack ID":20060504100334,
-        "Ursprung":"Generics",
-        "Företag":"Sandoz A\/S",
-        "Utbytesgrupps ID":112083
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Paroxetin Teva",
         "Varunummer":411563,
         "Styrka":"10 mg",
@@ -112499,7 +112480,7 @@
         "Utbytesgrupps ID":112083
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Paroxetin Ebb",
         "Varunummer":197151,
         "Styrka":"10 mg",
@@ -112515,6 +112496,25 @@
         "NPL pack ID":20221118100145,
         "Ursprung":"ParallelImport",
         "Företag":"Ebb Medical AB",
+        "Utbytesgrupps ID":112083
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Paroxetin HEXAL",
+        "Varunummer":491140,
+        "Styrka":"10 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Paroxetin",
+        "Beredningsform":"Tablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":84.29,
+        "Försäljningspris":145.49,
+        "Inköpspris per minsta enhet":0.84,
+        "Försäljningspris per minsta enhet":1.45,
+        "NPL ID":20060316000051,
+        "NPL pack ID":20060504100334,
+        "Ursprung":"Generics",
+        "Företag":"Sandoz A\/S",
         "Utbytesgrupps ID":112083
     },
     {
