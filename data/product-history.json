@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:54:27.636421+00:00",
+  "generatedAt": "2026-12-16T15:46:18.757412+00:00",
   "months": [
     2701,
     2612,
@@ -148520,12 +148520,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-12-31",
-              "end_date": "2026-12-15",
+              "end_date": "2026-12-22",
               "start_text": "2025-12-31",
-              "end_text": "2026-12-15",
+              "end_text": "2026-12-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, Zolbrym, SIMBRINZA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSIMBRINZA - Droppflaska, 3 x 5 ml\nSIMBRINZA - Droppflaska, 3 x 5 ml (PD: Finno Medical Limited)\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 3 x 5 ml\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 3 x 5 ml\nZolbrym - Droppbehållare, 3 x 5 ml\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 1 x 5 ml (Pågående restsituation)",
-              "updated_at": "2026-11-24"
+              "updated_at": "2026-12-15"
             }
           ],
           "history": {
@@ -149469,12 +149469,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-04-10",
-              "end_date": "2026-12-15",
+              "end_date": "2026-12-22",
               "start_text": "2026-04-10",
-              "end_text": "2026-12-15",
+              "end_text": "2026-12-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, SIMBRINZA, Zolbrym.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 1 x 5 ml\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 1 x 5 ml\nSIMBRINZA - Droppflaska, 5 ml (PD: Finno Medical Limited)\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 3 x 5 ml (Pågående restsituation)",
-              "updated_at": "2026-11-24"
+              "updated_at": "2026-12-15"
             }
           ],
           "history": {
@@ -515658,6 +515658,17 @@
           "packaging": "Blister",
           "shortages": [
             {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2027-03-31",
+              "end_date": "",
+              "start_text": "2027-03-31 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol HEXAL, Carvedilol Ebb (parallellimporterat av Ebb Medical AB), Carveratio.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCarvedilol HEXAL - Blister, 100 tabletter\nCarveratio - Blister, 100 tabletter (PVC/PVDC/aluminium)\nCarvedilol Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)",
+              "updated_at": "2026-12-14"
+            },
+            {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-31",
@@ -516983,6 +516994,17 @@
           "origin": "Generics",
           "packaging": "Blister",
           "shortages": [
+            {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2026-12-31",
+              "end_date": "",
+              "start_text": "2026-12-31 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Carveratio, Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol Aurobindo (parallellimporterat av Ebb Medical AB), Carvedilol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Carvedilol HEXAL, Carvedilol Ebb (parallellimporterat av Ebb Medical AB), Carvedilol Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCarvedilol HEXAL - Blister, 100 tabletter (Pågående restsituation)\nCarveratio - Blister, 100 tabletter (PVC/PVDC/aluminium)\nCarvedilol Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCarvedilol Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)\nCarvedilol Aurobindo - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCarvedilol Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)",
+              "updated_at": "2026-12-14"
+            },
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
@@ -618946,7 +618968,19 @@
           "company": "Exeltis Sverige AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-01",
+              "end_date": "2027-01-10",
+              "start_text": "2027-01-01 (Prognos)",
+              "end_text": "2027-01-10 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Levonorgestrel/Etinylestradiol Ebb (parallellimporterat av Ebb Medical AB), Prionelle.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPrionelle - Blister, 13 x 21 tabletter (kalenderförpackning)\nLevonorgestrel/Etinylestradiol Ebb - Blister, 13 x 21 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Leverette 21 - Blister, 3 x 21 tabletter (kalenderförpackning)",
+              "updated_at": "2026-12-15"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -620338,7 +620372,19 @@
           "company": "Exeltis Sverige AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-01",
+              "end_date": "2027-10-01",
+              "start_text": "2027-01-01 (Prognos)",
+              "end_text": "2027-10-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Anastrella 28, Prionelle 28, Rigevidoncont, Neovletta 28.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPrionelle 28 - Blister, 13 x 28 tabletter (kalenderförpackning)\nRigevidoncont - Blister, 13 x 28 tabletter (kalenderförpackning)\nAnastrella 28 - Blister, 13 x 28 tabletter\n\nAlternativ förpackning: Leverette - Blister, 3 x 28 tabletter",
+              "updated_at": "2026-12-15"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -660987,11 +661033,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-16",
               "end_date": "2027-06-30",
-              "start_text": "2026-12-16 (Prognos)",
+              "start_text": "2026-12-16",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Alsemora, Mentixa, Marbodin, Nemdatine, Memantine Mylan, Memantine Accord, Ebixa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEbixa - Blister, 100 tabletter\nMarbodin - Blister, 100 tabletter\nMentixa - Blister, 98 tabletter\nNemdatine - Blister, 98 tabletter\nMemantine Accord - Blister, 98 tabletter\nMarbodin - Blister, 98 x 1 tabletter (endos)\nMemantine Accord - Blister, 98 tabletter (PD: Medartuum AB)\n\nAlternativ förpackning: Memantine Sandoz - Burk, 112 tabletter (dosdispensering)",
@@ -675157,7 +675203,7 @@
               "start_date": "2026-12-07",
               "end_date": "2026-12-16",
               "start_text": "2026-12-07",
-              "end_text": "2026-12-16 (Prognos)",
+              "end_text": "2026-12-16",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Methenamine hippurate Orion, Methenamine hippurate EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethenamine hippurate EQL Pharma - Burk, 100 tabletter\nMethenamine hippurate Orion - Burk, 100 tabletter",
               "updated_at": "2026-12-14"
@@ -1072780,13 +1072826,13 @@
             {
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2026-10-20",
-              "end_date": "2026-12-04",
-              "start_text": "2026-10-20",
-              "end_text": "2026-12-04",
+              "start_date": "2026-12-05",
+              "end_date": "2027-03-31",
+              "start_text": "2026-12-05",
+              "end_text": "2027-03-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Sumatriptan 2care4 (parallellimporterat av 2care4 ApS), Imigran, Sumatriptan 2care4 (parallellimporterat av 2care4 ApS), Sumatriptan SUN.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nImigran - Dosampull, 2 st (2 x 0,5 ml) (refill)\nSumatriptan 2care4 - Förfylld injektionspenna, 2 st (2 x 0,5 ml) (parallellimporterat av 2care4 ApS)\nSumatriptan SUN - Förfylld injektionspenna, 2 st (2 x 0,5 ml)\nSumatriptan 2care4 - Förfylld injektionspenna, 2 st (2 x 0,5 ml) (parallellimporterat av 2care4 ApS)\nImigran - Dosampull, 2 st (2 x 0,5 ml) (med Imigran-penna)\n\nAlternativ förpackning: Sumatriptan Advanz Pharma - Förfylld injektionspenna, 6 st (6 x 0,5 ml)",
-              "updated_at": "2026-11-24"
+              "updated_at": "2026-12-15"
             }
           ],
           "history": {
@@ -1129835,7 +1129881,7 @@
               "start_text": "2025-02-24",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin STADA, Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodine Teva - Burk, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodin Rivopharm - Blister, 30 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 60 kapslar (Pågående restsituation)\n\nAlternativt läkemedel inom samma ATC-grupp: G04BD Medel mot inkontinens och för kontroll av miktionsfrekvens\n\nAlternativ läkemedelsform: Tabletter finns i styrkorna 1 mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
+              "alternatives_info": "Utbytbara läkemedel: Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin STADA, Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodine Teva - Burk, 100 kapslar\n\nAlternativ förpackning: Tolterodin Rivopharm - Blister, 30 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 60 kapslar (Pågående restsituation)\n\nAlternativt läkemedel inom samma ATC-grupp: G04BD Medel mot inkontinens och för kontroll av miktionsfrekvens\n\nAlternativ läkemedelsform: Tabletter finns i styrkorna 1 mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2025-12-30"
             }
           ],
@@ -1130001,7 +1130047,7 @@
               "start_text": "2025-05-12",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodine Teva - Burk, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodin STADA - Blister, 30 kapslar (Pågående restsituation)\n\nAlternativ läkemedelsform: Tabletter finns i styrkorna 1mg & 2mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
+              "alternatives_info": "Utbytbara läkemedel: Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodine Teva - Burk, 100 kapslar\n\nAlternativ förpackning: Tolterodin STADA - Blister, 30 kapslar (Pågående restsituation)\n\nAlternativ läkemedelsform: Tabletter finns i styrkorna 1mg & 2mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2026-08-13"
             }
           ],
@@ -1130260,19 +1130306,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2025-02-15",
-              "end_date": "2026-12-31",
-              "start_text": "2025-02-15",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Viktig information: Det förväntas regelbundna leveranser under restperioden men det täcker inte hela efterfrågan.\n\nUtbytbara läkemedel: Tolterodin STADA, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm, Tolterodin Bijon (parallellimporterat av UAB BIJON medica).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\n\nAlternativ läkemedelsform: Tabletter finns i styrkorna 1mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
-              "updated_at": "2026-08-19"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "PV",
@@ -1133191,7 +1133225,7 @@
               "start_text": "2025-03-24",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva, Tolterodin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar (Pågående restsituation)\nTolterodine Sandoz - Blister, 98 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodin Rivopharm - Blister, 30 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 60 kapslar (Pågående restsituation)\n\nAlternativt läkemedel inom samma ATC-grupp: G04BD Medel mot inkontinens och för kontroll av miktionsfrekvens\n\nAlternativ läkemedelsform och styrka: Tabletter finns i styrkorna 1 mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
+              "alternatives_info": "Utbytbara läkemedel: Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva, Tolterodin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar\nTolterodine Sandoz - Blister, 98 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodin Rivopharm - Blister, 30 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 60 kapslar (Pågående restsituation)\n\nAlternativt läkemedel inom samma ATC-grupp: G04BD Medel mot inkontinens och för kontroll av miktionsfrekvens\n\nAlternativ läkemedelsform och styrka: Tabletter finns i styrkorna 1 mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2025-12-30"
             }
           ],
@@ -1133357,7 +1133391,7 @@
               "start_text": "2025-05-12",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm, Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar (Pågående restsituation)\nTolterodine Sandoz - Blister, 98 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Tolterodin STADA - Blister, 30 kapslar (Pågående restsituation)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licensF",
+              "alternatives_info": "Utbytbara läkemedel: Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm, Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar\nTolterodine Sandoz - Blister, 98 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Tolterodin STADA - Blister, 30 kapslar (Pågående restsituation)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licensF",
               "updated_at": "2026-08-13"
             }
           ],
@@ -1133625,7 +1133659,7 @@
               "start_text": "2026-11-01",
               "end_text": "2027-01-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Rivopharm, Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodin STADA, Tolterodin Bijon (parallellimporterat av UAB BIJON medica).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodine Sandoz - Burk, 60 kapslar (dosdispensering)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
+              "alternatives_info": "Utbytbara läkemedel: Tolterodin Rivopharm, Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodine Teva, Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodin STADA, Tolterodin Bijon (parallellimporterat av UAB BIJON medica).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Teva - Burk, 100 kapslar\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Tolterodine Sandoz - Burk, 60 kapslar (dosdispensering)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2026-11-10"
             }
           ],
@@ -1133782,19 +1133816,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Burk",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2025-03-15",
-              "end_date": "2026-12-31",
-              "start_text": "2025-03-15",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Tolterodin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Tolterodine Sandoz, Tolterodin Rivopharm, Tolterodin Bijon (parallellimporterat av UAB BIJON medica), Tolterodin Ebb (parallellimporterat av Ebb Medical AB), Tolterodin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTolterodine Sandoz - Blister, 98 kapslar (Pågående restsituation)\nTolterodin Rivopharm - Blister, 100 kapslar (Pågående restsituation)\nTolterodin Abacus Medicine - Blister, 100 kapslar (parallellimporterat av Abacus Medicine A/S)\nTolterodin Ebb - Blister, 100 kapslar (parallellimporterat av Ebb Medical AB)\nTolterodin STADA - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ läkemedelsform och styrka: Tabletter finns i styrkorna 1mg & 2 mg\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad.https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
-              "updated_at": "2026-08-19"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "PV",
@@ -1193073,7 +1193095,19 @@
           "company": "KRKA Sverige AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-15",
+              "end_date": "2027-02-18",
+              "start_text": "2027-01-15 (Prognos)",
+              "end_text": "2027-02-18 (Prognos)",
+              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
+              "alternatives_info": "Utbytbara läkemedel: Ziprasidon 2care4 (parallellimporterat av 2care4 ApS), Ziprasidon STADA, Ziprasidone Sandoz, Ziprasidon Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nZiprasidon STADA - Blister, 56 Kapslar\nZiprasidone Sandoz - Blister, 56 kapslar\nZiprasidon Ebb - Blister, 56 kapslar (parallellimporterat av Ebb Medical AB)\nZiprasidon 2care4 - Blister, 56 kapslar (parallellimporterat av 2care4 ApS)",
+              "updated_at": "2026-12-15"
+            }
+          ],
           "history": {
             "2701": {
               "status": "R1",
