@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:57:15.879318+00:00",
+  "generatedAt": "2026-12-16T00:54:27.636421+00:00",
   "months": [
     2701,
     2612,
@@ -105578,12 +105578,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-11-15",
-              "end_date": "2027-02-15",
+              "end_date": "2026-12-23",
               "start_text": "2026-11-15",
-              "end_text": "2027-02-15 (Prognos)",
+              "end_text": "2026-12-23 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Imurel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nImurel - Blister, 50 tabletter",
-              "updated_at": "2026-09-18"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -148522,7 +148522,7 @@
               "start_date": "2025-12-31",
               "end_date": "2026-12-15",
               "start_text": "2025-12-31",
-              "end_text": "2026-12-15 (Prognos)",
+              "end_text": "2026-12-15",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, Zolbrym, SIMBRINZA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSIMBRINZA - Droppflaska, 3 x 5 ml\nSIMBRINZA - Droppflaska, 3 x 5 ml (PD: Finno Medical Limited)\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 3 x 5 ml\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 3 x 5 ml\nZolbrym - Droppbehållare, 3 x 5 ml\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 1 x 5 ml (Pågående restsituation)",
               "updated_at": "2026-11-24"
@@ -149471,7 +149471,7 @@
               "start_date": "2026-04-10",
               "end_date": "2026-12-15",
               "start_text": "2026-04-10",
-              "end_text": "2026-12-15 (Prognos)",
+              "end_text": "2026-12-15",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, SIMBRINZA, Zolbrym.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 1 x 5 ml\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 1 x 5 ml\nSIMBRINZA - Droppflaska, 5 ml (PD: Finno Medical Limited)\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 3 x 5 ml (Pågående restsituation)",
               "updated_at": "2026-11-24"
@@ -166936,7 +166936,7 @@
               "start_text": "2026-11-30",
               "end_text": "2027-05-05 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Orifarm, Buprenorphine Sandoz, Buprenorphine Bluefish, Buprenorphine G.L. Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine G.L. Pharma - Blister, 28 tabletter (plast/Al)\nBuprenorphine Sandoz - Blister, 28 tabletter\nBuprenorphine Orifarm - Blister, 28 tabletter\nBuprenorphine Bluefish - Blister, 28 tabletter\n\nAlternativ förpackning: Buprenorfin Actavis - Blister, 7 resoribletter (Al) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Orifarm, Buprenorphine Sandoz, Buprenorphine Bluefish, Buprenorphine G.L. Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine G.L. Pharma - Blister, 28 tabletter (plast/Al)\nBuprenorphine Sandoz - Blister, 28 tabletter\nBuprenorphine Orifarm - Blister, 28 tabletter\nBuprenorphine Bluefish - Blister, 28 tabletter\n\nAlternativ förpackning: Buprenorfin Actavis - Blister, 7 resoribletter (Al) (Pågående restsituation)",
               "updated_at": "2026-11-30"
             }
           ],
@@ -167722,11 +167722,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-15",
               "end_date": "2027-05-05",
-              "start_text": "2026-12-15 (Prognos)",
+              "start_text": "2026-12-15",
               "end_text": "2027-05-05 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Buprenorphine Sandoz, Buprenorphine G.L. Pharma, Buprenorphine Bluefish, Buprenorphine Orifarm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Orifarm - Blister, 7 tabletter\nBuprenorphine Sandoz - Blister, 7 tabletter\nBuprenorphine G.L. Pharma - Blister, 7 tabletter (plast/Al)\nBuprenorphine Bluefish - Blister, 7 tabletter\n\nAlternativ förpackning: Buprenorfin Actavis - Blister, 28 resoribletter (Al) (Pågående restsituation)",
@@ -179772,7 +179772,7 @@
               "price": 94.64
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 97.64
             },
             "2611": {
@@ -179926,7 +179926,7 @@
               "price": 97.53
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 94.77
             },
             "2611": {
@@ -200393,7 +200393,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-02-15",
+              "end_date": "2027-06-01",
+              "start_text": "2027-02-15 (Prognos)",
+              "end_text": "2027-06-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Cipramil, Cipramil (parallellimporterat av Medartuum AB), Citalopram Teva, Citalopram Ebb (parallellimporterat av Ebb Medical AB), Citalopram Orion, Citalopram Vitabalans, Citalopram Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCipramil - Blister, 98 tabletter\nCitalopram Sandoz - Blister, 100 tabletter\nCitalopram Teva - Blister, 100 tabletter\nCitalopram Vitabalans - Blister, 100 tabletter\nCitalopram Orion - Burk, 100 tabletter\nCitalopram Sandoz - Burk, 105 tabletter\nCitalopram Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCipramil - Blister, 98 tabletter (parallellimporterat av Medartuum AB)",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -202474,7 +202486,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-03-01",
+              "end_date": "2027-06-01",
+              "start_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-06-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Citalopram Teva, Citalopram Orion, Citalopram Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCitalopram Sandoz - Blister, 100 tabletter\nCitalopram Teva - Blister, 100 tabletter\nCitalopram Orion - Blister, 98 tabletter",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -211614,7 +211638,7 @@
               "start_text": "2024-07-24",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Försäljning upphör: Företaget slutar sälja läkemedlet i denna styrka.\n\n\nUtbytbara läkemedel: Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Medical Valley - Blister, 60 kapslar (Al) (Pågående restsituation)\nDabigatran etexilate Glenmark - Blister, 60 kapslar (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar",
+              "alternatives_info": "Försäljning upphör: Företaget slutar sälja läkemedlet i denna styrka.\n\n\nUtbytbara läkemedel: Dabigatran etexilate Medical Valley, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion, Dabigatran etexilate Glenmark.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Sandoz - Burk, 60 kapslar\nDabigatran etexilate Orion - Blister, 60 kapslar (Pågående restsituation)\nDabigatran etexilate Medical Valley - Blister, 60 kapslar (Al) (Pågående restsituation)\nDabigatran etexilate Glenmark - Blister, 60 kapslar (Pågående restsituation)",
               "updated_at": "2026-11-20"
             }
           ],
@@ -211780,7 +211804,7 @@
               "start_text": "2026-10-09",
               "end_text": "2027-01-15 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Sandoz, Dabigatran etexilate Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran etexilate Medical Valley - Blister, 60 kapslar (Al) (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar",
+              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Medical Valley, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\nDabigatran etexilate Orion - Blister, 60 kapslar (Pågående restsituation)\nDabigatran etexilate Medical Valley - Blister, 60 kapslar (Al) (Pågående restsituation)",
               "updated_at": "2026-10-07"
             }
           ],
@@ -212086,7 +212110,7 @@
               "start_text": "2026-03-26",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Dispens: Dispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: \nhttps://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar, sammanfattning av beslut, giltigt fr.o.m. 2026-12-02 t.o.m. 2027-01-31_09001bee8540d491.pdf\n\nDispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: https://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar (Al), sammanfattning av beslut, giltigt fr.o.m. 2026-08-24 t.o.m. 2027-01-31_09001bee85259819.pdf\n\nUtbytbara läkemedel: Dabigatran etexilate Glenmark, Dabigatran Etexilate Accord, Dabigatran etexilate Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran etexilate Glenmark - Blister, 60 kapslar (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar",
+              "alternatives_info": "Dispens: Dispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: \nhttps://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar, sammanfattning av beslut, giltigt fr.o.m. 2026-12-02 t.o.m. 2027-01-31_09001bee8540d491.pdf\n\nDispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: https://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar (Al), sammanfattning av beslut, giltigt fr.o.m. 2026-08-24 t.o.m. 2027-01-31_09001bee85259819.pdf\n\nUtbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\nDabigatran etexilate Orion - Blister, 60 kapslar (Pågående restsituation)\nDabigatran etexilate Glenmark - Blister, 60 kapslar (Pågående restsituation)",
               "updated_at": "2026-08-21"
             }
           ],
@@ -311213,12 +311237,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-08-21",
-              "end_date": "2026-12-21",
+              "end_date": "2027-01-15",
               "start_text": "2026-08-21",
-              "end_text": "2026-12-21 (Prognos)",
+              "end_text": "2027-01-15 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ styrka: Företaget har angett Erlotinib 100 mg och 150 mg 30 st som alternativa produkter.",
-              "updated_at": "2026-12-01"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -353075,7 +353099,7 @@
               "price": 1291.25
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 307.15
             }
           }
@@ -353093,7 +353117,7 @@
               "price": 294.23
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 417.95
             },
             "2611": {
@@ -353119,7 +353143,7 @@
               "price": 267.32
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 434.82
             },
             "2611": {
@@ -353187,7 +353211,7 @@
               "price": 172.19
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 460.03
             },
             "2611": {
@@ -364293,7 +364317,7 @@
               "start_text": "2026-04-15",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Viktig information: https://strama.se/behandlingsrekommendationer/bristsituationer/\n\nUtbytbara läkemedel: Phenoxymethylpenicillin EQL.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPhenoxymethylpenicillin EQL - Flaska, 20 ml (Pågående restsituation)\n\nAlternativ förpackning: Kåvepenin - Flaska, 40 ml (Kommande restsituation)\n\nAlternativ läkemedelsform: filmdragerad tablett\n\nAlternativ styrka: 100 mg/ml",
+              "alternatives_info": "Viktig information: https://strama.se/behandlingsrekommendationer/bristsituationer/\n\nUtbytbara läkemedel: Phenoxymethylpenicillin EQL.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPhenoxymethylpenicillin EQL - Flaska, 20 ml (Pågående restsituation)\n\nAlternativ förpackning: Kåvepenin - Flaska, 40 ml (Pågående restsituation)\n\nAlternativ läkemedelsform: filmdragerad tablett\n\nAlternativ styrka: 100 mg/ml",
               "updated_at": "2026-11-02"
             }
           ],
@@ -364629,11 +364653,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-15",
               "end_date": "2027-02-28",
-              "start_text": "2026-12-15 (Prognos)",
+              "start_text": "2026-12-15",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Viktig information: https://strama.se/behandlingsrekommendationer/bristsituationer/\n\nUtbytbara läkemedel: Phenoxymethylpenicillin EQL.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPhenoxymethylpenicillin EQL - Flaska, 40 ml (Pågående restsituation)\n\nAlternativ förpackning: Kåvepenin - Flaska, 20 ml (Pågående restsituation)\n\nAlternativ läkemedelsform: filmdragerad tablett\n\nAlternativ styrka: 100 mg/ml",
@@ -364802,7 +364826,7 @@
               "start_text": "2026-09-01",
               "end_text": "2027-01-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Kåvepenin.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nKåvepenin - Flaska, 40 ml (Kommande restsituation)\n\nAlternativ förpackning: Phenoxymethylpenicillin EQL - Flaska, 20 ml (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Kåvepenin.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nKåvepenin - Flaska, 40 ml (Pågående restsituation)\n\nAlternativ förpackning: Phenoxymethylpenicillin EQL - Flaska, 20 ml (Pågående restsituation)",
               "updated_at": "2026-07-31"
             }
           ],
@@ -391102,7 +391126,7 @@
               "start_text": "2026-11-11",
               "end_text": "2027-01-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Fexofenadine Amarox (parallellimporterat av Ebb Medical AB), Fexofenadin Ebb (parallellimporterat av Ebb Medical AB), Nefoxef, Telfast, Fexofenadin Cipla.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nNefoxef - Blister, 100 tabletter (Pågående restsituation)\nFexofenadin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nTelfast - Blister, 100 tabletter\nFexofenadin Cipla - Blister, 100 tabletter\nFexofenadine Amarox - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
+              "alternatives_info": "Utbytbara läkemedel: Fexofenadine Amarox (parallellimporterat av Ebb Medical AB), Fexofenadin Ebb (parallellimporterat av Ebb Medical AB), Nefoxef, Telfast, Fexofenadin Cipla.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nNefoxef - Blister, 100 tabletter\nFexofenadin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nTelfast - Blister, 100 tabletter\nFexofenadin Cipla - Blister, 100 tabletter\nFexofenadine Amarox - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-11-11"
             }
           ],
@@ -391689,19 +391713,7 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-15",
-              "end_date": "2027-02-15",
-              "start_text": "2026-11-15",
-              "end_text": "2027-02-15 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Fexofenadin Ebb (parallellimporterat av Ebb Medical AB), Fexofenadine Amarox (parallellimporterat av Ebb Medical AB), Altifex, Telfast, Fexofenadin Cipla.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTelfast - Blister, 100 tabletter\nFexofenadin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nAltifex - Blister, 100 tabletter (Pågående restsituation)\nFexofenadin Cipla - Blister, 100 tabletter\nFexofenadine Amarox - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
-              "updated_at": "2026-09-14"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "R1",
@@ -413261,12 +413273,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2024-09-12",
-              "end_date": "2027-09-30",
+              "end_date": "2027-12-30",
               "start_text": "2024-09-12",
-              "end_text": "2027-09-30 (Prognos)",
+              "end_text": "2027-12-30 (Prognos)",
               "reason": "Brist på aktiv substans (API)",
               "alternatives_info": "Utbytbara läkemedel: Fluoxetine Accord, Fluoxetin Viatris, Fluoxetin Teva, Fluoxetine Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFluoxetine Accord - Blister, 30 kapslar (Pågående restsituation)\nFluoxetine Orion - Blister, 30 kapslar (Pågående restsituation)\nFluoxetin Teva - Blister, 30 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Fluoxetine Vitabalans - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ läkemedelsform: Fluoxetin löslig/dispergerbar tablett 20 mg",
-              "updated_at": "2026-09-17"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -414078,12 +414090,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2024-02-29",
-              "end_date": "2027-09-30",
+              "end_date": "2027-12-30",
               "start_text": "2024-02-29",
-              "end_text": "2027-09-30 (Prognos)",
+              "end_text": "2027-12-30 (Prognos)",
               "reason": "Brist på aktiv substans (API)",
               "alternatives_info": "Utbytbara läkemedel: Fluoxetine Accord, Fluoxetin Viatris, Fluoxetin Teva, Fluoxetine Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFluoxetine Orion - Blister, 100 kapslar (Kommande restsituation)\nFluoxetin Viatris - Burk, 100 kapslar\nFluoxetine Accord - Blister, 100 kapslar (Pågående restsituation)\n\nAlternativ förpackning: Fluoxetine Vitabalans - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ läkemedelsform: Fluoxetin löselig/dispergerbar tablett 20 mg",
-              "updated_at": "2026-10-01"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -459404,7 +459416,7 @@
           "history": {
             "2701": {
               "status": "PV",
-              "price": 453.93
+              "price": 466.93
             },
             "2612": {
               "status": "PV",
@@ -459422,7 +459434,7 @@
           "history": {
             "2701": {
               "status": "R1",
-              "price": 456.02
+              "price": 469.02
             },
             "2612": {
               "status": "R1",
@@ -459440,7 +459452,7 @@
           "history": {
             "2701": {
               "status": "R1",
-              "price": 456.03
+              "price": 469.03
             },
             "2612": {
               "status": "R1",
@@ -459469,7 +459481,7 @@
           "history": {
             "2701": {
               "status": "PV",
-              "price": 1269.94
+              "price": 1282.94
             },
             "2612": {
               "status": "PV",
@@ -459487,7 +459499,7 @@
           "history": {
             "2701": {
               "status": "R1",
-              "price": 1271.59
+              "price": 1284.59
             },
             "2612": {
               "status": "R1",
@@ -459505,7 +459517,7 @@
           "history": {
             "2701": {
               "status": "R1",
-              "price": 1271.49
+              "price": 1284.49
             },
             "2612": {
               "status": "R1",
@@ -459523,7 +459535,7 @@
           "history": {
             "2701": {
               "status": "R1",
-              "price": 1271.58
+              "price": 1284.58
             },
             "2612": {
               "status": "R1",
@@ -462314,12 +462326,12 @@
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
-              "end_date": "2027-01-04",
+              "end_date": "2027-02-01",
               "start_text": "2026-12-21 (Prognos)",
-              "end_text": "2027-01-04 (Prognos)",
+              "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Ipratropium/Salbutamol Neutec, Salipra.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nIpratropium/Salbutamol Neutec - Endosbehållare, 60 st (60 x 2,5 ml)\nSalipra - Endosbehållare, 60 st (60 x 2,5 ml)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande lösning av ipratropium/¿salbutamol när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
-              "updated_at": "2026-11-13"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -534919,7 +534931,7 @@
               "price": 336.49
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 356.49
             },
             "2611": {
@@ -535381,7 +535393,7 @@
               "price": 296.3
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 269.39
             }
           }
@@ -618937,7 +618949,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 260.27
             },
             "2612": {
@@ -653801,7 +653813,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 176.24
             },
             "2612": {
@@ -654716,7 +654728,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 176.24
             },
             "2612": {
@@ -668300,7 +668312,7 @@
               "price": 387.53
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 327.35
             },
             "2611": {
@@ -668454,7 +668466,7 @@
               "price": 420.0
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 415.43
             },
             "2611": {
@@ -668916,7 +668928,7 @@
               "price": 317.09
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 386.69
             },
             "2611": {
@@ -675143,12 +675155,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-07",
-              "end_date": "2026-12-22",
+              "end_date": "2026-12-16",
               "start_text": "2026-12-07",
-              "end_text": "2026-12-22 (Prognos)",
+              "end_text": "2026-12-16 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Methenamine hippurate Orion, Methenamine hippurate EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethenamine hippurate EQL Pharma - Burk, 100 tabletter\nMethenamine hippurate Orion - Burk, 100 tabletter",
-              "updated_at": "2026-11-23"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -741348,12 +741360,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-11-23",
-              "end_date": "2026-12-14",
+              "end_date": "2027-05-03",
               "start_text": "2026-11-23",
-              "end_text": "2026-12-14",
+              "end_text": "2027-05-03 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Moxifloxacin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Moxifloxacin 2care4 (parallellimporterat av 2care4 ApS), Rivomoxi, Avelox (parallellimporterat av Ebb Medical AB), Moxifloxacin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivomoxi - Blister, 5 tabletter\nMoxifloxacin Krka - Blister, 5 tabletter (Pågående restsituation)\nMoxifloxacin 2care4 - Blister, 5 tabletter (parallellimporterat av 2care4 ApS)\nAvelox - Blister, 5 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Moxifloxacin Orion - Blister, 7 tabletter\nMoxifloxacin Orion - Blister, 10 tabletter (Pågående restsituation)",
-              "updated_at": "2026-09-17"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -830094,7 +830106,19 @@
           "company": "Mundipharma AB",
           "origin": "Original",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-22",
+              "end_date": "2027-03-03",
+              "start_text": "2027-01-22 (Prognos)",
+              "end_text": "2027-03-03 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Oxycodone Depot Lannacher, Oxikodon Depot Actavis, Oxycodone Depot 1A Farma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nOxycodone Depot Lannacher - Blister, 98 tabletter\nOxikodon Depot Actavis - Burk, 98 tabletter\n\nAlternativ förpackning: OxyContin - Blister, 28 tabletter",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2701": {
               "status": "R1",
@@ -830725,13 +830749,13 @@
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2026-12-26",
-              "end_date": "2027-01-22",
-              "start_text": "2026-12-26 (Prognos)",
-              "end_text": "2027-01-22 (Prognos)",
+              "start_date": "2026-12-31",
+              "end_date": "2027-01-25",
+              "start_text": "2026-12-31 (Prognos)",
+              "end_text": "2027-01-25 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Oxikodon Actavis, Oxycodone Accord, Oxycodone G.L., Oxycodone Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nOxycodone G.L. - Blister, 14 tabletter\nOxikodon Actavis - Blister (barnskyddande), 14 kapslar\nOxycodone Teva - Blister, 14 kapslar\nOxycodone Accord - Blister, 14 kapslar (Pågående restsituation)\n\nAlternativ förpackning: OxyNorm - Blister, 28 kapslar (Pågående restsituation)\nOxyNorm - Blister, 98 kapslar",
-              "updated_at": "2026-11-30"
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -854247,7 +854271,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-02-15",
+              "end_date": "2027-03-01",
+              "start_text": "2027-02-15 (Prognos)",
+              "end_text": "2027-03-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Paliperidone STADA, Niapelf, Paliperidon Bijon (parallellimporterat av UAB BIJON medica), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Medartuum AB), Paliperidone Exeltis, Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Palmeux, Xeplion, Paliperidon Teva, Paliperidon Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nXeplion - Förfylld spruta, 1 st\nXeplion - Förfylld spruta, 1 st (PD: Abacus Medicine A/S)\nPalmeux - Förfylld spruta, 1 st (Pågående restsituation)\nPaliperidon Teva - Förfylld spruta, 1 st\nPaliperidone STADA - Förfylld spruta, 1 st\nNiapelf - Förfylld spruta, 1 st\nPaliperidon Zentiva - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Medartuum AB)\nPaliperidone Exeltis - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2609": {
               "status": "PV",
@@ -854991,7 +855027,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-02-15",
+              "end_date": "2027-03-01",
+              "start_text": "2027-02-15 (Prognos)",
+              "end_text": "2027-03-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Paliperidone STADA, Niapelf, Paliperidon Bijon (parallellimporterat av UAB BIJON medica), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Medartuum AB), Paliperidone Exeltis, Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Palmeux, Xeplion, Paliperidon Teva, Paliperidon Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nXeplion - Förfylld spruta, 1 st\nXeplion - Förfylld spruta, 1 st (PD: Abacus Medicine A/S)\nPalmeux - Förfylld spruta, 1 st (Pågående restsituation)\nPaliperidon Teva - Förfylld spruta, 1 st\nPaliperidone STADA - Förfylld spruta, 1 st\nNiapelf - Förfylld spruta, 1 st\nPaliperidon Zentiva - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Medartuum AB)\nPaliperidone Exeltis - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -855026,7 +855074,7 @@
               "start_text": "2025-12-09",
               "end_text": "2027-05-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Paliperidon Zentiva, Paliperidone STADA, Niapelf, Paliperidon Bijon (parallellimporterat av UAB BIJON medica), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Medartuum AB), Paliperidone Viatris, Paliperidone Exeltis, Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Xeplion, Paliperidon Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nXeplion - Förfylld spruta, 1 st\nXeplion - Förfylld spruta, 1 st (PD: Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st\nPaliperidone STADA - Förfylld spruta, 1 st\nNiapelf - Förfylld spruta, 1 st\nPaliperidon Zentiva - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Medartuum AB)\nPaliperidone Viatris - Förfylld spruta, 1 st\nPaliperidone Exeltis - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)",
+              "alternatives_info": "Utbytbara läkemedel: Paliperidon Zentiva, Paliperidone STADA, Niapelf, Paliperidon Bijon (parallellimporterat av UAB BIJON medica), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Medartuum AB), Paliperidone Viatris, Paliperidone Exeltis, Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Paliperidon Teva (parallellimporterat av Abacus Medicine A/S), Xeplion, Paliperidon Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nXeplion - Förfylld spruta, 1 st\nXeplion - Förfylld spruta, 1 st (PD: Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st\nPaliperidone STADA - Förfylld spruta, 1 st\nNiapelf - Förfylld spruta, 1 st\nPaliperidon Zentiva - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Medartuum AB)\nPaliperidone Viatris - Förfylld spruta, 1 st (Kommande restsituation)\nPaliperidone Exeltis - Förfylld spruta, 1 st\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)\nPaliperidon Teva - Förfylld spruta, 1 st (parallellimporterat av Abacus Medicine A/S)",
               "updated_at": "2026-10-16"
             }
           ],
@@ -868171,7 +868219,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 99.41
             },
             "2612": {
@@ -869095,7 +869143,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 69.82
             },
             "2612": {
@@ -869193,7 +869241,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 71.92
             },
             "2612": {
@@ -869501,7 +869549,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 99.98
             },
             "2612": {
@@ -870305,7 +870353,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 97.2
             },
             "2612": {
@@ -913482,19 +913530,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Försäljning kommer upphöra permanent",
-              "shortage_type": "Försäljning upphör permanent",
-              "start_date": "2027-02-28",
-              "end_date": "",
-              "start_text": "2027-02-28 (Prognos)",
-              "end_text": "Saknas",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Pramipexol STADA, Pramipexol Zentiva, Oprymea.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPramipexol Zentiva - Blister, 100 tabletter\nOprymea - Blister, 100 tabletter\nPramipexol STADA - Blister, 100 tabletter",
-              "updated_at": "Ingen ändring sedan 2025-11-13"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -922238,7 +922274,7 @@
               "start_date": "2024-11-28",
               "end_date": "2026-12-15",
               "start_text": "2024-11-28",
-              "end_text": "2026-12-15 (Prognos)",
+              "end_text": "2026-12-15",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Pregabalin EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Pregabalin 1A Farma - Blister, 56 kapslar",
               "updated_at": "2026-12-03"
@@ -1027731,7 +1027767,7 @@
               "start_text": "2025-03-06",
               "end_text": "2026-12-17 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 28 tabletter\nZoloft - Blister, 28 tabletter\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 7 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 28 tabletter\nZoloft - Blister, 28 tabletter\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 7 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter",
               "updated_at": "2026-12-03"
             }
           ],
@@ -1028062,7 +1028098,7 @@
               "start_text": "2026-12-01",
               "end_text": "2027-03-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertrone, Sertralin Zentiva, Sertraline Orifarm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertrone, Sertralin Zentiva, Sertraline Orifarm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-10-19"
             }
           ],
@@ -1028382,7 +1028418,7 @@
               "start_text": "2026-05-01",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)",
               "updated_at": "2026-09-29"
             }
           ],
@@ -1028520,7 +1028556,7 @@
               "start_text": "2026-05-01",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Zoloft, Sertralin Amarox, Sertrone, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter\n\nAlternativ förpackning: Sertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-09-29"
             }
           ],
@@ -1028669,19 +1028705,7 @@
           "company": "KRKA Sverige AB",
           "origin": "Generics",
           "packaging": "Burk",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2025-03-06",
-              "end_date": "2026-12-10",
-              "start_text": "2025-03-06",
-              "end_text": "2026-12-10",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nZoloft - Blister, 98 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 30 tabletter (Pågående restsituation)\nSertrone - Blister, 7 tabletter (Pågående restsituation)",
-              "updated_at": "2026-12-03"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "PV",
@@ -1028844,7 +1028868,7 @@
               "start_text": "2026-12-05",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Sertralin Amarox, Sertralin Zentiva, Sertrone.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Zoloft - Blister, 28 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Sertralin Amarox, Sertralin Zentiva, Sertrone.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter\n\nAlternativ förpackning: Zoloft - Blister, 28 tabletter",
               "updated_at": "2026-10-19"
             }
           ],
@@ -1029021,7 +1029045,7 @@
               "start_text": "2025-03-06",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Sertrone - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Blister, 30 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Sertrone - Burk, 100 tabletter\nSertrone - Blister, 30 tabletter (Pågående restsituation)",
               "updated_at": "2026-03-15"
             }
           ],
@@ -1038245,6 +1038269,17 @@
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Simvastatin Brown, Simvastatin Teva, Zocord, Simvastatin Sandoz, Simvastatin Ebb (parallellimporterat av Ebb Medical AB), Simvastatin Bluefish, Simvastatin SUN, Simvastatin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSimvastatin Brown - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Simvastatin Krka - Blister, 100 x 1 tabletter (endos)",
               "updated_at": "2026-11-20"
+            },
+            {
+              "status": "Försäljning kommer upphöra tillfälligt",
+              "shortage_type": "Försäljning upphör tillfälligt",
+              "start_date": "2027-01-01",
+              "end_date": "2028-02-01",
+              "start_text": "2027-01-01 (Prognos)",
+              "end_text": "2028-02-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Simvastatin Brown, Simvastatin Teva, Zocord, Simvastatin Sandoz, Simvastatin Ebb (parallellimporterat av Ebb Medical AB), Simvastatin Bluefish, Simvastatin SUN, Simvastatin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSimvastatin Brown - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Simvastatin Krka - Blister, 100 x 1 tabletter (endos)",
+              "updated_at": "2026-12-14"
             }
           ],
           "history": {
@@ -1170423,7 +1170458,7 @@
               "price": 262.6
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 348.6
             },
             "2611": {
@@ -1170673,7 +1170708,7 @@
               "price": 206.26
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 322.18
             },
             "2611": {
@@ -1170801,7 +1170836,7 @@
               "price": 358.4
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 215.57
             }
           }
@@ -1170819,7 +1170854,7 @@
               "price": 249.89
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 308.72
             },
             "2611": {
@@ -1189470,19 +1189505,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Försäljning kommer upphöra permanent (Kommande avregistrering)",
-              "shortage_type": "Försäljning upphör permanent",
-              "start_date": "2026-12-15",
-              "end_date": "",
-              "start_text": "2026-12-15 (Prognos)",
-              "end_text": "Saknas",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Avregistreringsdatum: 2027-01-31\n\nUtbytbara läkemedel: Voriconazole Sandoz, Voriconazole Accord, Vorikonazol Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nVoriconazole Accord - Blister, 30 tabletter\nVorikonazol Ebb - Blister, 30 tabletter (parallellimporterat av Ebb Medical AB)\nVoriconazole Accord - Blister, 30 x 1 tabletter (endos) (PD: Abacus Medicine A/S)\nVoriconazole Accord - Blister, 30 x 1 tabletter (endos) (PD: 2care4 ApS)\nVoriconazole Accord - Blister, 30 tabletter (PD: Medartuum AB)",
-              "updated_at": "2026-10-27"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -1197701,7 +1197724,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Injektionsflaska",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-05-15",
+              "end_date": "2027-06-30",
+              "start_text": "2027-05-15 (Prognos)",
+              "end_text": "2027-06-30 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Zoledronsyra Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Zoledronic Acid Accord, Zoledronsyra STADA, Zoledronic Acid Teva, Zoledronic Acid Fresenius Kabi, Zometa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nZometa - Injektionsflaska, 1 st (1 x 5 ml)\nZoledronic Acid Teva - Injektionsflaska, 1 st (1 x 5 ml) (glas)\nZoledronic Acid Fresenius Kabi - Injektionsflaska, 1 st (1 x 5 ml)\nZoledronsyra STADA - Injektionsflaska, 1 st (1 x 5 ml) (plast)\nZoledronic Acid Accord - Injektionsflaska, 1 st (1 x 5 ml)\nZoledronic acid Mylan - Injektionsflaska, 1 st (1 x 5 ml) (PD: Ebb Medical AB)\nZoledronsyra Abacus Medicine - Injektionsflaska, 1 st (1 x 5 ml) (parallellimporterat av Abacus Medicine A/S)\n\nAlternativ förpackning: Zoledronic acid Mylan - Injektionsflaska, 1 st (1 x 5 ml) (PD: Ebb Medical AB)",
+              "updated_at": "2026-12-14"
+            }
+          ],
           "history": {
             "2701": {
               "status": "R1",
