@@ -586,19 +586,6 @@
                 ]
             }
         },
-        "Axitinib": {
-            "Tablett": {
-                "1 mg": [
-                    "56"
-                ],
-                "3 mg": [
-                    "56"
-                ],
-                "5 mg": [
-                    "56"
-                ]
-            }
-        },
         "Azatioprin": {
             "Tablett": {
                 "25 mg": [
@@ -831,13 +818,13 @@
             }
         },
         "Brinzolamid + brimonidin": {
-            "Ögondroppar, suspension": {
+            "Ögondroppar": {
                 "10 mg/ml + 2 mg/ml": [
                     "5",
                     "15"
                 ]
             },
-            "Ögondroppar": {
+            "Ögondroppar, suspension": {
                 "10 mg/ml + 2 mg/ml": [
                     "5",
                     "15"
@@ -1222,14 +1209,14 @@
                 ]
             },
             "Munsönderfallande tablett": {
-                "2,5 mg": [
-                    "30",
-                    "90",
-                    "100"
-                ],
                 "5 mg": [
                     "30",
                     "60",
+                    "90",
+                    "100"
+                ],
+                "2,5 mg": [
+                    "30",
                     "90",
                     "100"
                 ]
@@ -1354,13 +1341,14 @@
                 ]
             }
         },
-        "Dokusat + sorbitol": {
-            "Rektallösning": {
-                "1 mg/ml + 250 mg/ml": [
-                    "120",
-                    "240",
-                    "1200",
-                    "2400"
+        "Dimetylfumarat": {
+            "Enterokapsel": {
+                "120 mg": [
+                    "14"
+                ],
+                "240 mg": [
+                    "56",
+                    "168"
                 ]
             }
         },
@@ -1710,14 +1698,6 @@
                 ]
             }
         },
-        "Estradiol + noretisteronacetat": {
-            "Tablett": {
-                "1 mg/0,5 mg": [
-                    "28",
-                    "84"
-                ]
-            }
-        },
         "Etoricoxib": {
             "Tablett": {
                 "120 mg": [
@@ -1758,13 +1738,7 @@
                 "10 mg (Grupp B)": [
                     "30"
                 ],
-                "2,5 mg (Grupp A)": [
-                    "30"
-                ],
                 "2,5 mg (Grupp B)": [
-                    "30"
-                ],
-                "5 mg (Grupp A)": [
                     "30"
                 ],
                 "5 mg (Grupp B)": [
@@ -1777,6 +1751,12 @@
                     "30"
                 ],
                 "5 mg": [
+                    "30"
+                ],
+                "2,5 mg (Grupp A)": [
+                    "30"
+                ],
+                "5 mg (Grupp A)": [
                     "30"
                 ]
             }
@@ -2200,14 +2180,6 @@
                 ]
             }
         },
-        "Glykopyrronium": {
-            "Inhalationspulver, kapsel": {
-                "44 mikrogram": [
-                    "30",
-                    "90"
-                ]
-            }
-        },
         "Hydroklortiazid": {
             "Tablett": {
                 "12,5 mg": [
@@ -2256,14 +2228,6 @@
             "Kapsel": {
                 "500 mg": [
                     "100"
-                ]
-            }
-        },
-        "Hydroxiklorokin": {
-            "Tablett": {
-                "200 mg": [
-                    "100",
-                    "120"
                 ]
             }
         },
@@ -2639,6 +2603,20 @@
                 ]
             }
         },
+        "Karbamid": {
+            "Kräm": {
+                "50 mg/g": [
+                    "500",
+                    "600"
+                ]
+            },
+            "Kutan emulsion": {
+                "50 mg/g": [
+                    "350",
+                    "700"
+                ]
+            }
+        },
         "Karbomer": {
             "Ögongel": {
                 "2 mg/g": [
@@ -2726,7 +2704,7 @@
                 ]
             }
         },
-        "Klobetasolpropionat": {
+        "Klobetasol": {
             "Kräm": {
                 "0,5 mg/g": [
                     "25",
@@ -3397,7 +3375,7 @@
                 ]
             }
         },
-        "Magnesium": {
+        "Magnesiumhydroxid": {
             "Tablett": {
                 "250 mg": [
                     "100",
@@ -3583,7 +3561,7 @@
                 ]
             }
         },
-        "Metenamin": {
+        "Metenaminhippurat": {
             "Tablett": {
                 "1 g": [
                     "20",
@@ -4034,17 +4012,6 @@
                 ]
             }
         },
-        "Nilotinib": {
-            "Kapsel": {
-                "150 mg (Grupp A)": [
-                    "112"
-                ],
-                "200 mg (Grupp A)": [
-                    "112",
-                    "120"
-                ]
-            }
-        },
         "Nitisinon": {
             "Kapsel": {
                 "10 mg": [
@@ -4071,12 +4038,20 @@
                 ]
             }
         },
+        "Noretisteron + estradiol": {
+            "Tablett": {
+                "0,5 mg/1 mg": [
+                    "28",
+                    "84"
+                ]
+            }
+        },
         "Nystatin": {
             "Oral suspension": {
-                "100000 IE/ml": [
+                "100000 IU/ml": [
                     "100"
                 ],
-                "100000 IU/ml": [
+                "100000 IE/ml": [
                     "100"
                 ]
             }
@@ -5622,23 +5597,6 @@
                 ]
             }
         },
-        "Tikagrelor": {
-            "Tablett": {
-                "60 mg": [
-                    "56",
-                    "60",
-                    "168"
-                ],
-                "90 mg": [
-                    "56",
-                    "60",
-                    "100",
-                    "105",
-                    "106",
-                    "168"
-                ]
-            }
-        },
         "Tiotropium": {
             "Inhalationspulver, kapsel": {
                 "18 mikrogram": [
@@ -5797,8 +5755,13 @@
                 ]
             }
         },
-        "Triamcinolohexacetonid": {
+        "Triamcinolonacetonid": {
             "Injektionsvätska, suspension": {
+                "20 mg/ml": [
+                    "1"
+                ]
+            },
+            "Injektionsvätska": {
                 "20 mg/ml": [
                     "1"
                 ]
@@ -5816,20 +5779,6 @@
                 "160 mg/800 mg": [
                     "20",
                     "50"
-                ]
-            }
-        },
-        "Urea": {
-            "Kräm": {
-                "50 mg/g": [
-                    "500",
-                    "600"
-                ]
-            },
-            "Kutan emulsion": {
-                "50 mg/g": [
-                    "350",
-                    "700"
                 ]
             }
         },
@@ -6146,81 +6095,38 @@
                 ]
             }
         },
-        "Karbamid": {
-            "Kräm": {
-                "50 mg/g": [
-                    "500",
-                    "600"
-                ]
-            },
-            "Kutan emulsion": {
-                "50 mg/g": [
-                    "350",
-                    "700"
-                ]
-            }
-        },
-        "Klobetasol": {
-            "Kräm": {
-                "0,5 mg/g": [
-                    "25",
-                    "30",
-                    "100"
-                ]
-            },
-            "Salva": {
-                "0,5 mg/g": [
-                    "25",
-                    "30",
-                    "100"
-                ]
-            }
-        },
-        "Magnesiumhydroxid": {
+        "Hydroxiklorokin": {
             "Tablett": {
-                "250 mg": [
+                "200 mg": [
                     "100",
-                    "105"
+                    "120"
                 ]
             }
         },
-        "Metenaminhippurat": {
+        "Tikagrelor": {
             "Tablett": {
-                "1 g": [
-                    "20",
-                    "100",
-                    "105"
-                ]
-            }
-        },
-        "Noretisteron + estradiol": {
-            "Tablett": {
-                "0,5 mg/1 mg": [
-                    "28",
-                    "84"
-                ]
-            }
-        },
-        "Triamcinolonacetonid": {
-            "Injektionsvätska": {
-                "20 mg/ml": [
-                    "1"
-                ]
-            },
-            "Injektionsvätska, suspension": {
-                "20 mg/ml": [
-                    "1"
-                ]
-            }
-        },
-        "Dimetylfumarat": {
-            "Enterokapsel": {
-                "120 mg": [
-                    "14"
-                ],
-                "240 mg": [
+                "60 mg": [
                     "56",
+                    "60",
                     "168"
+                ],
+                "90 mg": [
+                    "56",
+                    "60",
+                    "100",
+                    "105",
+                    "106",
+                    "168"
+                ]
+            }
+        },
+        "Akamprosat": {
+            "Enterotablett": {
+                "333 mg": [
+                    "84",
+                    "168",
+                    "250",
+                    "504"
                 ]
             }
         },
@@ -6238,6 +6144,56 @@
                 ]
             }
         },
+        "Amfotericin": {
+            "Pulver till infusionsvätska, dispersion": {
+                "50 mg": [
+                    "500"
+                ]
+            }
+        },
+        "Apremilast": {
+            "Tablett": {
+                "10 mg + 20 mg + 30 mg": [
+                    "27"
+                ],
+                "30 mg": [
+                    "56",
+                    "168"
+                ]
+            }
+        },
+        "Axitinib": {
+            "Tablett": {
+                "1 mg": [
+                    "56"
+                ],
+                "3 mg": [
+                    "56"
+                ],
+                "5 mg": [
+                    "56"
+                ]
+            }
+        },
+        "Bexaroten": {
+            "Kapsel, mjuk": {
+                "75 mg": [
+                    "100"
+                ]
+            }
+        },
+        "Buprenorfin + naloxon": {
+            "Resoriblett, sublingual": {
+                "2 mg/0,5 mg": [
+                    "7",
+                    "28"
+                ],
+                "8 mg/2 mg": [
+                    "7",
+                    "28"
+                ]
+            }
+        },
         "Cyanokobalamin (vitamin B12)": {
             "Tablett": {
                 "1 mg": [
@@ -6245,6 +6201,35 @@
                     "105",
                     "250",
                     "1000"
+                ]
+            }
+        },
+        "Denosumab": {
+            "Injektionsvätska": {
+                "120 mg (Grupp B)": [
+                    "1"
+                ]
+            },
+            "Injektionsvätska, förfylld spruta": {
+                "60 mg (Grupp B)": [
+                    "1"
+                ]
+            }
+        },
+        "Dokusat + sorbitol": {
+            "Rektallösning": {
+                "1 mg/ml + 250 mg/ml": [
+                    "120",
+                    "240",
+                    "1200",
+                    "2400"
+                ]
+            }
+        },
+        "Efavirenz + emtricitabin + tenofovirdisoproxil": {
+            "Tablett": {
+                "600 mg/200 mg/245 mg": [
+                    "30"
                 ]
             }
         },
@@ -6262,11 +6247,34 @@
                 ]
             }
         },
+        "Estradiol + noretisteronacetat": {
+            "Tablett": {
+                "1 mg/0,5 mg": [
+                    "28",
+                    "84"
+                ]
+            }
+        },
         "Ezetimib + atorvastatin": {
             "Tablett": {
                 "10 mg/80 mg": [
                     "30",
                     "90"
+                ]
+            }
+        },
+        "Fampridin": {
+            "Depottablett": {
+                "10 mg": [
+                    "28",
+                    "56"
+                ]
+            }
+        },
+        "Flutikasonfuroat": {
+            "Nässpray, suspension": {
+                "27,5 mikrogram/spray": [
+                    "120"
                 ]
             }
         },
@@ -6283,6 +6291,14 @@
                     "100",
                     "105",
                     "1000"
+                ]
+            }
+        },
+        "Glykopyrronium": {
+            "Inhalationspulver, kapsel": {
+                "44 mikrogram": [
+                    "30",
+                    "90"
                 ]
             }
         },
@@ -6345,6 +6361,22 @@
                 ]
             }
         },
+        "Klobetasolpropionat": {
+            "Kräm": {
+                "0,5 mg/g": [
+                    "25",
+                    "30",
+                    "100"
+                ]
+            },
+            "Salva": {
+                "0,5 mg/g": [
+                    "25",
+                    "30",
+                    "100"
+                ]
+            }
+        },
         "Kolekalciferol (Vitamin D3)": {
             "Kapsel, mjuk": {
                 "25000 IE": [
@@ -6378,6 +6410,30 @@
                 ]
             }
         },
+        "Lanreotid": {
+            "Injektionsvätska, förfylld spruta": {
+                "120 mg": [
+                    "0.4"
+                ]
+            }
+        },
+        "Magnesium": {
+            "Tablett": {
+                "250 mg": [
+                    "100",
+                    "105"
+                ]
+            }
+        },
+        "Metenamin": {
+            "Tablett": {
+                "1 g": [
+                    "20",
+                    "100",
+                    "105"
+                ]
+            }
+        },
         "Mikonazol + hydrokortison": {
             "Kräm": {
                 "20 mg/g + 10 mg/g": [
@@ -6386,87 +6442,21 @@
                 ]
             }
         },
-        "Rotigotin": {
-            "Depotplåster": {
-                "2 mg/24 timmar": [
-                    "7",
-                    "28"
-                ],
-                "4 mg/24 timmar": [
-                    "7",
-                    "28"
-                ],
-                "6 mg/24 timmar": [
-                    "28"
-                ],
-                "8 mg/24 timmar": [
-                    "28"
-                ]
-            }
-        },
-        "Akamprosat": {
-            "Enterotablett": {
-                "333 mg": [
-                    "84",
-                    "168",
-                    "250",
-                    "504"
-                ]
-            }
-        },
-        "Apremilast": {
-            "Tablett": {
-                "10 mg + 20 mg + 30 mg": [
-                    "27"
-                ],
-                "30 mg": [
-                    "56",
-                    "168"
-                ]
-            }
-        },
-        "Bexaroten": {
-            "Kapsel, mjuk": {
-                "75 mg": [
-                    "100"
-                ]
-            }
-        },
-        "Buprenorfin + naloxon": {
-            "Resoriblett, sublingual": {
-                "2 mg/0,5 mg": [
-                    "7",
-                    "28"
-                ],
-                "8 mg/2 mg": [
-                    "7",
-                    "28"
-                ]
-            }
-        },
-        "Denosumab": {
-            "Injektionsvätska": {
-                "120 mg (Grupp B)": [
-                    "1"
-                ]
-            },
-            "Injektionsvätska, förfylld spruta": {
-                "60 mg (Grupp B)": [
-                    "1"
-                ]
-            }
-        },
-        "Efavirenz + emtricitabin + tenofovirdisoproxil": {
-            "Tablett": {
-                "600 mg/200 mg/245 mg": [
-                    "30"
-                ]
-            }
-        },
         "Natriumkromoglikat (kromoglicinsyra)": {
             "Ögondroppar, endos": {
                 "40 mg/ml": [
                     "60"
+                ]
+            }
+        },
+        "Nilotinib": {
+            "Kapsel": {
+                "150 mg (Grupp A)": [
+                    "112"
+                ],
+                "200 mg (Grupp A)": [
+                    "112",
+                    "120"
                 ]
             }
         },
@@ -6497,6 +6487,36 @@
                 ]
             }
         },
+        "Rotigotin": {
+            "Depotplåster": {
+                "2 mg/24 timmar": [
+                    "7",
+                    "28"
+                ],
+                "4 mg/24 timmar": [
+                    "7",
+                    "28"
+                ],
+                "6 mg/24 timmar": [
+                    "28"
+                ],
+                "8 mg/24 timmar": [
+                    "28"
+                ]
+            }
+        },
+        "Safinamid": {
+            "Tablett": {
+                "100 mg": [
+                    "30",
+                    "100"
+                ],
+                "50 mg": [
+                    "30",
+                    "100"
+                ]
+            }
+        },
         "Triamcinolonhexacetonid": {
             "Injektionsvätska, suspension": {
                 "20 mg/ml": [
@@ -6504,10 +6524,93 @@
                 ]
             }
         },
-        "Amfotericin": {
-            "Pulver till infusionsvätska, dispersion": {
-                "50 mg": [
-                    "500"
+        "Urea": {
+            "Kräm": {
+                "50 mg/g": [
+                    "500",
+                    "600"
+                ]
+            },
+            "Kutan emulsion": {
+                "50 mg/g": [
+                    "350",
+                    "700"
+                ]
+            }
+        },
+        "Triamcinolohexacetonid": {
+            "Injektionsvätska, suspension": {
+                "20 mg/ml": [
+                    "1"
+                ]
+            }
+        },
+        "Alendronat": {
+            "Tablett": {
+                "70 mg": [
+                    "4",
+                    "12",
+                    "100"
+                ]
+            }
+        },
+        "Alendronat + kolekalciferol": {
+            "Tablett": {
+                "70 mg + 2800 IE": [
+                    "12"
+                ]
+            }
+        },
+        "Lantankarbonat": {
+            "Tuggtablett": {
+                "1000 mg": [
+                    "90"
+                ],
+                "500 mg": [
+                    "90"
+                ],
+                "750 mg": [
+                    "90"
+                ]
+            }
+        },
+        "Natriumkromoglikat": {
+            "Ögondroppar, endos": {
+                "40 mg/ml": [
+                    "60"
+                ]
+            }
+        },
+        "Pamidronat": {
+            "Koncentrat till infusionsvätska": {
+                "3 mg/ml": [
+                    "5",
+                    "10",
+                    "20",
+                    "25",
+                    "30"
+                ]
+            }
+        },
+        "Risedronat": {
+            "Tablett": {
+                "35 mg": [
+                    "12"
+                ]
+            }
+        },
+        "Tiotropiumbromid": {
+            "Inhalationspulver, kapsel": {
+                "18 mikrogram": [
+                    "30",
+                    "90"
+                ]
+            }
+        },
+        "Triamcinolon": {
+            "Injektionsvätska": {
+                "20 mg/ml": [
+                    "1"
                 ]
             }
         },
@@ -6537,21 +6640,6 @@
                 ]
             }
         },
-        "Fampridin": {
-            "Depottablett": {
-                "10 mg": [
-                    "28",
-                    "56"
-                ]
-            }
-        },
-        "Flutikasonfuroat": {
-            "Nässpray, suspension": {
-                "27,5 mikrogram/spray": [
-                    "120"
-                ]
-            }
-        },
         "Indakaterol + glykopyrronium": {
             "Inhalationspulver, kapsel": {
                 "85 mikrogram/43 mikrogram": [
@@ -6569,55 +6657,10 @@
                 ]
             }
         },
-        "Lanreotid": {
-            "Injektionsvätska, förfylld spruta": {
-                "120 mg": [
-                    "0.4"
-                ]
-            }
-        },
-        "Safinamid": {
+        "Fludrokortisonacetat": {
             "Tablett": {
-                "100 mg": [
-                    "30",
+                "0,1 mg": [
                     "100"
-                ],
-                "50 mg": [
-                    "30",
-                    "100"
-                ]
-            }
-        },
-        "Alendronat": {
-            "Tablett": {
-                "70 mg": [
-                    "4",
-                    "12",
-                    "100"
-                ]
-            }
-        },
-        "Alendronat + kolecalciferol": {
-            "Tablett": {
-                "70 mg + 2800 IE": [
-                    "12"
-                ]
-            }
-        },
-        "Alfakalcidol": {
-            "Kapsel": {
-                "0,5 mikrogram (Grupp A)": [
-                    "100"
-                ]
-            }
-        },
-        "Capecitabin": {
-            "Tablett": {
-                "150 mg": [
-                    "60"
-                ],
-                "500 mg": [
-                    "120"
                 ]
             }
         },
@@ -6698,19 +6741,6 @@
                 ]
             }
         },
-        "Lantankarbonat": {
-            "Tuggtablett": {
-                "1000 mg": [
-                    "90"
-                ],
-                "500 mg": [
-                    "90"
-                ],
-                "750 mg": [
-                    "90"
-                ]
-            }
-        },
         "Mometason": {
             "Kräm": {
                 "1 mg/g": [
@@ -6739,57 +6769,27 @@
                 ]
             }
         },
-        "Natriumkromoglikat": {
-            "Ögondroppar, endos": {
-                "40 mg/ml": [
-                    "60"
-                ]
-            }
-        },
-        "Pamidronat": {
-            "Koncentrat till infusionsvätska": {
-                "3 mg/ml": [
-                    "5",
-                    "10",
-                    "20",
-                    "25",
-                    "30"
-                ]
-            }
-        },
-        "Risedronat": {
+        "Alendronat + kolecalciferol": {
             "Tablett": {
-                "35 mg": [
+                "70 mg + 2800 IE": [
                     "12"
                 ]
             }
         },
-        "Tiotropiumbromid": {
-            "Inhalationspulver, kapsel": {
-                "18 mikrogram": [
-                    "30",
-                    "90"
-                ]
-            }
-        },
-        "Triamcinolon": {
-            "Injektionsvätska": {
-                "20 mg/ml": [
-                    "1"
-                ]
-            }
-        },
-        "Fludrokortisonacetat": {
-            "Tablett": {
-                "0,1 mg": [
+        "Alfakalcidol": {
+            "Kapsel": {
+                "0,5 mikrogram (Grupp A)": [
                     "100"
                 ]
             }
         },
-        "Alendronat + kolekalciferol": {
+        "Capecitabin": {
             "Tablett": {
-                "70 mg + 2800 IE": [
-                    "12"
+                "150 mg": [
+                    "60"
+                ],
+                "500 mg": [
+                    "120"
                 ]
             }
         }
