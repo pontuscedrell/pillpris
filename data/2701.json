@@ -46322,25 +46322,6 @@
         "Utbytesgrupps ID":114031
     },
     {
-        "Status":"PV",
-        "Produktnamn":"Everolimus STADA",
-        "Varunummer":160947,
-        "Styrka":"2,5 mg (Grupp B)",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Everolimus",
-        "Beredningsform":"Tablett",
-        "Storlek":30.0,
-        "Apotekens inköpspris":4500.0,
-        "Försäljningspris":4673.75,
-        "Inköpspris per minsta enhet":150.0,
-        "Försäljningspris per minsta enhet":155.79,
-        "NPL ID":20161201000108,
-        "NPL pack ID":20170412100125,
-        "Ursprung":"Generics",
-        "Företag":"STADA Nordic ApS",
-        "Utbytesgrupps ID":114031
-    },
-    {
         "Status":"Nej",
         "Produktnamn":"Everolimus Sandoz",
         "Varunummer":372895,
@@ -46357,6 +46338,25 @@
         "NPL pack ID":20180314100093,
         "Ursprung":"Generics",
         "Företag":"Sandoz A\/S",
+        "Utbytesgrupps ID":114031
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Everolimus STADA",
+        "Varunummer":160947,
+        "Styrka":"2,5 mg (Grupp B)",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Everolimus",
+        "Beredningsform":"Tablett",
+        "Storlek":30.0,
+        "Apotekens inköpspris":4500.0,
+        "Försäljningspris":4673.75,
+        "Inköpspris per minsta enhet":150.0,
+        "Försäljningspris per minsta enhet":155.79,
+        "NPL ID":20161201000108,
+        "NPL pack ID":20170412100125,
+        "Ursprung":"Generics",
+        "Företag":"STADA Nordic ApS",
         "Utbytesgrupps ID":114031
     },
     {

@@ -9995,25 +9995,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Aripiprazole Zentiva",
-        "Varunummer":34829,
-        "Styrka":"5 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Aripiprazol",
-        "Beredningsform":"Tablett",
-        "Storlek":28.0,
-        "Apotekens inköpspris":18.45,
-        "Försäljningspris":73.39,
-        "Inköpspris per minsta enhet":0.66,
-        "Försäljningspris per minsta enhet":2.62,
-        "NPL ID":20140730000049,
-        "NPL pack ID":20140821100849,
-        "Ursprung":"Generics",
-        "Företag":"Zentiva Denmark ApS",
-        "Utbytesgrupps ID":111951
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Aripiprazol STADA",
         "Varunummer":37768,
         "Styrka":"5 mg",
@@ -10032,7 +10013,7 @@
         "Utbytesgrupps ID":111951
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Aripiprazole Accord",
         "Varunummer":555881,
         "Styrka":"5 mg",
@@ -10051,7 +10032,7 @@
         "Utbytesgrupps ID":111951
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Aripiprazol Krka",
         "Varunummer":184731,
         "Styrka":"5 mg",
@@ -10067,6 +10048,25 @@
         "NPL pack ID":20140911100360,
         "Ursprung":"Generics",
         "Företag":"KRKA Sverige AB",
+        "Utbytesgrupps ID":111951
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Aripiprazole Zentiva",
+        "Varunummer":34829,
+        "Styrka":"5 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Aripiprazol",
+        "Beredningsform":"Tablett",
+        "Storlek":28.0,
+        "Apotekens inköpspris":18.45,
+        "Försäljningspris":73.39,
+        "Inköpspris per minsta enhet":0.66,
+        "Försäljningspris per minsta enhet":2.62,
+        "NPL ID":20140730000049,
+        "NPL pack ID":20140821100849,
+        "Ursprung":"Generics",
+        "Företag":"Zentiva Denmark ApS",
         "Utbytesgrupps ID":111951
     },
     {
@@ -11192,25 +11192,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Atomoxetin Glenmark",
-        "Varunummer":105978,
-        "Styrka":"18 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Atomoxetin",
-        "Beredningsform":"Kapsel",
-        "Storlek":28.0,
-        "Apotekens inköpspris":85.06,
-        "Försäljningspris":146.29,
-        "Inköpspris per minsta enhet":3.04,
-        "Försäljningspris per minsta enhet":5.22,
-        "NPL ID":20170531000023,
-        "NPL pack ID":20171027100494,
-        "Ursprung":"Generics",
-        "Företag":"Glenmark Pharmaceuticals Nordic AB",
-        "Utbytesgrupps ID":112132
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Atomoxetin Actavis",
         "Varunummer":401981,
         "Styrka":"18 mg",
@@ -11229,7 +11210,7 @@
         "Utbytesgrupps ID":112132
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Atomoxetine STADA",
         "Varunummer":437007,
         "Styrka":"18 mg",
@@ -11245,6 +11226,44 @@
         "NPL pack ID":20171025100601,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
+        "Utbytesgrupps ID":112132
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Atomoxetin Orion",
+        "Varunummer":450042,
+        "Styrka":"18 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Atomoxetin",
+        "Beredningsform":"Kapsel",
+        "Storlek":28.0,
+        "Apotekens inköpspris":197.06,
+        "Försäljningspris":262.21,
+        "Inköpspris per minsta enhet":7.04,
+        "Försäljningspris per minsta enhet":9.36,
+        "NPL ID":20170713000063,
+        "NPL pack ID":20171025100205,
+        "Ursprung":"Generics",
+        "Företag":"Orion Pharma AB",
+        "Utbytesgrupps ID":112132
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Atomoxetin Glenmark",
+        "Varunummer":105978,
+        "Styrka":"18 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Atomoxetin",
+        "Beredningsform":"Kapsel",
+        "Storlek":28.0,
+        "Apotekens inköpspris":85.06,
+        "Försäljningspris":146.29,
+        "Inköpspris per minsta enhet":3.04,
+        "Försäljningspris per minsta enhet":5.22,
+        "NPL ID":20170531000023,
+        "NPL pack ID":20171027100494,
+        "Ursprung":"Generics",
+        "Företag":"Glenmark Pharmaceuticals Nordic AB",
         "Utbytesgrupps ID":112132
     },
     {
@@ -11264,25 +11283,6 @@
         "NPL pack ID":20180130100307,
         "Ursprung":"Generics",
         "Företag":"Accord Healthcare AB",
-        "Utbytesgrupps ID":112132
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Atomoxetin Orion",
-        "Varunummer":450042,
-        "Styrka":"18 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Atomoxetin",
-        "Beredningsform":"Kapsel",
-        "Storlek":28.0,
-        "Apotekens inköpspris":197.06,
-        "Försäljningspris":262.21,
-        "Inköpspris per minsta enhet":7.04,
-        "Försäljningspris per minsta enhet":9.36,
-        "NPL ID":20170713000063,
-        "NPL pack ID":20171025100205,
-        "Ursprung":"Generics",
-        "Företag":"Orion Pharma AB",
         "Utbytesgrupps ID":112132
     },
     {
@@ -26772,25 +26772,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Ciprofloxacin Hexal",
-        "Varunummer":500508,
-        "Styrka":"750 mg",
-        "Förpackningsstorleksgrupp":"T16",
-        "Substans":"Ciprofloxacin",
-        "Beredningsform":"Tablett",
-        "Storlek":20.0,
-        "Apotekens inköpspris":149.99,
-        "Försäljningspris":213.49,
-        "Inköpspris per minsta enhet":7.5,
-        "Försäljningspris per minsta enhet":10.67,
-        "NPL ID":20020308000322,
-        "NPL pack ID":20020308100794,
-        "Ursprung":"Generics",
-        "Företag":"Sandoz A\/S",
-        "Utbytesgrupps ID":111898
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Ciprofloxacin Krka",
         "Varunummer":65978,
         "Styrka":"750 mg",
@@ -26809,7 +26790,7 @@
         "Utbytesgrupps ID":111898
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Ciprofloxacin Accord",
         "Varunummer":135726,
         "Styrka":"750 mg",
@@ -26828,7 +26809,7 @@
         "Utbytesgrupps ID":111898
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Ciprofloxacin Orion",
         "Varunummer":424882,
         "Styrka":"750 mg",
@@ -26844,6 +26825,25 @@
         "NPL pack ID":20160816100142,
         "Ursprung":"Generics",
         "Företag":"Orion Pharma AB",
+        "Utbytesgrupps ID":111898
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Ciprofloxacin Hexal",
+        "Varunummer":500508,
+        "Styrka":"750 mg",
+        "Förpackningsstorleksgrupp":"T16",
+        "Substans":"Ciprofloxacin",
+        "Beredningsform":"Tablett",
+        "Storlek":20.0,
+        "Apotekens inköpspris":149.99,
+        "Försäljningspris":213.49,
+        "Inköpspris per minsta enhet":7.5,
+        "Försäljningspris per minsta enhet":10.67,
+        "NPL ID":20020308000322,
+        "NPL pack ID":20020308100794,
+        "Ursprung":"Generics",
+        "Företag":"Sandoz A\/S",
         "Utbytesgrupps ID":111898
     },
     {
@@ -130151,25 +130151,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Ropinirol 2care4",
-        "Varunummer":527302,
-        "Styrka":"2 mg",
-        "Förpackningsstorleksgrupp":"T22",
-        "Substans":"Ropinirol",
-        "Beredningsform":"Depottablett",
-        "Storlek":84.0,
-        "Apotekens inköpspris":221.0,
-        "Försäljningspris":286.99,
-        "Inköpspris per minsta enhet":2.63,
-        "Försäljningspris per minsta enhet":3.42,
-        "NPL ID":20210521000050,
-        "NPL pack ID":20211025100086,
-        "Ursprung":"ParallelImport",
-        "Företag":"2care4 ApS",
-        "Utbytesgrupps ID":112483
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Ropinirol Krka",
         "Varunummer":579635,
         "Styrka":"2 mg",
@@ -130188,7 +130169,7 @@
         "Utbytesgrupps ID":112483
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Ropinirol Ebb",
         "Varunummer":122573,
         "Styrka":"2 mg",
@@ -130204,6 +130185,25 @@
         "NPL pack ID":20200121100052,
         "Ursprung":"ParallelImport",
         "Företag":"Ebb Medical AB",
+        "Utbytesgrupps ID":112483
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Ropinirol 2care4",
+        "Varunummer":527302,
+        "Styrka":"2 mg",
+        "Förpackningsstorleksgrupp":"T22",
+        "Substans":"Ropinirol",
+        "Beredningsform":"Depottablett",
+        "Storlek":84.0,
+        "Apotekens inköpspris":221.0,
+        "Försäljningspris":286.99,
+        "Inköpspris per minsta enhet":2.63,
+        "Försäljningspris per minsta enhet":3.42,
+        "NPL ID":20210521000050,
+        "NPL pack ID":20211025100086,
+        "Ursprung":"ParallelImport",
+        "Företag":"2care4 ApS",
         "Utbytesgrupps ID":112483
     },
     {
@@ -146091,7 +146091,7 @@
         "Utbytesgrupps ID":112815
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Tolterodin STADA",
         "Varunummer":30797,
         "Styrka":"4 mg",
