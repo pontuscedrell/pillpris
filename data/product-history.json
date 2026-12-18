@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:16:04.040349+00:00",
+  "generatedAt": "2026-12-18T10:55:46.438033+00:00",
   "months": [
     2701,
     2612,
@@ -54436,7 +54436,7 @@
               "start_text": "2026-11-27",
               "end_text": "2027-01-08 (Prognos)",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
-              "alternatives_info": "Utbytbara läkemedel: Apixaban Zentiva, Apixaban Orion, Apixaban Glenmark, Apixaban Teva, Apixaban Accord, Apixaban Sandoz, Apixaban STADA, Apixaban Viatris, Apixaban Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nApixaban Teva - Blister, 100 x 1 tabletter (endos)\nApixaban Accord - Blister, 100 tabletter\nApixaban Sandoz - Blister, 100 tabletter\nApixaban STADA - Blister, 100 tabletter\nApixaban Krka - Blister, 100 tabletter\nApixaban Zentiva - Blister, 100 tabletter\nApixaban Orion - Blister, 100 tabletter\nApixaban Glenmark - Blister, 100 x 1 tabletter (endos)\nApixaban Teva - Burk, 100 tabletter (utan bomull)\n\nAlternativ förpackning: Eliquis - Blister, 14 tabletter\nEliquis - Blister, 168 tabletter\nEliquis - Blister, 56 tabletter\nEliquis - Blister, 28 tabletter\nEliquis - Blister, 168 tabletter (PD: Abacus Medicine A/S)",
+              "alternatives_info": "Utbytbara läkemedel: Apixaban Zentiva, Apixaban Orion, Apixaban Medical Valley, Apixaban Glenmark, Apixaban Teva, Apixaban Sandoz, Apixaban STADA, Apixaban Viatris, Apixaban Krka, Apixaban Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nApixaban Teva - Blister, 100 x 1 tabletter (endos)\nApixaban Accord - Blister, 100 tabletter\nApixaban Sandoz - Blister, 100 tabletter\nApixaban STADA - Blister, 100 tabletter\nApixaban Krka - Blister, 100 tabletter\nApixaban Zentiva - Blister, 100 tabletter\nApixaban Orion - Blister, 100 tabletter\nApixaban Glenmark - Blister, 100 x 1 tabletter (endos)\nApixaban Teva - Burk, 100 tabletter (utan bomull)\n\nAlternativ förpackning: Eliquis - Blister, 14 tabletter\nEliquis - Blister, 168 tabletter\nEliquis - Blister, 56 tabletter\nEliquis - Blister, 28 tabletter\nEliquis - Blister, 168 tabletter (PD: Abacus Medicine A/S)",
               "updated_at": "2026-12-11"
             }
           ],
@@ -212863,7 +212863,7 @@
               "start_text": "2026-04-24",
               "end_text": "2027-01-29 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir STADA, Darunavir Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 60 tabletter\nDarunavir Krka - Burk, 60 (2x30) tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir STADA, Darunavir Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 60 tabletter (Pågående restsituation)\nDarunavir Krka - Burk, 60 (2x30) tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter",
               "updated_at": "2026-06-29"
             }
           ],
@@ -213025,7 +213025,7 @@
               "start_text": "2025-09-16",
               "end_text": "2027-01-28 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir STADA, Darunavir Glenmark.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 60 tabletter\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter\nDarunavir Glenmark - Burk, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir STADA, Darunavir Glenmark.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 60 tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter\nDarunavir Glenmark - Burk, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -213394,7 +213394,19 @@
           "company": "STADA Nordic ApS",
           "origin": "Generics",
           "packaging": "Burk",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-17",
+              "end_date": "2027-02-28",
+              "start_text": "2026-12-17",
+              "end_text": "2027-02-28 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir Glenmark, Darunavir Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir Krka - Burk, 60 (2x30) tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter\nDarunavir Glenmark - Burk, 60 tabletter (Pågående restsituation)",
+              "updated_at": "2026-12-17"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -218884,12 +218896,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-01",
-              "end_date": "2027-01-15",
+              "end_date": "2027-02-28",
               "start_text": "2026-12-01",
-              "end_text": "2027-01-15 (Prognos)",
+              "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Dasatinib Accord Healthcare, Dasatinib Sandoz, Sprycel, Dasatinib Krka, Dasatinib Viatris, Dasatinib Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSprycel - Burk, 60 tabletter (PD: Abacus Medicine A/S)\nDasatinib Sandoz - Blister, 60 x 1 tabletter (endos)\nDasatinib Krka - Blister, 60 tabletter (Pågående restsituation)\nDasatinib Viatris - Burk, 60 tabletter\nDasatinib Zentiva - Blister, 60 tabletter\nDasatinib Accord Healthcare - Blister, 60 x 1 tabletter (endos)",
-              "updated_at": "2026-09-22"
+              "updated_at": "2026-12-17"
             }
           ],
           "history": {
@@ -220670,12 +220682,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-01",
-              "end_date": "2027-01-15",
+              "end_date": "2027-02-28",
               "start_text": "2026-12-01",
-              "end_text": "2027-01-15 (Prognos)",
+              "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Dasatinib Sandoz, Dasatinib Krka, Dasatinib Viatris, Dasatinib Avansor, Dasatinib Zentiva, Dasatinib Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDasatinib Teva - Burk, 60 tabletter\nDasatinib Sandoz - Blister, 60 x 1 tabletter (endos) (Pågående restsituation)\nDasatinib Krka - Blister, 60 tabletter\nDasatinib Avansor - Blister, 60 tabletter\nDasatinib Viatris - Burk, 60 tabletter\nDasatinib Zentiva - Blister, 60 tabletter",
-              "updated_at": "2026-09-22"
+              "updated_at": "2026-12-17"
             }
           ],
           "history": {
@@ -253001,19 +253013,7 @@
           "company": "Avia Pharma AB",
           "origin": "Original",
           "packaging": "Burk",
-          "shortages": [
-            {
-              "status": "Kommande restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-12-31",
-              "end_date": "2027-02-01",
-              "start_text": "2026-12-31 (Prognos)",
-              "end_text": "2027-02-01 (Prognos)",
-              "reason": "Brist på aktiv substans (API)",
-              "alternatives_info": "Utbytbara läkemedel: Dimetikon Cooper.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDimetikon Cooper - Burk, 100 kapslar\n\nAlternativ förpackning: Buminifom - Burk, 250 kapslar",
-              "updated_at": "2026-12-08"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "R1",
@@ -376502,7 +376502,7 @@
               "start_text": "2027-01-25 (Prognos)",
               "end_text": "2027-03-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Fentanyl ratiopharm, Fentanyl Sandoz, Matrifen, Fentanyl Lavipharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFentanyl Sandoz - Påse, 16 x 1 plåster\nFentanyl Lavipharm - Påse, 16 x 1 plåster\nFentanyl ratiopharm - Påse, 16 x 1 plåster (Pågående restsituation)\n\nAlternativ förpackning: Fentanyl Orion - Påse, 5 x 1 plåster\nFentanyl Orion - Påse, 10 x 1 plåster",
+              "alternatives_info": "Utbytbara läkemedel: Fentanyl ratiopharm, Fentanyl Sandoz, Matrifen, Fentanyl Lavipharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFentanyl Sandoz - Påse, 16 x 1 plåster\nFentanyl Lavipharm - Påse, 16 x 1 plåster\nFentanyl ratiopharm - Påse, 16 x 1 plåster\n\nAlternativ förpackning: Fentanyl Orion - Påse, 5 x 1 plåster\nFentanyl Orion - Påse, 10 x 1 plåster",
               "updated_at": "2026-11-17"
             }
           ],
@@ -376659,19 +376659,7 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-01",
-              "end_date": "2027-01-01",
-              "start_text": "2026-11-01",
-              "end_text": "2027-01-01 (Prognos)",
-              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Fentanyl Sandoz, Matrifen, Fentanyl Lavipharm, Fentanyl Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFentanyl Lavipharm - Påse, 16 x 1 plåster\nFentanyl Orion - Påse, 16 x 1 plåster (Kommande restsituation)\nFentanyl Sandoz - Påse, 16 x 1 plåster\n\nAlternativ förpackning: Fentanyl ratiopharm - Påse, 5 x 1 plåster\nFentanyl ratiopharm - Påse, 10 x 1 plåster",
-              "updated_at": "2026-10-21"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "PV",
@@ -866562,19 +866550,7 @@
           "company": "Haleon Denmark ApS",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-09",
-              "end_date": "2026-12-21",
-              "start_text": "2026-11-09",
-              "end_text": "2026-12-21 (Prognos)",
-              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Paracetamol EQL Pharma, Paracut Forte, Paracetamol Zentiva, Panodil Forte, Paracetamol Evolan, Paracetamol Krka, Paracetamol Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nParacetamol Krka - Burk, 105 tabletter\nParacut Forte - Burk, 100 tabletter\nAlvedon forte - Burk, 100 tabletter\nParacetamol Medical Valley - Burk, 105 tabletter\nParacetamol Evolan - Burk, 105 tabletter\nParacetamol Zentiva - Blister, 100 tabletter\nPanodil Forte - Burk, 105 tabletter\nParacetamol EQL Pharma - Burk, 105 tabletter\n\nAlternativ förpackning: Alvedon forte - Burk, 100 tabletter\nAlvedon forte - Blister, 50 x 1 tablett (endos)",
-              "updated_at": "2026-11-23"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -1108361,7 +1108337,7 @@
               "start_text": "2026-12-06",
               "end_text": "2027-03-04 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir disoproxil STADA, Tenofovir Disoproxil Viatris, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir disoproxil STADA - Burk, 30 tabletter\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir disoproxil STADA, Tenofovir Disoproxil Viatris, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir disoproxil STADA - Burk, 30 tabletter (Kommande restsituation)\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
               "updated_at": "2026-11-24"
             }
           ],
@@ -1108518,7 +1108494,19 @@
           "company": "STADA Nordic ApS",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-23",
+              "end_date": "2027-02-28",
+              "start_text": "2026-12-23 (Prognos)",
+              "end_text": "2027-02-28 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir Disoproxil Viatris, Tenofovir disoproxil Sandoz, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Sandoz - Burk, 30 tabletter (Pågående restsituation)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
+              "updated_at": "2026-12-17"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
