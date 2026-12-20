@@ -43492,6 +43492,44 @@
     },
     {
         "Status":"Nej",
+        "Produktnamn":"Nexium",
+        "Varunummer":462162,
+        "Styrka":"10 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Esomeprazol",
+        "Beredningsform":"Enterogranulat till oral suspension, dospåse",
+        "Storlek":28.0,
+        "Apotekens inköpspris":271.04,
+        "Försäljningspris":338.78,
+        "Inköpspris per minsta enhet":9.68,
+        "Försäljningspris per minsta enhet":12.1,
+        "NPL ID":20211004000024,
+        "NPL pack ID":20220330100094,
+        "Ursprung":"ParallelImport",
+        "Företag":"Abacus Medicine A\/S",
+        "Utbytesgrupps ID":111073
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Nexium",
+        "Varunummer":462162,
+        "Styrka":"10 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Esomeprazol",
+        "Beredningsform":"Enterogranulat till oral suspension, dospåse",
+        "Storlek":28.0,
+        "Apotekens inköpspris":271.04,
+        "Försäljningspris":338.78,
+        "Inköpspris per minsta enhet":9.68,
+        "Försäljningspris per minsta enhet":12.1,
+        "NPL ID":20211004000062,
+        "NPL pack ID":20220331100307,
+        "Ursprung":"ParallelImport",
+        "Företag":"Abacus Medicine A\/S",
+        "Utbytesgrupps ID":111073
+    },
+    {
+        "Status":"Nej",
         "Produktnamn":"Esomeprazole Orifarm",
         "Varunummer":198677,
         "Styrka":"10 mg",
@@ -60002,7 +60040,7 @@
         "Utbytesgrupps ID":112311
     },
     {
-        "Status":"R1",
+        "Status":"Nej",
         "Produktnamn":"Ultibro Breezhaler",
         "Varunummer":473807,
         "Styrka":"85 mikrogram\/43 mikrogram",
@@ -60021,7 +60059,7 @@
         "Utbytesgrupps ID":112311
     },
     {
-        "Status":"R1",
+        "Status":"Nej",
         "Produktnamn":"Ultibro Breezhaler",
         "Varunummer":458314,
         "Styrka":"85 mikrogram\/43 mikrogram",
@@ -60078,7 +60116,7 @@
         "Utbytesgrupps ID":112311
     },
     {
-        "Status":"R1",
+        "Status":"Nej",
         "Produktnamn":"Ultibro Breezhaler",
         "Varunummer":175218,
         "Styrka":"85 mikrogram\/43 mikrogram",
@@ -60097,7 +60135,7 @@
         "Utbytesgrupps ID":112311
     },
     {
-        "Status":"R1",
+        "Status":"Nej",
         "Produktnamn":"Ultibro Breezhaler",
         "Varunummer":371570,
         "Styrka":"85 mikrogram\/43 mikrogram",
@@ -126788,25 +126826,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Rivaroxaban Avansor",
-        "Varunummer":142348,
-        "Styrka":"20 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Rivaroxaban",
-        "Beredningsform":"Tablett\/Kapsel",
-        "Storlek":98.0,
-        "Apotekens inköpspris":12.5,
-        "Försäljningspris":66.81,
-        "Inköpspris per minsta enhet":0.13,
-        "Försäljningspris per minsta enhet":0.68,
-        "NPL ID":20190701000134,
-        "NPL pack ID":20200901100401,
-        "Ursprung":"Generics",
-        "Företag":"Avansor Pharma Oy",
-        "Utbytesgrupps ID":111389
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Rivaroxaban Reddy",
         "Varunummer":548631,
         "Styrka":"20 mg",
@@ -126825,7 +126844,7 @@
         "Utbytesgrupps ID":111389
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Rivaroxaban Accord",
         "Varunummer":120546,
         "Styrka":"20 mg",
@@ -126844,7 +126863,7 @@
         "Utbytesgrupps ID":111389
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Rivaroxaban STADA",
         "Varunummer":137789,
         "Styrka":"20 mg",
@@ -126860,6 +126879,25 @@
         "NPL pack ID":20210608100765,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
+        "Utbytesgrupps ID":111389
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Rivaroxaban Avansor",
+        "Varunummer":142348,
+        "Styrka":"20 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Rivaroxaban",
+        "Beredningsform":"Tablett\/Kapsel",
+        "Storlek":98.0,
+        "Apotekens inköpspris":12.5,
+        "Försäljningspris":66.81,
+        "Inköpspris per minsta enhet":0.13,
+        "Försäljningspris per minsta enhet":0.68,
+        "NPL ID":20190701000134,
+        "NPL pack ID":20200901100401,
+        "Ursprung":"Generics",
+        "Företag":"Avansor Pharma Oy",
         "Utbytesgrupps ID":111389
     },
     {
@@ -128898,25 +128936,6 @@
     {
         "Status":"PV",
         "Produktnamn":"Rivastigmine Sandoz",
-        "Varunummer":507971,
-        "Styrka":"2 mg\/ml",
-        "Förpackningsstorleksgrupp":"M120",
-        "Substans":"Rivastigmin",
-        "Beredningsform":"Oral lösning",
-        "Storlek":120.0,
-        "Apotekens inköpspris":669.69,
-        "Försäljningspris":747.68,
-        "Inköpspris per minsta enhet":5.58,
-        "Försäljningspris per minsta enhet":6.23,
-        "NPL ID":20090506000158,
-        "NPL pack ID":20210707100017,
-        "Ursprung":"ParallelDistribution",
-        "Företag":"Abacus Medicine A\/S",
-        "Utbytesgrupps ID":111941
-    },
-    {
-        "Status":"R1",
-        "Produktnamn":"Rivastigmine Sandoz",
         "Varunummer":467040,
         "Styrka":"2 mg\/ml",
         "Förpackningsstorleksgrupp":"M120",
@@ -128934,7 +128953,7 @@
         "Utbytesgrupps ID":111941
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Exelon®",
         "Varunummer":491639,
         "Styrka":"2 mg\/ml",
@@ -128950,6 +128969,25 @@
         "NPL pack ID":19990602100018,
         "Ursprung":"Original",
         "Företag":"Novartis Sverige AB",
+        "Utbytesgrupps ID":111941
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Rivastigmine Sandoz",
+        "Varunummer":507971,
+        "Styrka":"2 mg\/ml",
+        "Förpackningsstorleksgrupp":"M120",
+        "Substans":"Rivastigmin",
+        "Beredningsform":"Oral lösning",
+        "Storlek":120.0,
+        "Apotekens inköpspris":669.69,
+        "Försäljningspris":747.68,
+        "Inköpspris per minsta enhet":5.58,
+        "Försäljningspris per minsta enhet":6.23,
+        "NPL ID":20090506000158,
+        "NPL pack ID":20210707100017,
+        "Ursprung":"ParallelDistribution",
+        "Företag":"Abacus Medicine A\/S",
         "Utbytesgrupps ID":111941
     },
     {
