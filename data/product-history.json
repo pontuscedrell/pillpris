@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:47:16.948993+00:00",
+  "generatedAt": "2026-12-21T12:33:33.511044+00:00",
   "months": [
     2701,
     2612,
@@ -123962,7 +123962,7 @@
               "start_text": "2026-12-17",
               "end_text": "2027-03-10 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Casodex (parallellimporterat av Orifarm AB), Bicalustad, Bicalutamide Accord, Bicalutamide Orion, Bicalutamide Teva, Bicalutamide Bluefish, Casodex.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBicalutamide Teva - Blister, 100 tabletter\nBicalutamide Bluefish - Blister, 100 tabletter\nBicalutamide Orion - Blister, 100 tabletter (Kommande restsituation)\nBicalutamide Accord - Blister, 100 tabletter\n\nAlternativ förpackning: Bicalutamid Sandoz - Blister, 30 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Casodex (parallellimporterat av Orifarm AB), Bicalustad, Bicalutamide Accord, Bicalutamide Orion, Bicalutamide Teva, Bicalutamide Bluefish, Casodex.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBicalutamide Teva - Blister, 100 tabletter\nBicalutamide Bluefish - Blister, 100 tabletter\nBicalutamide Orion - Blister, 100 tabletter (Pågående restsituation)\nBicalutamide Accord - Blister, 100 tabletter\n\nAlternativ förpackning: Bicalutamid Sandoz - Blister, 30 tabletter",
               "updated_at": "2026-11-24"
             }
           ],
@@ -124429,11 +124429,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-21 (Prognos)",
+              "start_text": "2026-12-21",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Bicalutamid Sandoz, Casodex, Bicalutamide Accord, Bicalutamide Bluefish, Casodex (parallellimporterat av Orifarm AB), Bicalustad, Bicalutamide Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBicalutamide Bluefish - Blister, 100 tabletter\nBicalutamide Teva - Blister, 100 tabletter\nBicalutamide Accord - Blister, 100 tabletter\nBicalutamid Sandoz - Blister, 100 tabletter (Pågående restsituation)",
@@ -187673,7 +187673,7 @@
               "start_text": "2024-10-31",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet Teva, Cinacalcet Viatris, Cinacalcet STADA, Cinacalcet Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Viatris - Blister, 28 tabletter\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Orion - Blister, 28 tabletter (Kommande restsituation)\nCinacalcet Viatris - Blister, 28 tabletter (PD: Abacus Medicine A/S)",
+              "alternatives_info": "Utbytbara läkemedel: Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet Teva, Cinacalcet Viatris, Cinacalcet STADA, Cinacalcet Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Viatris - Blister, 28 tabletter\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Orion - Blister, 28 tabletter (Pågående restsituation)\nCinacalcet Viatris - Blister, 28 tabletter (PD: Abacus Medicine A/S)",
               "updated_at": "2026-10-01"
             }
           ],
@@ -187920,11 +187920,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-21 (Prognos)",
+              "start_text": "2026-12-21",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Cinacalcet STADA, Cinacalcet Viatris, Cinacalcet Teva, Cinacalcet Amarox (parallellimporterat av Ebb Medical AB), Cinacalcet Accordpharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCinacalcet Viatris - Blister, 28 tabletter\nCinacalcet Accordpharma - Blister, 28 tabletter (Pågående restsituation)\nCinacalcet Teva - Blister, 30 tabletter\nCinacalcet STADA - Blister, 28 x 1 tabletter\nCinacalcet Amarox - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nCinacalcet Viatris - Blister, 28 tabletter (PD: Abacus Medicine A/S)",
@@ -204988,19 +204988,7 @@
           "company": "KRKA Sverige AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Försäljning kommer upphöra tillfälligt",
-              "shortage_type": "Försäljning upphör tillfälligt",
-              "start_date": "2026-12-21",
-              "end_date": "2029-02-01",
-              "start_text": "2026-12-21 (Prognos)",
-              "end_text": "2029-02-01 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Orion, Dabigatran etexilate Medical Valley, Dabigatran etexilate STADA Nordic, Dabigatran etexilate Teva, Dabigatran etexilate Sandoz, Pradaxa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate STADA Nordic - Blister, 60 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 60 kapslar (PD: Abacus Medicine A/S)\nDabigatran etexilate Glenmark - Blister, 60 kapslar\nDabigatran etexilate Zentiva - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 60 kapslar\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos)\nPradaxa - Blister, 60 x 1 kapslar (endos) (Kommande restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\n\nAlternativ förpackning: Dabigatran etexilate Krka - Blister, 180 (3 x 60 x 1) kapslar (endos) (Kommande restsituation)",
-              "updated_at": "2026-05-19"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -205747,7 +205735,7 @@
               "start_text": "2027-06-01 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran etexilate STADA Nordic, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Krka, Dabigatran etexilate Teva, Dabigatran Etexilate Accord, Dabigatran etexilate Medical Valley, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate STADA Nordic - Blister, 60 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 60 kapslar (PD: Abacus Medicine A/S)\nDabigatran etexilate Glenmark - Blister, 60 kapslar\nDabigatran etexilate Zentiva - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 60 kapslar\nDabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Kommande restsituation)\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\n\nAlternativ förpackning: Pradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nPradaxa - Blister, 10 x 1 kapslar (endos) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Dabigatran etexilate STADA Nordic, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Krka, Dabigatran etexilate Teva, Dabigatran Etexilate Accord, Dabigatran etexilate Medical Valley, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate STADA Nordic - Blister, 60 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 60 kapslar (PD: Abacus Medicine A/S)\nDabigatran etexilate Glenmark - Blister, 60 kapslar\nDabigatran etexilate Zentiva - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 60 kapslar\nDabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\n\nAlternativ förpackning: Pradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nPradaxa - Blister, 10 x 1 kapslar (endos) (Kommande restsituation)",
               "updated_at": "2026-11-05"
             }
           ],
@@ -206997,7 +206985,7 @@
               "start_text": "2027-02-22 (Prognos)",
               "end_text": "2029-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Orion, Dabigatran etexilate Medical Valley, Dabigatran etexilate STADA Nordic, Dabigatran etexilate Teva, Dabigatran etexilate Sandoz, Pradaxa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Zentiva - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate STADA Nordic - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate Teva - Blister, 180 kapslar\nPradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nDabigatran etexilate Sandoz - Burk, 180 (3 x 60) kapslar\nDabigatran etexilate Sandoz - Blister, 180 kapslar\nDabigatran etexilate Glenmark - Blister, 180 kapslar\nDabigatran etexilate Medical Valley - Blister, 180 kapslar (Al)\nDabigatran etexilate Orion - Blister, 180 kapslar\nDabigatran Etexilate Accord - Blister, 180 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 180 kapslar (PD: Abacus Medicine A/S)\n\nAlternativ förpackning: Dabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Orion, Dabigatran etexilate Medical Valley, Dabigatran etexilate STADA Nordic, Dabigatran etexilate Teva, Dabigatran etexilate Sandoz, Pradaxa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Zentiva - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate STADA Nordic - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate Teva - Blister, 180 kapslar\nPradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nDabigatran etexilate Sandoz - Burk, 180 (3 x 60) kapslar\nDabigatran etexilate Sandoz - Blister, 180 kapslar\nDabigatran etexilate Glenmark - Blister, 180 kapslar\nDabigatran etexilate Medical Valley - Blister, 180 kapslar (Al)\nDabigatran etexilate Orion - Blister, 180 kapslar\nDabigatran Etexilate Accord - Blister, 180 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 180 kapslar (PD: Abacus Medicine A/S)\n\nAlternativ förpackning: Dabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)",
               "updated_at": "2026-05-19"
             }
           ],
@@ -259163,11 +259151,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-21 (Prognos)",
+              "start_text": "2026-12-21",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Donepezil STADA, Donepezil Actavis, Donepezil Viatris, Donepezil Jubilant, Donepezil Krka, Donepezil Sandoz, Donepezil Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDonepezil STADA - Blister, 28 tabletter\nDonepezil Jubilant - Blister, 28 tabletter\nDonepezil Sandoz - Blister, 30 tabletter\nDonepezil Krka - Blister, 30 tabletter\nDonepezil Accord - Blister, 30 tabletter\n\nAlternativ förpackning: Donepezil Orion - Blister, 98 tabletter",
@@ -462371,11 +462359,11 @@
           "packaging": "Endosbehållare",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-21 (Prognos)",
+              "start_text": "2026-12-21",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Ipratropium/Salbutamol Neutec, Salipra.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nIpratropium/Salbutamol Neutec - Endosbehållare, 60 st (60 x 2,5 ml)\nSalipra - Endosbehållare, 60 st (60 x 2,5 ml)\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande lösning av ipratropium/¿salbutamol när generell licens finns beviljad. https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
@@ -707285,7 +707273,7 @@
               "start_date": "2026-09-15",
               "end_date": "2026-12-21",
               "start_text": "2026-09-15",
-              "end_text": "2026-12-21 (Prognos)",
+              "end_text": "2026-12-21",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Methylphenidate Orifarm, Metylfenidat Teva, Ritalin, Methylphenidate STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethylphenidate Orifarm - Blister, 30 kapslar\nMethylphenidate STADA - Burk, 30 kapslar\nMetylfenidat Teva - Burk, 30 kapslar\nRitalin - Burk, 30 kapslar",
               "updated_at": "2026-11-19"
@@ -831545,7 +831533,7 @@
               "start_date": "2026-12-09",
               "end_date": "2026-12-21",
               "start_text": "2026-12-09",
-              "end_text": "2026-12-21 (Prognos)",
+              "end_text": "2026-12-21",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Oxikodon Actavis, Oxycodone Accord, Oxycodone G.L., Oxycodone Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nOxycodone G.L. - Blister, 28 tabletter\nOxikodon Actavis - Blister (barnskyddande), 28 kapslar\nOxycodone Teva - Blister, 28 kapslar\nOxycodone Accord - Blister, 28 kapslar (Pågående restsituation)\n\nAlternativ förpackning: OxyNorm - Blister, 98 kapslar\nOxyNorm - Blister, 14 kapslar (Kommande restsituation)",
               "updated_at": "2026-11-30"
@@ -898419,7 +898407,7 @@
               "start_date": "2026-11-02",
               "end_date": "2026-12-21",
               "start_text": "2026-11-02",
-              "end_text": "2026-12-21 (Prognos)",
+              "end_text": "2026-12-21",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Posaconazole Accord, Posaconazole Sandoz, Posaconazole Viatris, Posaconazole Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPosaconazole Viatris - Blister, 24 tabletter (Al)\nPosaconazole Accord - Blister, 24 x 1 tablett (endos) (Pågående restsituation)\n\nAlternativ förpackning: Posaconazole STADA - Blister, 96 x 1 tabletter (plast/Al, endos)",
               "updated_at": "2026-10-30"
@@ -992576,7 +992564,7 @@
               "start_text": "2027-01-25 (Prognos)",
               "end_text": "2027-03-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Rivastigmine Teva, Rivastigmin STADA Arzneimittel, Rivastigmin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Exelon, Rigmin.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRigmin - Påse, 30 x 1 plåster\nExelon - Påse, 30 x 1 plåster (papper/PET/PE/alu/PA)\nRivastigmin STADA Arzneimittel - Påse, 30 x 1 plåster\nRivastigmin Abacus Medicine - Påse, 30 x 1 depotplåster (parallellimporterat av Abacus Medicine A/S)\nRivastigmine Teva - Påse, 30 plåster\n\nAlternativ förpackning: Rivastor - Påse, 90 (3x30) depotplåster (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Rivastigmine Teva, Rivastigmin STADA Arzneimittel, Rivastigmin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Exelon, Rigmin.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRigmin - Påse, 30 x 1 plåster\nExelon - Påse, 30 x 1 plåster (papper/PET/PE/alu/PA)\nRivastigmin STADA Arzneimittel - Påse, 30 x 1 plåster\nRivastigmin Abacus Medicine - Påse, 30 x 1 depotplåster (parallellimporterat av Abacus Medicine A/S)\nRivastigmine Teva - Påse, 30 plåster\n\nAlternativ förpackning: Rivastor - Påse, 90 (3x30) depotplåster (Pågående restsituation)",
               "updated_at": "2026-11-16"
             }
           ],
@@ -994186,11 +994174,11 @@
           "packaging": "Påse",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-21",
               "end_date": "2027-02-01",
-              "start_text": "2026-12-21 (Prognos)",
+              "start_text": "2026-12-21",
               "end_text": "2027-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Rivastigmine Teva, Rivastigmin STADA Arzneimittel, Rivastigmin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Exelon, Rigmin.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivastigmin STADA Arzneimittel - Påse, 90 x 1 (3 x 30 x 1) plåster\nRivastigmin Abacus Medicine - Påse, 90 (3x30) depotplåster (parallellimporterat av Abacus Medicine A/S)\nRivastigmine Teva - Påse, 90 (3 x 30) plåster\nExelon - Påse, 90 (3 x 30) plåster (papper/PET/alu/PAN) (PD: Medartuum AB)\nRigmin - Påse, 90 (3 x 30) plåster\nExelon - Påse, 90 (3 x 30) plåster (papper/PET/PE/alu/PA)\n\nAlternativ förpackning: Rivastor - Påse, 30 x 1 depotplåster (Kommande restsituation)",
