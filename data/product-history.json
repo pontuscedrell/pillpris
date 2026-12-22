@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:33:33.511044+00:00",
+  "generatedAt": "2026-12-22T12:23:28.595280+00:00",
   "months": [
     2701,
     2612,
@@ -28170,7 +28170,19 @@
           "company": "Viatris AB",
           "origin": "Original",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-02-27",
+              "end_date": "2027-03-05",
+              "start_text": "2027-02-27 (Prognos)",
+              "end_text": "2027-03-05 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Alprazolam Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAlprazolam Krka - Blister, 100 tabletter",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -30224,13 +30236,13 @@
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2027-01-04",
-              "end_date": "2027-03-01",
-              "start_text": "2027-01-04 (Prognos)",
-              "end_text": "2027-03-01 (Prognos)",
+              "start_date": "2027-02-01",
+              "end_date": "2027-04-16",
+              "start_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-04-16 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Volibris, Ambrisentan Bluefish, Ambrisentan Accord, Ambrisentan Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nVolibris - Blister, 30 tabletter\nVolibris - Blister, 30 tabletter (PD: Abacus Medicine A/S)\nAmbrisentan Accord - Blister, 30 x 1 tabletter (endos) (plast/Al)\nAmbrisentan Sandoz - Blister, 30 x 1 tabletter (Pågående restsituation)\nAmbrisentan Bluefish - Blister, 30 tabletter\nAmbrisentan Viatris - Blister, 30 tabletter (PD: 2care4 ApS)\n\nAlternativ förpackning: Ambrisentan Viatris - Blister, 30 tabletter (PD: 2care4 ApS)",
-              "updated_at": "2026-11-02"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -31882,13 +31894,13 @@
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2027-01-04",
-              "end_date": "2027-03-01",
-              "start_text": "2027-01-04 (Prognos)",
-              "end_text": "2027-03-01 (Prognos)",
+              "start_date": "2027-04-01",
+              "end_date": "2027-04-16",
+              "start_text": "2027-04-01 (Prognos)",
+              "end_text": "2027-04-16 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Ambrisentan Bluefish, Volibris, Ambrisentan Accord, Ambrisentan Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAmbrisentan Accord - Blister, 30 x 1 tabletter (endos) (plast/Al)\nAmbrisentan Viatris - Blister, 30 tabletter (PD: 2care4 ApS)\nAmbrisentan Bluefish - Blister, 30 tabletter\nAmbrisentan Sandoz - Blister, 30 tabletter (Pågående restsituation)\nVolibris - Blister, 30 tabletter\nVolibris - Blister, 30 tabletter (PD: Abacus Medicine A/S)\n\nAlternativ förpackning: Ambrisentan Viatris - Blister, 30 tabletter (PD: 2care4 ApS)",
-              "updated_at": "2026-11-02"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -84103,7 +84115,7 @@
       "sub": "Atomoxetin",
       "str": "60 mg",
       "form": "Kapsel",
-      "size": "28",
+      "size": "30",
       "brands": [
         {
           "vnr": "390152",
@@ -84114,7 +84126,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 346.54
             },
             "2612": {
@@ -84360,7 +84372,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 99.53
             },
             "2612": {
@@ -84686,7 +84698,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 327.32
             },
             "2612": {
@@ -85148,7 +85160,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 131.46
             },
             "2612": {
@@ -85313,7 +85325,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 367.07
             },
             "2612": {
@@ -148522,7 +148534,7 @@
               "start_date": "2025-12-31",
               "end_date": "2026-12-22",
               "start_text": "2025-12-31",
-              "end_text": "2026-12-22 (Prognos)",
+              "end_text": "2026-12-22",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, Zolbrym, SIMBRINZA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSIMBRINZA - Droppflaska, 3 x 5 ml\nSIMBRINZA - Droppflaska, 3 x 5 ml (PD: Finno Medical Limited)\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 3 x 5 ml\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 3 x 5 ml\nZolbrym - Droppbehållare, 3 x 5 ml\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 1 x 5 ml (Pågående restsituation)",
               "updated_at": "2026-12-15"
@@ -149471,7 +149483,7 @@
               "start_date": "2026-04-10",
               "end_date": "2026-12-22",
               "start_text": "2026-04-10",
-              "end_text": "2026-12-22 (Prognos)",
+              "end_text": "2026-12-22",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Brinzolamid/Brimonidin Zentiva, Brinzolamid/Brimonidin Medical Valley, SIMBRINZA, Zolbrym.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBrinzolamid/Brimonidin Medical Valley - Droppbehållare, 1 x 5 ml\nBrinzolamid/Brimonidin Zentiva - Droppbehållare, 1 x 5 ml\nSIMBRINZA - Droppflaska, 5 ml (PD: Finno Medical Limited)\n\nAlternativ förpackning: Brinzolamide/Brimonidine STADA - Droppbehållare, 3 x 5 ml (Pågående restsituation)",
               "updated_at": "2026-12-15"
@@ -170007,19 +170019,7 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-24",
-              "end_date": "2027-04-04",
-              "start_text": "2026-11-24",
-              "end_text": "2027-04-04 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Bunalict, Buprenorphine/Naloxone G.L. Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine/Naloxone G.L. Pharma - Blister, 28 tabletter\nBunalict - Blister, 28 x 1 resoribletter (endos)",
-              "updated_at": "2026-11-30"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "R1",
@@ -171426,7 +171426,7 @@
               "start_text": "2024-10-24",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Bupropion Sandoz, Bupropion Orion, Voxra, Bupropion SUN, Bupropion Teva, Bupropion Omet Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBupropion Teva - Burk, 30 tabletter\nBupropion SUN - Burk, 30 tabletter\nBupropion Sandoz - Burk, 30 tabletter (Pågående restsituation)\nBupropion Orion - Burk, 30 tabletter\nBupropion Omet Pharma - Burk, 30 tabletter\nVoxra - Burk, 30 tabletter\n\nAlternativ förpackning: Bupropion Accord - Blister, 90 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Bupropion Sandoz, Bupropion Orion, Voxra, Bupropion SUN, Bupropion Teva, Bupropion Omet Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBupropion Teva - Burk, 30 tabletter\nBupropion SUN - Burk, 30 tabletter\nBupropion Sandoz - Burk, 30 tabletter (Pågående restsituation)\nBupropion Orion - Burk, 30 tabletter\nBupropion Omet Pharma - Burk, 30 tabletter\nVoxra - Burk, 30 tabletter (Kommande restsituation)\n\nAlternativ förpackning: Bupropion Accord - Blister, 90 tabletter",
               "updated_at": "2026-01-09"
             }
           ],
@@ -171978,7 +171978,7 @@
               "start_text": "2026-11-01",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Bupropion Teva, Bupropion SUN, Voxra, Bupropion Accord, Bupropion Orion, Bupropion Omet Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBupropion Teva - Burk, 30 tabletter\nBupropion Accord - Blister, 30 tabletter (Pågående restsituation)\nBupropion SUN - Burk, 30 tabletter\nVoxra - Burk, 30 tabletter\nBupropion Omet Pharma - Burk, 30 tabletter\nBupropion Orion - Burk, 30 tabletter\n\nAlternativ förpackning: Bupropion Sandoz - Burk, 90 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Bupropion Teva, Bupropion SUN, Voxra, Bupropion Accord, Bupropion Orion, Bupropion Omet Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBupropion Teva - Burk, 30 tabletter\nBupropion Accord - Blister, 30 tabletter (Pågående restsituation)\nBupropion SUN - Burk, 30 tabletter\nVoxra - Burk, 30 tabletter (Kommande restsituation)\nBupropion Omet Pharma - Burk, 30 tabletter\nBupropion Orion - Burk, 30 tabletter\n\nAlternativ förpackning: Bupropion Sandoz - Burk, 90 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -172375,7 +172375,19 @@
           "company": "GlaxoSmithKline AB",
           "origin": "Original",
           "packaging": "Burk",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-10",
+              "end_date": "2027-01-22",
+              "start_text": "2027-01-10 (Prognos)",
+              "end_text": "2027-01-22 (Prognos)",
+              "reason": "Oväntat stor efterfrågan på läkemedlet",
+              "alternatives_info": "Utbytbara läkemedel: Bupropion SUN, Bupropion Accord, Bupropion Teva, Bupropion Omet Pharma, Bupropion Sandoz, Bupropion Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBupropion Sandoz - Burk, 30 tabletter (Pågående restsituation)\nBupropion Orion - Burk, 30 tabletter\nBupropion Teva - Burk, 30 tabletter\nBupropion Accord - Blister, 30 tabletter (Pågående restsituation)\nBupropion Omet Pharma - Burk, 30 tabletter\nBupropion SUN - Burk, 30 tabletter\n\nAlternativ förpackning: Voxra - Burk, 90 tabletter",
+              "updated_at": "2026-12-18"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -180467,12 +180479,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-09-23",
-              "end_date": "2027-01-14",
+              "end_date": "2027-02-04",
               "start_text": "2026-09-23",
-              "end_text": "2027-01-14 (Prognos)",
+              "end_text": "2027-02-04 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Celebra, Celecoxib Medical Valley, Celecoxib STADA, Celecoxib Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCelecoxib Medical Valley - Blister, 100 kapslar\nCelecoxib Accord - Blister, 100 kapslar\nCelecoxib STADA - Blister, 100 kapslar\nCelebra - Blister, 100 kapslar (plast) (Pågående restsituation)\n\nAlternativ förpackning: Celecoxib Krka - Blister, 30 kapslar",
-              "updated_at": "2026-11-23"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -201556,13 +201568,13 @@
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2027-01-04",
-              "end_date": "2027-03-01",
-              "start_text": "2027-01-04 (Prognos)",
-              "end_text": "2027-03-01 (Prognos)",
+              "start_date": "2027-04-01",
+              "end_date": "2027-09-01",
+              "start_text": "2027-04-01 (Prognos)",
+              "end_text": "2027-09-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Citalopram Ebb (parallellimporterat av Ebb Medical AB), Citalopram Sandoz, Citalopram Jubilant.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCitalopram Jubilant - Blister, 100 tabletter (Al)\nCitalopram Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nCitalopram Sandoz - Blister, 100 tabletter",
-              "updated_at": "2026-10-01"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -205735,7 +205747,7 @@
               "start_text": "2027-06-01 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran etexilate STADA Nordic, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Krka, Dabigatran etexilate Teva, Dabigatran Etexilate Accord, Dabigatran etexilate Medical Valley, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate STADA Nordic - Blister, 60 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 60 kapslar (PD: Abacus Medicine A/S)\nDabigatran etexilate Glenmark - Blister, 60 kapslar\nDabigatran etexilate Zentiva - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 60 kapslar\nDabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\n\nAlternativ förpackning: Pradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nPradaxa - Blister, 10 x 1 kapslar (endos) (Kommande restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Medical Valley, Dabigatran etexilate Krka, Dabigatran etexilate Teva, Dabigatran etexilate STADA Nordic, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 60 kapslar\nDabigatran etexilate Sandoz - Burk, 60 kapslar\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate STADA Nordic - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Zentiva - Blister, 60 x 1 kapslar (endos)\nDabigatran etexilate Glenmark - Blister, 60 kapslar\nDabigatran Etexilate Accord - Blister, 60 kapslar (PD: Abacus Medicine A/S)\n\nAlternativ förpackning: Pradaxa - Blister, 10 x 1 kapslar (endos) (Kommande restsituation)\nPradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)",
               "updated_at": "2026-11-05"
             }
           ],
@@ -206985,7 +206997,7 @@
               "start_text": "2027-02-22 (Prognos)",
               "end_text": "2029-02-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Orion, Dabigatran etexilate Medical Valley, Dabigatran etexilate STADA Nordic, Dabigatran etexilate Teva, Dabigatran etexilate Sandoz, Pradaxa.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Zentiva - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate STADA Nordic - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate Teva - Blister, 180 kapslar\nPradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nDabigatran etexilate Sandoz - Burk, 180 (3 x 60) kapslar\nDabigatran etexilate Sandoz - Blister, 180 kapslar\nDabigatran etexilate Glenmark - Blister, 180 kapslar\nDabigatran etexilate Medical Valley - Blister, 180 kapslar (Al)\nDabigatran etexilate Orion - Blister, 180 kapslar\nDabigatran Etexilate Accord - Blister, 180 x 1 kapslar (endos)\nDabigatran Etexilate Accord - Blister, 180 kapslar (PD: Abacus Medicine A/S)\n\nAlternativ förpackning: Dabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Zentiva, Dabigatran etexilate Glenmark, Dabigatran etexilate Medical Valley, Dabigatran etexilate Teva, Dabigatran etexilate STADA Nordic, Pradaxa, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 180 x 1 kapslar (endos)\nDabigatran etexilate Sandoz - Blister, 180 kapslar\nDabigatran etexilate Orion - Blister, 180 kapslar\nDabigatran etexilate Medical Valley - Blister, 180 kapslar (Al)\nDabigatran etexilate STADA Nordic - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate Teva - Blister, 180 kapslar\nDabigatran etexilate Zentiva - Blister, 180 (3 x 60 x 1) kapslar (endos)\nPradaxa - Blister, 180 (3 x 60 x 1) kapslar (endos, multiförpackning) (PD: Orifarm AB)\nDabigatran etexilate Sandoz - Burk, 180 (3 x 60) kapslar\nDabigatran Etexilate Accord - Blister, 180 kapslar (PD: Abacus Medicine A/S)\nDabigatran etexilate Glenmark - Blister, 180 kapslar",
               "updated_at": "2026-05-19"
             }
           ],
@@ -236914,7 +236926,7 @@
               "start_text": "2025-09-30",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Osäkerhet om läkemedlet kommer säljas framöver",
-              "alternatives_info": "Utbytbara läkemedel: Desmopressin Orion, Desmopressin Zentiva, Anoctarin, Desmopressin Teva B.V., Desmopressin Farmacia, Desmopressin Newbury, Desmopressin STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDesmopressin Newbury - Blister, 30 tabletter\nDesmopressin STADA - Burk, 30 tabletter\nDesmopressin Orion - Burk, 30 tabletter\nDesmopressin Zentiva - Burk, 30 tabletter\n\nAlternativ förpackning: Minirin - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Desmopressin Orion, Desmopressin Teva B.V., Anoctarin, Desmopressin Farmacia, Desmopressin Newbury, Desmopressin STADA, Desmopressin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDesmopressin Newbury - Blister, 30 tabletter\nDesmopressin STADA - Burk, 30 tabletter\nDesmopressin Zentiva - Blister, 30 tabletter\nDesmopressin Zentiva - Burk, 30 tabletter\nDesmopressin Orion - Burk, 30 tabletter\n\nAlternativ förpackning: Minirin - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-03-23"
             }
           ],
@@ -326621,12 +326633,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-07-01",
-              "end_date": "2027-02-01",
+              "end_date": "2027-07-01",
               "start_text": "2025-07-01",
-              "end_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-07-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Nexium, Esomeprazol SUN, Esomeprazol Actavis, Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Nexium (parallellimporterat av Medartuum AB), Esomeprazol Krka, Esomeprazol NET, Ulcerex, Esomeprazol Krka (parallellimporterat av Ebb Medical AB), Esomeprazol Hexal, Esomeprazol Jubilant.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nUlcerex - Blister, 56 kapslar\nEsomeprazol Jubilant - Blister, 56 tabletter\nEsomeprazol Abacus Medicine - Blister, 56 kapslar (OPA/Al/PVC/Al-folie) (parallellimporterat av Abacus Medicine A/S)\nEsomeprazol Abacus Medicine - Blister, 56 kapslar (OPA/Al/PVC/Al-folie) (parallellimporterat av Abacus Medicine A/S)\nEsomeprazol Actavis - Blister, 56 tabletter (Al)\nNexium - Blister, 50 x 1 tabletter(endos)\nEsomeprazol Abacus Medicine - Blister, 56 kapslar (OPA/Al/PVC/Al-folie) (parallellimporterat av Abacus Medicine A/S)\nEsomeprazol Abacus Medicine - Blister, 56 kapslar (OPA/Al/PVC/Al-folie) (parallellimporterat av Abacus Medicine A/S)\nEsomeprazol Krka - Blister, 56 kapslar (OPA/Al/PVC/Al-folie)",
-              "updated_at": "2026-08-31"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -328120,12 +328132,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-02-20",
-              "end_date": "2027-02-01",
+              "end_date": "2027-07-01",
               "start_text": "2025-02-20",
-              "end_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-07-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Esomeprazol Hexal, Esomeprazol Jubilant, Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Nexium, Esomeprazol SUN, Esomeprazol Actavis, Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Esomeprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Nexium (parallellimporterat av Medartuum AB), Esomeprazol Krka, Esomeprazol NET, Ulcerex, Esomeprazol Krka (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEsomeprazol Jubilant - Blister, 100 tabletter\nNexium - Blister, 1 x 98 tabletter (parallellimporterat av Medartuum AB)\nNexium - Burk, 1 x 100 tabletter\nEsomeprazol SUN - Burk, 100 kapslar\nEsomeprazol Krka - Blister, 98 kapslar (OPA/Al/PVC/Al-folie) (parallellimporterat av Ebb Medical AB)\nEsomeprazol Hexal - Burk, 105 tabletter\nEsomeprazol Krka - Burk, 98 kapslar\nEsomeprazol Actavis - Burk, 100 tabletter\nNexium - Blister, 1 x 98 tabletter\nUlcerex - Blister, 98 kapslar\nEsomeprazol SUN - Blister, 100 kapslar (Pågående restsituation)\nEsomeprazol Actavis - Blister, 100 tabletter (Al)",
-              "updated_at": "2026-08-31"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -332008,12 +332020,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-05-26",
-              "end_date": "2027-02-01",
+              "end_date": "2027-09-01",
               "start_text": "2025-05-26",
-              "end_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-09-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Esomeprazol Hexal, Ulcerex, Nexium, Esomeprazol Krka, Esomeprazol Krka (parallellimporterat av Ebb Medical AB), Esomeprazol Actavis, Esomeprazol STADA, Esomeprazol Jubilant.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nUlcerex - Blister, 98  kapslar\nEsomeprazol STADA - Blister, 98 kapslar\nNexium - Burk, 100 tabletter\nEsomeprazol Jubilant - Blister, 100 tabletter\nEsomeprazol Actavis - Blister, 100 tabletter (Al)\nEsomeprazol Hexal - Burk, 105 tabletter\nEsomeprazol Krka - Blister, 98 kapslar (OPA/Al/PE + DES-film/Al-folie) (parallellimporterat av Ebb Medical AB)\nEsomeprazol Actavis - Burk, 100 tabletter\nEsomeprazol Krka - Burk, 98 kapslar",
-              "updated_at": "2026-08-31"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -364694,7 +364706,7 @@
               "price": 202.19
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 202.19
             },
             "2611": {
@@ -391162,7 +391174,7 @@
               "start_text": "2026-11-11",
               "end_text": "2027-01-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Fexofenadine Amarox (parallellimporterat av Ebb Medical AB), Fexofenadin Ebb (parallellimporterat av Ebb Medical AB), Nefoxef, Telfast, Fexofenadin Cipla.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nNefoxef - Blister, 100 tabletter\nFexofenadin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nTelfast - Blister, 100 tabletter\nFexofenadin Cipla - Blister, 100 tabletter\nFexofenadine Amarox - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
+              "alternatives_info": "Utbytbara läkemedel: Fexofenadine Amarox (parallellimporterat av Ebb Medical AB), Nefoxef, Fexofenadine Viatris, Fexofenadin Cipla, Telfast, Fexofenadin Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTelfast - Blister, 100 tabletter\nNefoxef - Blister, 100 tabletter\nFexofenadin Cipla - Blister, 100 tabletter\nFexofenadin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nFexofenadine Viatris - Blister, 100 tabletter\nFexofenadine Amarox - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-11-11"
             }
           ],
@@ -394751,12 +394763,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-07-28",
-              "end_date": "2027-03-01",
+              "end_date": "2027-05-01",
               "start_text": "2025-07-28",
-              "end_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-05-01 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Fingolimod Accord, Fingolimod Reddy, Fingolimod STADA, Fingolimod Medical Valley, Fingolimod Amarox, Fingolimod Teva, Fingolimod Zentiva, Fingolimod Glenmark, Fingolimod Tillomed, Fingolimod Krka, GILENYA, Fingolimod Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFingolimod Reddy - Blister, 28 kapslar\nGILENYA - Blister, 28 kapslar (kalenderförpackning) (PD: Abacus Medicine A/S)\nFingolimod Amarox - Blister, 28 kapslar\nFingolimod Orion - Blister, 28 kapslar (kalenderförpackning) (plast/Al)\nFingolimod Teva - Blister, 28 kapslar (Kommande restsituation)\nFingolimod Accord - Blister, 28 x 1 kapslar (endos) (Pågående restsituation)\nFingolimod Medical Valley - Blister, 28 kapslar\nFingolimod STADA - Blister, 28 x 1 kapslar (endos)\nFingolimod Zentiva - Blister, 28 kapslar\nFingolimod Glenmark - Blister, 28 kapslar (Pågående restsituation)\nFingolimod Tillomed - Blister, 28 x 1 kapslar (endos)\nFingolimod Krka - Blister, 28 kapslar",
-              "updated_at": "2026-05-25"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -486023,7 +486035,19 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-02-01",
+              "end_date": "2027-04-01",
+              "start_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-04-01 (Prognos)",
+              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
+              "alternatives_info": "Utbytbara läkemedel: Cabergoline ratiopharm (parallellimporterat av Medartuum AB), Cabenex, Kabergolin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Cabergoline 2care4 (parallellimporterat av 2care4 ApS), Kabergolin Ebb (parallellimporterat av Ebb Medical AB), Dostinex.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nKabergolin Abacus Medicine - Burk, 8 tabletter (parallellimporterat av Abacus Medicine A/S)\nDostinex - Burk, 8 tabletter (plast)\nCabergoline 2care4 - Burk, 8 tabletter (parallellimporterat av 2care4 ApS)\nKabergolin Ebb - Burk, 8 tabletter (parallellimporterat av Ebb Medical AB)\nCabergoline ratiopharm - Burk, 8 tabletter (parallellimporterat av Medartuum AB)\nCabenex - Burk, 8 tabletter",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -575483,7 +575507,19 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Burk",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-03-01",
+              "end_date": "2027-07-01",
+              "start_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-07-01 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Lanthanum Viatris (parallellimporterat av Medartuum AB), Fosrenol.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFosrenol - Burk, 90 (6 x 15) tabletter\nLanthanum Viatris - Burk, 90 (6 x 15) tabletter (parallellimporterat av Medartuum AB)",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -675273,12 +675309,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-07",
-              "end_date": "2026-12-16",
+              "end_date": "2027-03-15",
               "start_text": "2026-12-07",
-              "end_text": "2026-12-16",
+              "end_text": "2027-03-15 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Methenamine hippurate Orion, Methenamine hippurate EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethenamine hippurate EQL Pharma - Burk, 100 tabletter\nMethenamine hippurate Orion - Burk, 100 tabletter (Kommande restsituation)",
-              "updated_at": "2026-12-14"
+              "alternatives_info": "Viktig information: Mindre leveranser kan förekomma under restperioden som inte möter marknadens behov.\n\nUtbytbara läkemedel: Methenamine hippurate Orion, Methenamine hippurate EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMethenamine hippurate EQL Pharma - Burk, 100 tabletter\nMethenamine hippurate Orion - Burk, 100 tabletter (Kommande restsituation)",
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -778108,12 +778144,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-09-18",
-              "end_date": "2026-12-28",
+              "end_date": "2027-01-29",
               "start_text": "2026-09-18",
-              "end_text": "2026-12-28 (Prognos)",
+              "end_text": "2027-01-29 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Olanzapine Teva, Zalasta, Olanzapin STADA, Zyprexa Velotab.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nZalasta - Blister, 28 tabletter\nZyprexa Velotab - Blister, 28 tabletter\nOlanzapin STADA - Blister, 30 tabletter (tryckförpackning)\nOlanzapine Teva - Blister, 28 tabletter (PD: Abacus Medicine A/S)\nOlanzapine Teva - Blister, 30 tabletter\nOlanzapin STADA - Blister, 28 tabletter (tryckförpackning)",
-              "updated_at": "2026-12-03"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -894042,7 +894078,7 @@
               "price": 2003.63
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 2212.73
             },
             "2611": {
@@ -894172,7 +894208,7 @@
               "price": 10106.25
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 983.75
             }
           }
@@ -894402,7 +894438,7 @@
               "price": 799.25
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 22687.04
             },
             "2611": {
@@ -895026,7 +895062,7 @@
               "price": 4930.0
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 4930.0
             },
             "2611": {
@@ -898405,12 +898441,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-11-02",
-              "end_date": "2026-12-21",
+              "end_date": "2027-01-21",
               "start_text": "2026-11-02",
-              "end_text": "2026-12-21",
+              "end_text": "2027-01-21 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Posaconazole Accord, Posaconazole Sandoz, Posaconazole Viatris, Posaconazole Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPosaconazole Viatris - Blister, 24 tabletter (Al)\nPosaconazole Accord - Blister, 24 x 1 tablett (endos) (Pågående restsituation)\n\nAlternativ förpackning: Posaconazole STADA - Blister, 96 x 1 tabletter (plast/Al, endos)",
-              "updated_at": "2026-10-30"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -915648,12 +915684,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-08-01",
-              "end_date": "2027-03-01",
+              "end_date": "2027-06-01",
               "start_text": "2025-08-01",
-              "end_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-06-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Prasugrel G.L. Pharma, Prasugrel Krka, Prasugrel Ebb (parallellimporterat av Ebb Medical AB), Efient, Prasugrel EQL Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPrasugrel Krka - Blister, 30 tabletter\nPrasugrel Viatris - Burk, 28 tabletter (PD: Abacus Medicine A/S)\nPrasugrel EQL Pharma - Blister, 30 tabletter\nPrasugrel G.L. Pharma - Blister 30 tabletter\nPrasugrel Ebb - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nPrasugrel Viatris - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nEfient - Blister, 28 tabletter (PD: Medartuum AB)\nPrasugrel Viatris - Burk, 30 tabletter (PD: 2care4 ApS)\nPrasugrel Viatris - Burk, 28 tabletter (PD: 2care4 ApS)\n\nAlternativ förpackning: Prasugrel Viatris - Burk, 28 tabletter (PD: Abacus Medicine A/S)\nPrasugrel Viatris - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nPrasugrel Viatris - Burk, 30 tabletter (PD: 2care4 ApS)\nPrasugrel Viatris - Burk, 28 tabletter (PD: 2care4 ApS)\n\nAlternativt läkemedel inom samma ATC-grupp: B01AC Trombocytaggregationshämmande medel, exkl. heparin",
-              "updated_at": "2026-05-25"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -973411,6 +973447,17 @@
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Ebb (parallellimporterat av Ebb Medical AB), Rivaroxaban STADA (parallellimporterat av Abacus Medicine A/S), Rivaroxaban STADA, Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Krka, Xarelto, Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Sandoz, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban STADA (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Viatris, Rivaroxaban Medical Valley, Rivaroxaban Orion, Rivaroxaban STADA, Rivaroxaban Accord, Rivaroxaban Teva (parallellimporterat av Ebb Medical AB), Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban Avansor, Rivaroxaban Reddy.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Bijon - Blister, 196 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 30 x 1 tabletter (endos) (Kommande restsituation)\nRivaroxaban Teva - Blister, 100 x 1 tabletter (endos) (Kommande restsituation)",
               "updated_at": "2026-09-28"
+            },
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-03-01",
+              "end_date": "2027-04-16",
+              "start_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-04-16 (Prognos)",
+              "reason": "Produktionsplanering eller begränsad produktionskapacitet",
+              "alternatives_info": "Utbytbara läkemedel: Rivaroxaban Accord, Rivaroxaban Medical Valley, Rivaxa, Rivaroxaban Zentiva, Rivaroxaban Teva (parallellimporterat av Ebb Medical AB), Rivaroxaban Bijon (parallellimporterat av UAB BIJON medica), Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Ebb (parallellimporterat av Ebb Medical AB), Rivaroxaban STADA (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Sandoz (parallellimporterat av Abacus Medicine A/S), Rivaroxaban STADA (parallellimporterat av Abacus Medicine A/S), Rivaroxaban Reddy, Rivaroxaban STADA, Rivaroxaban STADA, Rivaroxaban Krka, Rivaroxaban Sandoz, Xarelto, Rivaroxaban Viatris, Rivaroxaban Orion, Rivaroxaban Avansor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRivaroxaban Bijon - Blister, 196 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Rivaroxaban Teva - Blister, 100 x 1 tabletter (endos) (Kommande restsituation)\nRivaroxaban Teva - Blister, 30 x 1 tabletter (endos) (Kommande restsituation)",
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -974476,7 +974523,7 @@
       "sub": "Rivaroxaban",
       "str": "2,5 mg",
       "form": "Tablett/Kapsel",
-      "size": "98",
+      "size": "100",
       "brands": [
         {
           "vnr": "514535",
@@ -974487,11 +974534,11 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 87.49
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 92.48
             },
             "2611": {
@@ -974605,11 +974652,11 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 55.65
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 55.65
             },
             "2611": {
@@ -974707,7 +974754,7 @@
               "price": 91.56
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 60.74
             },
             "2611": {
@@ -974845,7 +974892,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 77.49
             },
             "2612": {
@@ -975139,11 +975186,11 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 83.94
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 94.99
             },
             "2611": {
@@ -1020805,7 +1020852,7 @@
               "price": 1527.0
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 2080.5
             },
             "2611": {
@@ -1020827,7 +1020874,7 @@
               "price": 1906.25
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 2295.75
             },
             "2611": {
@@ -1020861,7 +1020908,7 @@
               "price": 2212.73
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 2325.96
             },
             "2611": {
@@ -1020895,7 +1020942,7 @@
               "price": 2812.35
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 1998.5
             },
             "2611": {
@@ -1027941,12 +1027988,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-03-06",
-              "end_date": "2026-12-17",
+              "end_date": "2027-01-04",
               "start_text": "2025-03-06",
-              "end_text": "2026-12-17",
+              "end_text": "2027-01-04 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Zoloft, Sertralin Amarox, Sertralin Zentiva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertralin Zentiva - Blister, 28 tabletter\nZoloft - Blister, 28 tabletter\nSertraline Orifarm - Blister, 30 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Sertrone - Blister, 7 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter",
-              "updated_at": "2026-12-03"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -1029042,12 +1029089,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-05",
-              "end_date": "2027-02-01",
+              "end_date": "2027-02-15",
               "start_text": "2026-12-05",
-              "end_text": "2027-02-01 (Prognos)",
+              "end_text": "2027-02-15 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Sertraline Orifarm, Sertralin Amarox, Sertralin Zentiva, Sertrone.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSertraline Orifarm - Blister, 100 tabletter (Pågående restsituation)\nSertralin Zentiva - Blister, 98 tabletter\nSertralin Amarox - Blister, 100 tabletter (Pågående restsituation)\nSertraline Orifarm - Burk, 100 tabletter (Pågående restsituation)\nSertrone - Burk, 100 tabletter\n\nAlternativ förpackning: Zoloft - Blister, 28 tabletter",
-              "updated_at": "2026-10-19"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -1083127,12 +1083174,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-10-26",
-              "end_date": "2027-02-12",
+              "end_date": "2027-05-01",
               "start_text": "2026-10-26",
-              "end_text": "2027-02-12 (Prognos)",
+              "end_text": "2027-05-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Tadalafil Accord, Tadalafil 1A Farma, Tadalafil AOP, Yanatawa, Tadalafil Bluefish.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTadalafil Bluefish - Blister, 56 tabletter\nTadalafil AOP - Blister, 56 tabletter\nTadalafil 1A Farma - Blister, 56 tabletter (plast/Al)\nTadalafil Accord - Blister, 56 tabletter\nYanatawa - Blister, 56 tabletter",
-              "updated_at": "2026-10-26"
+              "updated_at": "2026-12-21"
             }
           ],
           "history": {
@@ -1198726,7 +1198773,19 @@
           "company": "Sandoz A/S",
           "origin": "Original",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-18",
+              "end_date": "2027-01-18",
+              "start_text": "2026-12-18",
+              "end_text": "2027-01-18 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Zoledronic acid SUN Pharma, Zoledronic acid Oresund Pharma, Zolestad.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: Orifarm AB)\nAclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: Abacus Medicine A/S)\nZolestad - Injektionsflaska, 1 st (1 x 100 ml)\nAclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: 2care4 ApS)\nZoledronic acid SUN Pharma - Injektionsflaska, 1 st (1 x 100 ml)\n\nAlternativ förpackning: Aclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: Abacus Medicine A/S)\nAclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: 2care4 ApS)\nAclasta - Injektionsflaska, 1 st (1 x 100 ml) (PD: Orifarm AB)",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",

@@ -48450,7 +48450,7 @@
         "Utbytesgrupps ID":116056
     },
     {
-        "Status":"PV",
+        "Status":"Nej",
         "Produktnamn":"Kåvepenin®",
         "Varunummer":4745,
         "Styrka":"250 mg\/ml",
@@ -114780,25 +114780,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Pomalidomide Bioglan",
-        "Varunummer":460739,
-        "Styrka":"2 mg",
-        "Förpackningsstorleksgrupp":"T16",
-        "Substans":"Pomalidomid",
-        "Beredningsform":"Kapsel",
-        "Storlek":21.0,
-        "Apotekens inköpspris":900.0,
-        "Försäljningspris":983.75,
-        "Inköpspris per minsta enhet":42.86,
-        "Försäljningspris per minsta enhet":46.85,
-        "NPL ID":20240227000030,
-        "NPL pack ID":20250102100069,
-        "Ursprung":"Generics",
-        "Företag":"Bioglan AB",
-        "Utbytesgrupps ID":116866
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Pomalidomide Accord",
         "Varunummer":489722,
         "Styrka":"2 mg",
@@ -114817,7 +114798,7 @@
         "Utbytesgrupps ID":116866
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Pomalidomide Zentiva",
         "Varunummer":118183,
         "Styrka":"2 mg",
@@ -114833,6 +114814,44 @@
         "NPL pack ID":20231220101022,
         "Ursprung":"Generics",
         "Företag":"Zentiva Denmark ApS",
+        "Utbytesgrupps ID":116866
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Pomalidomide Krka",
+        "Varunummer":112344,
+        "Styrka":"2 mg",
+        "Förpackningsstorleksgrupp":"T16",
+        "Substans":"Pomalidomid",
+        "Beredningsform":"Kapsel",
+        "Storlek":21.0,
+        "Apotekens inköpspris":22073.94,
+        "Försäljningspris":22687.04,
+        "Inköpspris per minsta enhet":1051.14,
+        "Försäljningspris per minsta enhet":1080.34,
+        "NPL ID":20230810000189,
+        "NPL pack ID":20231214100338,
+        "Ursprung":"Generics",
+        "Företag":"KRKA Sverige AB",
+        "Utbytesgrupps ID":116866
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Pomalidomide Bioglan",
+        "Varunummer":460739,
+        "Styrka":"2 mg",
+        "Förpackningsstorleksgrupp":"T16",
+        "Substans":"Pomalidomid",
+        "Beredningsform":"Kapsel",
+        "Storlek":21.0,
+        "Apotekens inköpspris":900.0,
+        "Försäljningspris":983.75,
+        "Inköpspris per minsta enhet":42.86,
+        "Försäljningspris per minsta enhet":46.85,
+        "NPL ID":20240227000030,
+        "NPL pack ID":20250102100069,
+        "Ursprung":"Generics",
+        "Företag":"Bioglan AB",
         "Utbytesgrupps ID":116866
     },
     {
@@ -114985,25 +115004,6 @@
         "NPL pack ID":20230604100071,
         "Ursprung":"Generics",
         "Företag":"Viatris AB",
-        "Utbytesgrupps ID":116866
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Pomalidomide Krka",
-        "Varunummer":112344,
-        "Styrka":"2 mg",
-        "Förpackningsstorleksgrupp":"T16",
-        "Substans":"Pomalidomid",
-        "Beredningsform":"Kapsel",
-        "Storlek":21.0,
-        "Apotekens inköpspris":22073.94,
-        "Försäljningspris":22687.04,
-        "Inköpspris per minsta enhet":1051.14,
-        "Försäljningspris per minsta enhet":1080.34,
-        "NPL ID":20230810000189,
-        "NPL pack ID":20231214100338,
-        "Ursprung":"Generics",
-        "Företag":"KRKA Sverige AB",
         "Utbytesgrupps ID":116866
     },
     {
@@ -126161,25 +126161,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Rivaroxaban Avansor",
-        "Varunummer":55379,
-        "Styrka":"2,5 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Rivaroxaban",
-        "Beredningsform":"Tablett\/Kapsel",
-        "Storlek":98.0,
-        "Apotekens inköpspris":2.4,
-        "Försäljningspris":55.65,
-        "Inköpspris per minsta enhet":0.02,
-        "Försäljningspris per minsta enhet":0.57,
-        "NPL ID":20190701000103,
-        "NPL pack ID":20200901100036,
-        "Ursprung":"Generics",
-        "Företag":"Avansor Pharma Oy",
-        "Utbytesgrupps ID":113973
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Rivaroxaban Krka",
         "Varunummer":92022,
         "Styrka":"2,5 mg",
@@ -126198,7 +126179,7 @@
         "Utbytesgrupps ID":113973
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Rivaroxaban Accord",
         "Varunummer":514535,
         "Styrka":"2,5 mg",
@@ -126217,7 +126198,7 @@
         "Utbytesgrupps ID":113973
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Rivaroxaban STADA",
         "Varunummer":558640,
         "Styrka":"2,5 mg",
@@ -126233,6 +126214,25 @@
         "NPL pack ID":20210608100079,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
+        "Utbytesgrupps ID":113973
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Rivaroxaban Avansor",
+        "Varunummer":55379,
+        "Styrka":"2,5 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Rivaroxaban",
+        "Beredningsform":"Tablett\/Kapsel",
+        "Storlek":98.0,
+        "Apotekens inköpspris":2.4,
+        "Försäljningspris":55.65,
+        "Inköpspris per minsta enhet":0.02,
+        "Försäljningspris per minsta enhet":0.57,
+        "NPL ID":20190701000103,
+        "NPL pack ID":20200901100036,
+        "Ursprung":"Generics",
+        "Företag":"Avansor Pharma Oy",
         "Utbytesgrupps ID":113973
     },
     {
@@ -132469,25 +132469,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Xadago",
-        "Varunummer":52717,
-        "Styrka":"100 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Safinamid",
-        "Beredningsform":"Tablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":1890.0,
-        "Försäljningspris":1998.5,
-        "Inköpspris per minsta enhet":18.9,
-        "Försäljningspris per minsta enhet":19.99,
-        "NPL ID":20140121000108,
-        "NPL pack ID":20171218100197,
-        "Ursprung":"ParallelDistribution",
-        "Företag":"Medartuum AB",
-        "Utbytesgrupps ID":113282
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Safinamide STADA",
         "Varunummer":465931,
         "Styrka":"100 mg",
@@ -132506,7 +132487,7 @@
         "Utbytesgrupps ID":113282
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Safinamide Vivanta",
         "Varunummer":176457,
         "Styrka":"100 mg",
@@ -132525,7 +132506,7 @@
         "Utbytesgrupps ID":113282
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Xadago",
         "Varunummer":47943,
         "Styrka":"100 mg",
@@ -132541,6 +132522,25 @@
         "NPL pack ID":20140320100159,
         "Ursprung":"Original",
         "Företag":"Zambon Sweden, filial of Zambon Nederland B.V.",
+        "Utbytesgrupps ID":113282
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Xadago",
+        "Varunummer":52717,
+        "Styrka":"100 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Safinamid",
+        "Beredningsform":"Tablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":1890.0,
+        "Försäljningspris":1998.5,
+        "Inköpspris per minsta enhet":18.9,
+        "Försäljningspris per minsta enhet":19.99,
+        "NPL ID":20140121000108,
+        "NPL pack ID":20171218100197,
+        "Ursprung":"ParallelDistribution",
+        "Företag":"Medartuum AB",
         "Utbytesgrupps ID":113282
     },
     {
