@@ -11838,25 +11838,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Atomoxetin Glenmark",
-        "Varunummer":175170,
-        "Styrka":"60 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Atomoxetin",
-        "Beredningsform":"Kapsel",
-        "Storlek":28.0,
-        "Apotekens inköpspris":48.19,
-        "Försäljningspris":106.25,
-        "Inköpspris per minsta enhet":1.72,
-        "Försäljningspris per minsta enhet":3.79,
-        "NPL ID":20170531000054,
-        "NPL pack ID":20171027100593,
-        "Ursprung":"Generics",
-        "Företag":"Glenmark Pharmaceuticals Nordic AB",
-        "Utbytesgrupps ID":112135
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Atomoxetine STADA",
         "Varunummer":577616,
         "Styrka":"60 mg",
@@ -11875,7 +11856,7 @@
         "Utbytesgrupps ID":112135
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Atomoxetin Actavis",
         "Varunummer":390152,
         "Styrka":"60 mg",
@@ -11891,6 +11872,44 @@
         "NPL pack ID":20150629100217,
         "Ursprung":"Generics",
         "Företag":"Teva Sweden AB",
+        "Utbytesgrupps ID":112135
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Atomoxetin Medical Valley",
+        "Varunummer":429917,
+        "Styrka":"60 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Atomoxetin",
+        "Beredningsform":"Kapsel",
+        "Storlek":30.0,
+        "Apotekens inköpspris":160.96,
+        "Försäljningspris":224.84,
+        "Inköpspris per minsta enhet":5.37,
+        "Försäljningspris per minsta enhet":7.49,
+        "NPL ID":20151002000285,
+        "NPL pack ID":20211111100075,
+        "Ursprung":"Generics",
+        "Företag":"Medical Valley Invest AB",
+        "Utbytesgrupps ID":112135
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Atomoxetin Glenmark",
+        "Varunummer":175170,
+        "Styrka":"60 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Atomoxetin",
+        "Beredningsform":"Kapsel",
+        "Storlek":28.0,
+        "Apotekens inköpspris":48.19,
+        "Försäljningspris":106.25,
+        "Inköpspris per minsta enhet":1.72,
+        "Försäljningspris per minsta enhet":3.79,
+        "NPL ID":20170531000054,
+        "NPL pack ID":20171027100593,
+        "Ursprung":"Generics",
+        "Företag":"Glenmark Pharmaceuticals Nordic AB",
         "Utbytesgrupps ID":112135
     },
     {
@@ -11910,25 +11929,6 @@
         "NPL pack ID":20180130100666,
         "Ursprung":"Generics",
         "Företag":"Accord Healthcare AB",
-        "Utbytesgrupps ID":112135
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Atomoxetin Medical Valley",
-        "Varunummer":429917,
-        "Styrka":"60 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Atomoxetin",
-        "Beredningsform":"Kapsel",
-        "Storlek":30.0,
-        "Apotekens inköpspris":160.96,
-        "Försäljningspris":224.84,
-        "Inköpspris per minsta enhet":5.37,
-        "Försäljningspris per minsta enhet":7.49,
-        "NPL ID":20151002000285,
-        "NPL pack ID":20211111100075,
-        "Ursprung":"Generics",
-        "Företag":"Medical Valley Invest AB",
         "Utbytesgrupps ID":112135
     },
     {
@@ -12028,25 +12028,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Atomoxetin Glenmark",
-        "Varunummer":460131,
-        "Styrka":"80 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Atomoxetin",
-        "Beredningsform":"Kapsel",
-        "Storlek":28.0,
-        "Apotekens inköpspris":38.05,
-        "Försäljningspris":95.05,
-        "Inköpspris per minsta enhet":1.36,
-        "Försäljningspris per minsta enhet":3.39,
-        "NPL ID":20170531000061,
-        "NPL pack ID":20171027100616,
-        "Ursprung":"Generics",
-        "Företag":"Glenmark Pharmaceuticals Nordic AB",
-        "Utbytesgrupps ID":112144
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Atomoxetin Viatris",
         "Varunummer":59635,
         "Styrka":"80 mg",
@@ -12065,7 +12046,7 @@
         "Utbytesgrupps ID":112144
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Atomoxetin Orion",
         "Varunummer":46316,
         "Styrka":"80 mg",
@@ -12084,7 +12065,7 @@
         "Utbytesgrupps ID":112144
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Atomoxetine STADA",
         "Varunummer":407586,
         "Styrka":"80 mg",
@@ -12100,6 +12081,25 @@
         "NPL pack ID":20171025100748,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
+        "Utbytesgrupps ID":112144
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Atomoxetin Glenmark",
+        "Varunummer":460131,
+        "Styrka":"80 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Atomoxetin",
+        "Beredningsform":"Kapsel",
+        "Storlek":28.0,
+        "Apotekens inköpspris":38.05,
+        "Försäljningspris":95.05,
+        "Inköpspris per minsta enhet":1.36,
+        "Försäljningspris per minsta enhet":3.39,
+        "NPL ID":20170531000061,
+        "NPL pack ID":20171027100616,
+        "Ursprung":"Generics",
+        "Företag":"Glenmark Pharmaceuticals Nordic AB",
         "Utbytesgrupps ID":112144
     },
     {
@@ -20806,25 +20806,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Brinzolamid\/Brimonidin Zentiva",
-        "Varunummer":491862,
-        "Styrka":"10 mg\/ml + 2 mg\/ml",
-        "Förpackningsstorleksgrupp":"M15",
-        "Substans":"Brinzolamid + brimonidin",
-        "Beredningsform":"Ögondroppar, suspension",
-        "Storlek":15.0,
-        "Apotekens inköpspris":129.5,
-        "Försäljningspris":192.28,
-        "Inköpspris per minsta enhet":8.63,
-        "Försäljningspris per minsta enhet":12.82,
-        "NPL ID":20220725000107,
-        "NPL pack ID":20230103100053,
-        "Ursprung":"Generics",
-        "Företag":"Zentiva Denmark ApS",
-        "Utbytesgrupps ID":112257
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Zolbrym",
         "Varunummer":381959,
         "Styrka":"10 mg\/ml + 2 mg\/ml",
@@ -20843,7 +20824,7 @@
         "Utbytesgrupps ID":112257
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Brinzolamide\/Brimonidine STADA",
         "Varunummer":440521,
         "Styrka":"10 mg\/ml + 2 mg\/ml",
@@ -20862,7 +20843,7 @@
         "Utbytesgrupps ID":112257
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"SIMBRINZA",
         "Varunummer":387012,
         "Styrka":"10 mg\/ml + 2 mg\/ml",
@@ -20878,6 +20859,25 @@
         "NPL pack ID":20131021100371,
         "Ursprung":"Original",
         "Företag":"Novartis Sverige AB",
+        "Utbytesgrupps ID":112257
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Brinzolamid\/Brimonidin Zentiva",
+        "Varunummer":491862,
+        "Styrka":"10 mg\/ml + 2 mg\/ml",
+        "Förpackningsstorleksgrupp":"M15",
+        "Substans":"Brinzolamid + brimonidin",
+        "Beredningsform":"Ögondroppar, suspension",
+        "Storlek":15.0,
+        "Apotekens inköpspris":129.5,
+        "Försäljningspris":192.28,
+        "Inköpspris per minsta enhet":8.63,
+        "Försäljningspris per minsta enhet":12.82,
+        "NPL ID":20220725000107,
+        "NPL pack ID":20230103100053,
+        "Ursprung":"Generics",
+        "Företag":"Zentiva Denmark ApS",
         "Utbytesgrupps ID":112257
     },
     {
@@ -40813,25 +40813,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Entecavir Accord",
-        "Varunummer":375861,
-        "Styrka":"0,5 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Entekavir",
-        "Beredningsform":"Tablett",
-        "Storlek":30.0,
-        "Apotekens inköpspris":217.0,
-        "Försäljningspris":282.85,
-        "Inköpspris per minsta enhet":7.23,
-        "Försäljningspris per minsta enhet":9.43,
-        "NPL ID":20160723000030,
-        "NPL pack ID":20160825100577,
-        "Ursprung":"Generics",
-        "Företag":"Accord Healthcare AB",
-        "Utbytesgrupps ID":111607
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Entecavir Amarox",
         "Varunummer":535449,
         "Styrka":"0,5 mg",
@@ -40850,7 +40831,7 @@
         "Utbytesgrupps ID":111607
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Entecavir STADA",
         "Varunummer":30089,
         "Styrka":"0,5 mg",
@@ -40866,6 +40847,25 @@
         "NPL pack ID":20160812100276,
         "Ursprung":"Generics",
         "Företag":"STADA Nordic ApS",
+        "Utbytesgrupps ID":111607
+    },
+    {
+        "Status":"R2",
+        "Produktnamn":"Entecavir Sandoz",
+        "Varunummer":438818,
+        "Styrka":"0,5 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Entekavir",
+        "Beredningsform":"Tablett",
+        "Storlek":30.0,
+        "Apotekens inköpspris":1755.44,
+        "Försäljningspris":1860.58,
+        "Inköpspris per minsta enhet":58.51,
+        "Försäljningspris per minsta enhet":62.02,
+        "NPL ID":20160705000010,
+        "NPL pack ID":20160811100062,
+        "Ursprung":"Generics",
+        "Företag":"Sandoz A\/S",
         "Utbytesgrupps ID":111607
     },
     {
@@ -40885,6 +40885,25 @@
         "NPL pack ID":20100921100071,
         "Ursprung":"ParallelDistribution",
         "Företag":"Orifarm AB",
+        "Utbytesgrupps ID":111607
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Entecavir Accord",
+        "Varunummer":375861,
+        "Styrka":"0,5 mg",
+        "Förpackningsstorleksgrupp":"T18",
+        "Substans":"Entekavir",
+        "Beredningsform":"Tablett",
+        "Storlek":30.0,
+        "Apotekens inköpspris":217.0,
+        "Försäljningspris":282.85,
+        "Inköpspris per minsta enhet":7.23,
+        "Försäljningspris per minsta enhet":9.43,
+        "NPL ID":20160723000030,
+        "NPL pack ID":20160825100577,
+        "Ursprung":"Generics",
+        "Företag":"Accord Healthcare AB",
         "Utbytesgrupps ID":111607
     },
     {
@@ -40961,25 +40980,6 @@
         "NPL pack ID":20161117100350,
         "Ursprung":"Generics",
         "Företag":"Viatris AB",
-        "Utbytesgrupps ID":111607
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Entecavir Sandoz",
-        "Varunummer":438818,
-        "Styrka":"0,5 mg",
-        "Förpackningsstorleksgrupp":"T18",
-        "Substans":"Entekavir",
-        "Beredningsform":"Tablett",
-        "Storlek":30.0,
-        "Apotekens inköpspris":1755.44,
-        "Försäljningspris":1860.58,
-        "Inköpspris per minsta enhet":58.51,
-        "Försäljningspris per minsta enhet":62.02,
-        "NPL ID":20160705000010,
-        "NPL pack ID":20160811100062,
-        "Ursprung":"Generics",
-        "Företag":"Sandoz A\/S",
         "Utbytesgrupps ID":111607
     },
     {
@@ -96863,25 +96863,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Tasigna®",
-        "Varunummer":43260,
-        "Styrka":"200 mg (Grupp A)",
-        "Förpackningsstorleksgrupp":"T24",
-        "Substans":"Nilotinib",
-        "Beredningsform":"Kapsel",
-        "Storlek":120.0,
-        "Apotekens inköpspris":3800.0,
-        "Försäljningspris":3956.25,
-        "Inköpspris per minsta enhet":31.67,
-        "Försäljningspris per minsta enhet":32.97,
-        "NPL ID":20061122000082,
-        "NPL pack ID":20230824100099,
-        "Ursprung":"ParallelDistribution",
-        "Företag":"Medartuum AB",
-        "Utbytesgrupps ID":111779
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Nilotinib Accord",
         "Varunummer":72937,
         "Styrka":"200 mg (Grupp A)",
@@ -96900,7 +96881,7 @@
         "Utbytesgrupps ID":111779
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Nilotinib Zentiva",
         "Varunummer":545595,
         "Styrka":"200 mg (Grupp A)",
@@ -96919,7 +96900,7 @@
         "Utbytesgrupps ID":111779
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Nilotinib Teva",
         "Varunummer":593592,
         "Styrka":"200 mg (Grupp A)",
@@ -96935,6 +96916,25 @@
         "NPL pack ID":20240624100043,
         "Ursprung":"Generics",
         "Företag":"Teva Sweden AB",
+        "Utbytesgrupps ID":111779
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Tasigna®",
+        "Varunummer":43260,
+        "Styrka":"200 mg (Grupp A)",
+        "Förpackningsstorleksgrupp":"T24",
+        "Substans":"Nilotinib",
+        "Beredningsform":"Kapsel",
+        "Storlek":120.0,
+        "Apotekens inköpspris":3800.0,
+        "Försäljningspris":3956.25,
+        "Inköpspris per minsta enhet":31.67,
+        "Försäljningspris per minsta enhet":32.97,
+        "NPL ID":20061122000082,
+        "NPL pack ID":20230824100099,
+        "Ursprung":"ParallelDistribution",
+        "Företag":"Medartuum AB",
         "Utbytesgrupps ID":111779
     },
     {
