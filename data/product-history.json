@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:14:12.647177+00:00",
+  "generatedAt": "2026-12-23T11:59:00.854188+00:00",
   "months": [
     2701,
     2612,
@@ -54448,7 +54448,7 @@
               "start_text": "2026-11-27",
               "end_text": "2027-01-08 (Prognos)",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
-              "alternatives_info": "Utbytbara läkemedel: Apixaban Zentiva, Apixaban Orion, Apixaban Medical Valley, Apixaban Glenmark, Apixaban Teva, Apixaban Sandoz, Apixaban STADA, Apixaban Viatris, Apixaban Krka, Apixaban Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nApixaban Teva - Blister, 100 x 1 tabletter (endos)\nApixaban Accord - Blister, 100 tabletter\nApixaban Sandoz - Blister, 100 tabletter\nApixaban STADA - Blister, 100 tabletter\nApixaban Krka - Blister, 100 tabletter\nApixaban Zentiva - Blister, 100 tabletter\nApixaban Orion - Blister, 100 tabletter\nApixaban Glenmark - Blister, 100 x 1 tabletter (endos)\nApixaban Teva - Burk, 100 tabletter (utan bomull)\n\nAlternativ förpackning: Eliquis - Blister, 14 tabletter\nEliquis - Blister, 168 tabletter\nEliquis - Blister, 56 tabletter\nEliquis - Blister, 28 tabletter\nEliquis - Blister, 168 tabletter (PD: Abacus Medicine A/S)",
+              "alternatives_info": "Utbytbara läkemedel: Apixaban Zentiva, Apixaban Orion, Apixaban Medical Valley, Apixaban Reddy, Apixaban Glenmark, Apixaban Teva, Apixaban Accord, Apixaban Sandoz, Apixaban STADA, Apixaban Viatris, Apixaban Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nApixaban Teva - Blister, 100 x 1 tabletter (endos)\nApixaban Accord - Blister, 100 tabletter\nApixaban Sandoz - Blister, 100 tabletter\nApixaban STADA - Blister, 100 tabletter\nApixaban Krka - Blister, 100 tabletter\nApixaban Zentiva - Blister, 100 tabletter\nApixaban Orion - Blister, 100 tabletter\nApixaban Reddy - Blister, 100 tabletter\nApixaban Glenmark - Blister, 100 x 1 tabletter (endos)\nApixaban Teva - Burk, 100 tabletter (utan bomull)\n\nAlternativ förpackning: Eliquis - Blister, 14 tabletter\nEliquis - Blister, 168 tabletter\nEliquis - Blister, 56 tabletter\nEliquis - Blister, 28 tabletter\nEliquis - Blister, 168 tabletter (PD: Abacus Medicine A/S)",
               "updated_at": "2026-12-11"
             }
           ],
@@ -105604,7 +105604,7 @@
               "start_date": "2026-11-15",
               "end_date": "2026-12-23",
               "start_text": "2026-11-15",
-              "end_text": "2026-12-23 (Prognos)",
+              "end_text": "2026-12-23",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Imurel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nImurel - Blister, 50 tabletter",
               "updated_at": "2026-12-14"
@@ -161779,7 +161779,7 @@
               "start_text": "2027-02-26 (Prognos)",
               "end_text": "2027-05-07 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Bluefish, Buprenorphine Orifarm, Buprenorphine Sandoz, Buprenorphine G.L. Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Bluefish - Blister, 7 tabletter\nBuprenorphine Orifarm - Blister, 7 tabletter (Pågående restsituation)\nBuprenorphine G.L. Pharma - Blister, 7 tabletter (plast/Al)\nBuprenorphine Sandoz - Blister, 7 tabletter\n\nAlternativ förpackning: Buprenorfin Actavis - Blister, 28 resoribletter  (Al)",
+              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Bluefish, Buprenorphine Orifarm, Buprenorphine Sandoz, Buprenorphine G.L. Pharma.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Bluefish - Blister, 7 tabletter\nBuprenorphine Orifarm - Blister, 7 tabletter\nBuprenorphine G.L. Pharma - Blister, 7 tabletter (plast/Al)\nBuprenorphine Sandoz - Blister, 7 tabletter\n\nAlternativ förpackning: Buprenorfin Actavis - Blister, 28 resoribletter  (Al)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -162244,19 +162244,7 @@
           "company": "Orifarm Generics AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-07-01",
-              "end_date": "2026-12-31",
-              "start_text": "2026-07-01",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Buprenorphine G.L. Pharma, Buprenorphine Bluefish, Buprenorphine Sandoz, Buprenorfin Actavis.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine G.L. Pharma - Blister, 7 tabletter (plast/Al)\nBuprenorphine Bluefish - Blister, 7 tabletter\nBuprenorfin Actavis - Blister, 7 resoribletter  (Al) (Kommande restsituation)\nBuprenorphine Sandoz - Blister, 7 tabletter\n\nAlternativ förpackning: Buprenorphine Orifarm - Blister, 28 tabletter",
-              "updated_at": "2026-05-26"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -165730,7 +165718,7 @@
               "start_text": "2026-09-30",
               "end_text": "2027-01-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Sandoz, Norspan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Sandoz - Påse, 12 plåster\nNorspan - Påse, 12 plåster\n\nAlternativ förpackning: Buprenorphine STADA - Påse, 4 x 1 plåster (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Buprenorphine Sandoz, Norspan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Sandoz - Påse, 12 plåster\nNorspan - Påse, 12 plåster (Kommande restsituation)\n\nAlternativ förpackning: Buprenorphine STADA - Påse, 4 x 1 plåster (Pågående restsituation)",
               "updated_at": "2026-11-20"
             }
           ],
@@ -165993,7 +165981,19 @@
           "company": "Mundipharma AB",
           "origin": "Original",
           "packaging": "Påse",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2027-01-15",
+              "end_date": "2027-02-02",
+              "start_text": "2027-01-15 (Prognos)",
+              "end_text": "2027-02-02 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Buprenorphine STADA, Buprenorphine Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBuprenorphine Sandoz - Påse, 12 plåster\nBuprenorphine STADA - Påse, 12 x 1 plåster (Pågående restsituation)",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -198364,12 +198364,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-10-01",
-              "end_date": "2027-03-01",
+              "end_date": "2027-08-01",
               "start_text": "2026-10-01",
-              "end_text": "2027-03-01 (Prognos)",
+              "end_text": "2027-08-01 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Citalopram Teva, Citalopram Orion, Citalopram Orion (parallellimporterat av Ebb Medical AB), Citalopram Sandoz, Cipramil.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCipramil - Blister, 98 tabletter\nCitalopram Sandoz - Burk, 105 tabletter\nCitalopram Teva - Blister, 100 tabletter\nCitalopram Orion - Burk, 100 tabletter",
-              "updated_at": "2026-10-05"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -213033,12 +213033,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-09-16",
-              "end_date": "2027-01-28",
+              "end_date": "2027-03-11",
               "start_text": "2025-09-16",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-03-11 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Darunavir Accord, Darunavir Amarox, Darunavir STADA, Darunavir Glenmark.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 60 tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 60 tabletter\nDarunavir Amarox - Burk, 60 tabletter\nDarunavir Glenmark - Burk, 60 tabletter (Pågående restsituation)",
-              "updated_at": "2026-11-10"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -214658,12 +214658,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-06-10",
-              "end_date": "2026-12-24",
+              "end_date": "2027-03-11",
               "start_text": "2025-06-10",
-              "end_text": "2026-12-24 (Prognos)",
+              "end_text": "2027-03-11 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Darunavir STADA, Darunavir Glenmark, Darunavir Amarox, Darunavir Accord, Darunavir Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDarunavir STADA - Burk, 30 tabletter\nDarunavir Medical Valley - Burk, 30 tabletter (Pågående restsituation)\nDarunavir Glenmark - Burk, 30 tabletter (Pågående restsituation)\nDarunavir Accord - Burk, 30 tabletter\nDarunavir Amarox - Burk, 30 tabletter",
-              "updated_at": "2026-11-25"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -239014,7 +239014,19 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2028-05-31",
+              "end_date": "",
+              "start_text": "2028-05-31 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Velavel, Azalia, Desogestrel Sandoz, Vinelle, Cerazette, Ceranor.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nCerazette - Blister, 6 x 28 tabletter (kalenderförpackning)\nDesogestrel Sandoz - Blister, 6 x 28 tabletter\nAzalia - Blister, 6 x 28 tabletter\nVinelle - Blister, 6 x 28 tabletter (kalenderförpackning)\nVelavel - Blister, 6 x 28 tabletter (kalenderförpackning)\n\nAlternativ förpackning: Gestrina - Blister, 3 x 28 tabletter",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -268338,7 +268350,19 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2029-02-28",
+              "end_date": "",
+              "start_text": "2029-02-28 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Dronedaron Aristo, MULTAQ, Dronedarone STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMULTAQ - Blister, 100 x 1 tablett\nDronedarone STADA - Blister, 100 x 1 tablett (endos)\nDronedaron Aristo - Blister, 100 tabletter",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "R1",
@@ -292269,12 +292293,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-04-24",
-              "end_date": "2027-01-28",
+              "end_date": "2027-02-25",
               "start_text": "2025-04-24",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-02-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Enalapril Orion, Enalapril STADA, Enalapril Sandoz, Enalapril Accord, Enalapril Vitabalans, Enalapril Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEnalapril Teva - Blister, 100 tabletter\nEnalapril Sandoz - Blister, 100 tabletter\nEnalapril STADA - Blister, 105 tabletter\nEnalapril Orion - Burk, 100 tabletter (Pågående restsituation)\nEnalapril Accord - Blister, 100 tabletter\nEnalapril Vitabalans - Blister, 100 tabletter\n\nAlternativ förpackning: Enalapril Krka - Burk, 250 tabletter (Pågående restsituation)\nEnalapril Krka - Blister, 30 tabletter (Pågående restsituation)",
-              "updated_at": "2026-11-23"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -294206,12 +294230,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-10-15",
-              "end_date": "2027-01-22",
+              "end_date": "2027-03-25",
               "start_text": "2026-10-15",
-              "end_text": "2027-01-22 (Prognos)",
+              "end_text": "2027-03-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Enalapril Accord, Enalapril Teva, Enalapril Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Enalapril Krka - Blister, 100 tabletter\nEnalapril Krka - Blister, 30 tabletter",
-              "updated_at": "2026-10-05"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -295607,12 +295631,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-01-09",
-              "end_date": "2027-01-28",
+              "end_date": "2027-02-25",
               "start_text": "2026-01-09",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-02-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Enalapril Teva, Enalapril STADA, Enalapril Sandoz, Enalapril Accord, Enalapril Vitabalans.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEnalapril Accord - Blister, 30 tabletter\nEnalapril Vitabalans - Blister, 30 tabletter\n\nAlternativ förpackning: Enalapril Krka - Blister, 100 x 1 tabletter (endos) (Pågående restsituation)\nEnalapril Krka - Burk, 250 tabletter (Pågående restsituation)",
-              "updated_at": "2026-11-23"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -296246,12 +296270,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-09-10",
-              "end_date": "2027-01-28",
+              "end_date": "2027-02-25",
               "start_text": "2026-09-10",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-02-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Enalapril Teva, Enalapril Accord, Enalapril Vitabalans, Enalapril STADA, Enalapril Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEnalapril Accord - Blister, 100 tabletter\nEnalapril Teva - Blister, 100 tabletter\nEnalapril Sandoz - Blister, 100 tabletter\nEnalapril STADA - Blister, 105 tabletter\nEnalapril Vitabalans - Blister, 100 tabletter\n\nAlternativ förpackning: Enalapril Krka - Blister, 30 tabletter (Pågående restsituation)\nEnalapril Krka - Burk, 250 tabletter (Pågående restsituation)",
-              "updated_at": "2026-11-23"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -297357,12 +297381,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-05-10",
-              "end_date": "2027-01-28",
+              "end_date": "2027-03-25",
               "start_text": "2025-05-10",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-03-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Enalapril Teva, Enalapril STADA, Enalapril Sandoz, Enalapril Accord, Enalapril Vitabalans.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEnalapril Sandoz - Burk, 250 tabletter (dosdispensering)\n\nAlternativ förpackning: Enalapril Krka - Blister, 30 tabletter (Pågående restsituation)\nEnalapril Krka - Blister, 100 x 1 tabletter (endos) (Pågående restsituation)",
-              "updated_at": "2026-11-13"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -317956,12 +317980,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-09-18",
-              "end_date": "2026-12-28",
+              "end_date": "2027-01-27",
               "start_text": "2026-09-18",
-              "end_text": "2026-12-28 (Prognos)",
+              "end_text": "2027-01-27 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Escitalopram STADA, Escitalopram Teva, Escitalopram Teva (parallellimporterat av Ebb Medical AB), Escitalopram Bluefish, Escitalopram Krka, Cipralex.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEscitalopram Bluefish - Blister, 98 tabletter\nCipralex - Blister, 98 tabletter\nEscitalopram Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nEscitalopram STADA - Blister, 100 tabletter\nEscitalopram Teva - Blister, 100 tabletter\nEscitalopram Krka - Blister, 100 tabletter",
-              "updated_at": "2026-12-03"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -473731,19 +473755,7 @@
           "company": "Navamedic AB",
           "origin": "Original",
           "packaging": "Burk",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-30",
-              "end_date": "2026-12-31",
-              "start_text": "2026-11-30",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Oväntat stor efterfrågan på läkemedlet",
-              "alternatives_info": "Inte utbytbart\n\nAlternativ förpackning: Imdur - Blister, 98 tabletter (kalenderförpackning)",
-              "updated_at": "2026-11-30"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2502": {
               "status": "NEJ",
@@ -546529,7 +546541,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord, Quetiapine Teva, Seroquel Depot, Quetiapin Hexal, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Teva - Blister, 30 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Accord - Blister, 30 tabletter (plast/Al)\nQuetiapin Krka - Blister, 30 tabletter\nQuetiapin Medical Valley - Blister, 30 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Accord, Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Seroquel Depot.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 30 tabletter\nQuetiapine Accord - Blister, 30 tabletter (plast/Al)\nQuetiapin Medical Valley - Blister, 30 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 30 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -547397,7 +547409,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord, Quetiapine Teva, Seroquel Depot, Quetiapin Hexal, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Accord, Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Seroquel Depot.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -547563,7 +547575,7 @@
               "start_text": "2025-06-10",
               "end_text": "2026-11-05",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord, Quetiapine Teva, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Accord, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Seroquel Depot, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-07-30"
             }
           ],
@@ -548631,7 +548643,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Quetiapin Medical Valley, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 60 tabletter\nQuetiapine Accord - Blister, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Biquetan - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 60 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 60 tabletter\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Bijon - Blister, 60 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Biquetan - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -548977,7 +548989,7 @@
               "start_text": "2023-06-27",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 60 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 60 tabletter\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 60 tabletter\nBiquetan - Blister, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Bijon - Blister, 60 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-08-18"
             }
           ],
@@ -549388,7 +549400,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Quetiapin Medical Valley, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Biquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Biquetan - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -549554,7 +549566,7 @@
               "start_text": "2025-06-10",
               "end_text": "2027-03-10 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Seroquel Depot, Quetiapin Medical Valley, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -549874,7 +549886,7 @@
               "start_text": "2025-09-15",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-07-02"
             }
           ],
@@ -550040,7 +550052,7 @@
               "start_text": "2023-06-27",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-08-18"
             }
           ],
@@ -550386,7 +550398,7 @@
               "start_text": "2025-05-10",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapin Medical Valley, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-10-23"
             }
           ],
@@ -550563,7 +550575,7 @@
               "start_text": "2025-06-10",
               "end_text": "2027-02-23 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Seroquel Depot, Quetiapin Medical Valley, Quetiapine Accord, Quetiapin Krka, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -553653,7 +553665,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Seroquel Depot, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Biquetan - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Biquetan - Blister, 60 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -554235,7 +554247,7 @@
               "start_text": "2023-06-27",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 60 tabletter\nBiquetan - Blister, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Krka - Blister, 60 tabletter\nBiquetan - Blister, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Bijon - Blister, 60 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-08-18"
             }
           ],
@@ -554646,7 +554658,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Seroquel Depot, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Biquetan - Blister, 10 tabletter (Pågående restsituation)\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Biquetan - Blister, 10 tabletter (Pågående restsituation)\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -554812,7 +554824,7 @@
               "start_text": "2025-06-10",
               "end_text": "2027-04-07 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -555132,7 +555144,7 @@
               "start_text": "2024-12-06",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Krka, Quetiapine Accord, Quetiapine Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-07-02"
             }
           ],
@@ -555298,7 +555310,7 @@
               "start_text": "2023-06-27",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\n\nAlternativ förpackning: Quetiapine Accord - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapine Accord - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-08-18"
             }
           ],
@@ -555835,7 +555847,7 @@
               "start_text": "2025-06-10",
               "end_text": "2027-01-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapin Medical Valley, Quetiapin Krka, Quetiapine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Krka, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -557301,7 +557313,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapine Accord, Quetiapine Teva, Seroquel Depot, Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\n\nAlternativ förpackning: Biquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Krka, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Biquetan - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -557621,7 +557633,7 @@
               "start_text": "2025-01-31",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Biquetan, Quetiapine Accord, Quetiapine Teva, Seroquel Depot, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Krka, Seroquel Depot, Quetiapine Teva, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter",
               "updated_at": "2026-07-02"
             }
           ],
@@ -557787,7 +557799,7 @@
               "start_text": "2025-08-29",
               "end_text": "2027-02-26 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Biquetan, Quetiapine Teva, Seroquel Depot, Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapin Krka, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley, Biquetan.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter",
               "updated_at": "2026-09-30"
             }
           ],
@@ -558662,7 +558674,7 @@
               "start_text": "2025-10-23",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Seroquel Depot, Quetiapin Medical Valley, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapin Medical Valley - Burk, 60 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 60 tabletter (plast/Al)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 60 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 60 tabletter (plast/Al)\nQuetiapin Krka - Blister, 60 tabletter\nQuetiapin Medical Valley - Burk, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Bijon - Blister, 60 tabletter (parallellimporterat av UAB BIJON medica)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -558982,7 +558994,7 @@
               "start_text": "2025-09-15",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 60 tabletter (plast/Al)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 60 tabletter\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Biquetan, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 60 tabletter (plast/Al)\nQuetiapin Krka - Blister, 60 tabletter\nBiquetan - Blister, 60 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 60 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapine Bijon - Blister, 60 tabletter (parallellimporterat av UAB BIJON medica)",
               "updated_at": "2026-08-26"
             }
           ],
@@ -559547,7 +559559,7 @@
               "start_text": "2025-04-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Seroquel Depot, Quetiapin Medical Valley, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Biquetan - Blister, 10 tabletter (Pågående restsituation)\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Biquetan - Blister, 10 tabletter (Pågående restsituation)\nBiquetan - Blister, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-12-18"
             }
           ],
@@ -559713,7 +559725,7 @@
               "start_text": "2025-06-10",
               "end_text": "2027-03-23 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Seroquel Depot, Quetiapin Medical Valley, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley, Biquetan, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Krka - Blister, 100 tabletter\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapin Hexal - Burk, 120 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -560033,7 +560045,7 @@
               "start_text": "2025-01-15",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Hexal, Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Seroquel Depot, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Quetiapin Medical Valley - Burk, 60 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Hexal, Seroquel Depot, Quetiapine Teva, Biquetan, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSeroquel Depot - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Quetiapin Medical Valley - Burk, 60 tabletter (Pågående restsituation)",
               "updated_at": "2026-07-02"
             }
           ],
@@ -560533,7 +560545,7 @@
               "start_text": "2025-05-01",
               "end_text": "2027-04-30 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva, Quetiapin Krka, Quetiapine Accord, Quetiapin Medical Valley, Quetiapin Hexal, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Quetiapin Hexal, Quetiapine Teva, Quetiapin Medical Valley, Biquetan, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Accord - Blister, 100 tabletter (plast/Al)\nQuetiapin Krka - Blister, 100 tabletter\nQuetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)\nBiquetan - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter\nQuetiapin Medical Valley - Blister, 100 tabletter (Pågående restsituation)\nQuetiapine Teva - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)",
               "updated_at": "2026-10-23"
             }
           ],
@@ -560710,7 +560722,7 @@
               "start_text": "2026-11-01",
               "end_text": "2027-03-10 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Quetiapin Krka, Quetiapine Teva, Quetiapine Accord, Seroquel Depot, Quetiapin Medical Valley, Biquetan, Quetiapine Teva (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
+              "alternatives_info": "Utbytbara läkemedel: Quetiapine Teva (parallellimporterat av Ebb Medical AB), Quetiapine Bijon (parallellimporterat av UAB BIJON medica), Quetiapine Accord, Seroquel Depot, Quetiapine Teva, Quetiapin Medical Valley, Biquetan, Quetiapin Krka.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nQuetiapine Bijon - Blister, 120 tabletter (parallellimporterat av UAB BIJON medica)\n\nAlternativ förpackning: Quetiapin Hexal - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-11-10"
             }
           ],
@@ -569286,7 +569298,19 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2030-03-31",
+              "end_date": "",
+              "start_text": "2030-03-31 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Lamotrigin 1A Farma (parallellimporterat av Orifarm AB), Lamotrigin 1A Farma, Lamotrigin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Lamotrigin 1A Farma (parallellimporterat av 2care4 ApS), Lamotrigin 1A Farma (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nLamotrigin 1A Farma - Blister, 50 tabletter (parallellimporterat av Ebb Medical AB)\nLamotrigin 1A Farma - Blister, 50 tabletter (parallellimporterat av 2care4 ApS)\n\nAlternativ förpackning: Lamotrigin ratiopharm - Blister, 100 tabletter",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -630584,7 +630608,7 @@
               "start_text": "2025-09-01",
               "end_text": "2026-12-31 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
-              "alternatives_info": "Utbytbara läkemedel: Clarityn, Loratadin ABECE, Loratadin HEXAL, Loratadin Apofri, Loratadine Accord, Loratadin Orifarm, Loratadin Punkt, Loratadin ratiopharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nLoratadin ABECE - Blister, 30 tabletter\nLoratadin HEXAL - Blister, 30 tabl\nLoratadine Accord - Blister, 30 tabletter\nClarityn - Blister, 30 tabletter\nLoratadin Punkt - Blister, 30 tabletter\nLoratadin Apofri - Blister, 30 tabletter\nLoratadin Orifarm - Blister, 30 tabletter (Pågående restsituation)\nLoratadin ratiopharm - Blister, 30 tabletter\n\nAlternativ förpackning: Loratadin Holsten - Blister, 100 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Clarityn, Loratadin ABECE, Loratadin HEXAL, Loratadin Apofri, Loratadine Accord, Loratadin Orifarm, Loratadin Punkt, Loratadin ratiopharm.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nLoratadin ABECE - Blister, 30 tabletter\nLoratadin HEXAL - Blister, 30 tabl\nLoratadine Accord - Blister, 30 tabletter\nClarityn - Blister, 30 tabletter\nLoratadin Punkt - Blister, 30 tabletter\nLoratadin Apofri - Blister, 30 tabletter\nLoratadin Orifarm - Blister, 30 tabletter\nLoratadin ratiopharm - Blister, 30 tabletter\n\nAlternativ förpackning: Loratadin Holsten - Blister, 100 tabletter",
               "updated_at": "2026-08-25"
             }
           ],
@@ -764853,19 +764877,7 @@
           "company": "Sun Pharmaceutical Industries Europe B.V.",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-08-12",
-              "end_date": "2026-11-06",
-              "start_text": "2026-08-12",
-              "end_text": "2026-11-06",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Sandostatin (parallellimporterat av 2care4 ApS), Sandostatin (parallellimporterat av Ebb Medical AB), Oktreotid Campus, Sandostatin, Sandostatin (parallellimporterat av Abacus Medicine A/S).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSandostatin - Ampull, 5 x 1 ml (parallellimporterat av Abacus Medicine A/S)\nSandostatin - Ampull, 5 x 1 ml\nSandostatin - Ampull, 5 x 1 ml (parallellimporterat av Ebb Medical AB)\nOktreotid Campus - Ampull, 5 x 1 ml\nSandostatin - Ampull, 5 x 1 ml (parallellimporterat av 2care4 ApS)",
-              "updated_at": "2026-10-19"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -779677,12 +779689,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-09-18",
-              "end_date": "2026-12-29",
+              "end_date": "2027-01-28",
               "start_text": "2026-09-18",
-              "end_text": "2026-12-29 (Prognos)",
+              "end_text": "2027-01-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Olanzapin Ebb (parallellimporterat av Ebb Medical AB), Zalasta, Olanzapine Accord, Olanzapine Teva, Olanzapine Viatris.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nOlanzapin Ebb - Blister, 28 tabletter (parallellimporterat av Ebb Medical AB)\nZalasta - Blister, 28 tabletter\nOlanzapine Accord - Blister, 28 tabletter\nOlanzapine Viatris - Blister, 28 tabletter (Pågående restsituation)\nOlanzapine Teva - Blister, 28 tabletter (PD: 2care4 ApS)\nOlanzapine Viatris - Blister, 28 tabletter (PD: Abacus Medicine A/S)",
-              "updated_at": "2026-12-10"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -841121,7 +841133,19 @@
           "company": "Teva Sweden AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Försäljning kommer upphöra permanent",
+              "shortage_type": "Försäljning upphör permanent",
+              "start_date": "2027-05-31",
+              "end_date": "",
+              "start_text": "2027-05-31 (Prognos)",
+              "end_text": "Saknas",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Oxycodone/Naloxone G.L., Targiniq, Oxycodone/Naloxone STADA, Oxycodone/Naloxone Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTarginiq - Blister, 98 tabletter\nOxycodone/Naloxone STADA - Blister, 98 x 1 tabletter (endos)\nOxycodone/Naloxone G.L. - Blister, 98 tabletter\nOxycodone/Naloxone Sandoz - Blister, 98 x 1 tabletter (endos)",
+              "updated_at": "2026-12-21"
+            }
+          ],
           "history": {
             "2701": {
               "status": "R2",
@@ -842533,13 +842557,13 @@
             {
               "status": "Kommande restsituation",
               "shortage_type": "Restsituation",
-              "start_date": "2027-01-17",
-              "end_date": "2027-02-10",
-              "start_text": "2027-01-17 (Prognos)",
-              "end_text": "2027-02-10 (Prognos)",
+              "start_date": "2027-02-02",
+              "end_date": "2027-02-25",
+              "start_text": "2027-02-02 (Prognos)",
+              "end_text": "2027-02-25 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Oxycodone/Naloxone Nordic Drugs, Duoxona, Oxycodone/Naloxone G.L., Armoneve, Oxycodone/Naloxone STADA, Oxycodone/Naloxone Teva, Oxycodone/Naloxone Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nOxycodone/Naloxone Teva - Blister, 14 tabletter\nOxycodone/Naloxone G.L. - Blister, 14 tabletter\n\nAlternativ förpackning: Targiniq - Blister, 28 tabletter\nTarginiq - Blister, 98 tabletter\nTarginiq - Burk, 100 tabletter",
-              "updated_at": "2026-11-30"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -864902,13 +864926,13 @@
             {
               "status": "Försäljning kommer upphöra permanent",
               "shortage_type": "Försäljning upphör permanent",
-              "start_date": "2027-09-30",
+              "start_date": "2029-04-30",
               "end_date": "",
-              "start_text": "2027-09-30 (Prognos)",
+              "start_text": "2029-04-30 (Prognos)",
               "end_text": "Saknas",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Pantoprazol Krka, Pantoprazol Actavis, Pantoprazol Orion, Pantoprazol Sandoz, Pantoprazol Viatris, Pantoprazol Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Pantoprazol Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nPantoprazol Krka - Blister, 98 tabletter\nPantoprazol Viatris - Blister, 98 tabletter\nPantoprazol Orion - Burk, 100 tabletter\nPantoprazol Actavis - Burk, 100 tabletter (dosdispensering)\nPantoprazol Sandoz - Burk, 105 tabletter\nPantoprazol Sandoz - Burk, 100 tabletter\n\nAlternativ förpackning: Pantoprazole Teva - Blister, 56 tabletter",
-              "updated_at": "2026-08-12"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -947102,12 +947126,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-08-15",
-              "end_date": "2027-01-28",
+              "end_date": "2027-02-04",
               "start_text": "2026-08-15",
-              "end_text": "2027-01-28 (Prognos)",
+              "end_text": "2027-02-04 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Repaglinid Actavis, Repaglinid STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRepaglinid STADA - Blister, 90 tabletter\nRepaglinid Actavis - Blister, 90 tabletter (Pågående restsituation)\n\nAlternativ förpackning: Repaglinide Krka - Blister, 120 tabletter (Pågående restsituation)\n\nAlternativt läkemedel inom samma ATC-grupp: A10B Blodglukossänkande medel, exkl. insuliner",
-              "updated_at": "2026-10-19"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -955623,12 +955647,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-11-12",
-              "end_date": "2027-01-14",
+              "end_date": "2027-02-11",
               "start_text": "2026-11-12",
-              "end_text": "2027-01-14 (Prognos)",
+              "end_text": "2027-02-11 (Prognos)",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
               "alternatives_info": "Utbytbara läkemedel: Risperidon Orion, Risperidon Viatris, Risperidon Actavis, Risperidon STADA, Risperidon Sandoz, Risperidon 2care4 (parallellimporterat av 2care4 ApS), Risperidone Grindeks, Risperidon Actavis (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nRisperidon 2care4 - Blister, 100 tabletter (parallellimporterat av 2care4 ApS)\n\nAlternativ förpackning: Risperidon Krka - Blister, 60 tabletter",
-              "updated_at": "2026-11-12"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -1049154,12 +1049178,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-10-22",
-              "end_date": "2027-01-21",
+              "end_date": "2027-01-14",
               "start_text": "2026-10-22",
-              "end_text": "2027-01-21 (Prognos)",
+              "end_text": "2027-01-14 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Sitagliptin Accord, Sitagliptin Sandoz, Sitagliptin Teva, Sitagliptin Zentiva k.s., Sitagliptin STADA, Sitagliptin Medical Valley, Sitagliptin Viatris, Sitagliptin Glenmark, Sitagliptin Viatris Pharma, Sitagliptin Grindeks.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSitagliptin STADA - Burk, 100 tabletter\nSitagliptin Medical Valley - Blister, 98 tabletter\nSitagliptin Accord - Blister, 100 tabletter\nSitagliptin Glenmark - Blister, 98 tabletter\nSitagliptin Viatris Pharma - Blister, 98 tabletter\nSitagliptin Grindeks - Blister, 98 tabletter\nSitagliptin Sandoz - Blister, 98 x 1 tabletter (endos)\nSitagliptin Zentiva k.s. - Blister, 98 tabletter (PVC/PVDC//Al)\nSitagliptin Accord - Blister, 100 tabletter (Al)\n\nAlternativ förpackning: Sitagliptin Krka - Blister, 28 tabletter",
-              "updated_at": "2026-12-07"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -1091834,12 +1091858,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-06-23",
-              "end_date": "2027-01-01",
+              "end_date": "2027-03-25",
               "start_text": "2026-06-23",
-              "end_text": "2027-01-01 (Prognos)",
+              "end_text": "2027-03-25 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Palexia Depot, Tapentadol Depot STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTapentadol Depot STADA - Blister, 100 x 1 tabletter (endos)",
-              "updated_at": "2026-09-18"
+              "updated_at": "2026-12-22"
             }
           ],
           "history": {
@@ -1108492,7 +1108516,7 @@
               "start_text": "2026-12-06",
               "end_text": "2027-03-04 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir disoproxil STADA, Tenofovir Disoproxil Viatris, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir disoproxil STADA - Burk, 30 tabletter (Kommande restsituation)\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
+              "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir disoproxil STADA, Tenofovir Disoproxil Viatris, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir disoproxil STADA - Burk, 30 tabletter (Pågående restsituation)\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
               "updated_at": "2026-11-24"
             }
           ],
@@ -1108651,11 +1108675,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-23",
               "end_date": "2027-02-28",
-              "start_text": "2026-12-23 (Prognos)",
+              "start_text": "2026-12-23",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Utbytbara läkemedel: Tenofovir disoproxil Glenmark, Tenofovir Disoproxil Viatris, Tenofovir disoproxil Sandoz, Viread, Tendiore, Tenofovir disoproxil Accordpharma, Tenofovir disoproxil Teva.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nViread - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Medartuum AB)\nTenofovir disoproxil Teva - Burk, 30 tabletter\nTenofovir Disoproxil Viatris - Burk, 30 tabletter\nViread - Burk, 30 tabletter (PD: Abacus Medicine A/S)\nTenofovir disoproxil Sandoz - Burk, 30 tabletter (Pågående restsituation)\nTenofovir disoproxil Accordpharma - Blister, 30 x 1 tabletter (endos)\nTendiore - Blister, 30 tabletter\nTenofovir disoproxil Glenmark - Burk, 30 tabletter",
@@ -1128187,7 +1128211,19 @@
           "company": "Accord Healthcare AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-22",
+              "end_date": "2027-02-28",
+              "start_text": "2026-12-22",
+              "end_text": "2027-02-28 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.",
+              "updated_at": "2026-12-22"
+            }
+          ],
           "history": {
             "2510": {
               "status": "PV",
@@ -1130991,7 +1131027,19 @@
           "company": "Accord Healthcare AB",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-22",
+              "end_date": "2027-02-28",
+              "start_text": "2026-12-22",
+              "end_text": "2027-02-28 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.",
+              "updated_at": "2026-12-22"
+            }
+          ],
           "history": {
             "2510": {
               "status": "PV",
