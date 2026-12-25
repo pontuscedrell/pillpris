@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:01:50.976977+00:00",
+  "generatedAt": "2026-12-25T11:55:34.624487+00:00",
   "months": [
     2701,
     2612,
@@ -105597,19 +105597,7 @@
           "company": "Viatris AB",
           "origin": "Generics",
           "packaging": "Burk",
-          "shortages": [
-            {
-              "status": "Pågående restsituation",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-11-15",
-              "end_date": "2026-12-23",
-              "start_text": "2026-11-15",
-              "end_text": "2026-12-23",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Imurel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nImurel - Blister, 50 tabletter",
-              "updated_at": "2026-12-14"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2701": {
               "status": "PV",
@@ -210129,7 +210117,7 @@
               "start_date": "2026-03-19",
               "end_date": "2026-12-24",
               "start_text": "2026-03-19",
-              "end_text": "2026-12-24 (Prognos)",
+              "end_text": "2026-12-24",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Dabigatran etexilate Glenmark, Dabigatran etexilate Zentiva, Pradaxa, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion, Dabigatran Etexilate Accord, Dabigatran etexilate Teva, Dabigatran etexilate Medical Valley, Dabigatran etexilate STADA Nordic.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran etexilate Sandoz - Blister, 180 kapslar\nDabigatran etexilate Glenmark - Blister, 180 kapslar\nDabigatran etexilate Orion - Blister, 180 kapslar\nDabigatran Etexilate Accord - Blister, 180 kapslar (PD: Abacus Medicine A/S)\nDabigatran Etexilate Accord - Blister, 180 x 1 kapslar (endos)\nDabigatran etexilate Teva - Blister, 180 kapslar\nDabigatran etexilate Zentiva - Blister, 180 (3 x 60 x 1) kapslar (endos)\nDabigatran etexilate Medical Valley - Blister, 180 kapslar (Al)\nDabigatran etexilate Sandoz - Burk, 180 (3 x 60) kapslar (Pågående restsituation)\nDabigatran etexilate STADA Nordic - Blister, 180 (3 x 60 x 1) kapslar (endos)\n\nAlternativ förpackning: Dabigatran etexilate Krka - Blister, 60 x 1 kapslar (endos) (Kommande restsituation)",
               "updated_at": "2026-03-25"
@@ -867895,7 +867883,19 @@
           "company": "Haleon Denmark ApS",
           "origin": "Generics",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-22",
+              "end_date": "2027-01-21",
+              "start_text": "2026-12-22",
+              "end_text": "2027-01-21 (Prognos)",
+              "reason": "Oväntat stor efterfrågan på läkemedlet",
+              "alternatives_info": "Utbytbara läkemedel: Paracetamol Zentiva, Pamol, Paracetamol Orifarm, Paracetamol Krka, Alvedon Novum, Paracetamol ABECE, Paracetamol Punkt, Paracetamol Apofri, Paracetamol Medical Valley, Panodil, Paracetamol EQL Pharma, Paracut.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nParacetamol Punkt - Burk, 56 tabletter\nParacetamol Zentiva - Blister, 50 tabletter\nPanodil - Burk, 56 tabletter\n\nAlternativ förpackning: Alvedon - Blister, 100 tabletter\nAlvedon - Blister, 20 tabletter\nAlvedon - Burk, 105 tabletter\nAlvedon - Blister, 10 tabletter",
+              "updated_at": "2026-12-23"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -1128220,7 +1128220,7 @@
               "start_text": "2026-12-22",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.",
+              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad.https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2026-12-22"
             }
           ],
@@ -1131036,7 +1131036,7 @@
               "start_text": "2026-12-22",
               "end_text": "2027-02-28 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.",
+              "alternatives_info": "Utbytbara läkemedel:  För närvarande tillhandahålls inga utbytbara läkemedel.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativt läkemedel inom samma ATC-grupp: G04BD07 Tolterodin\n\nLicens: Läkemedelsverket har fattat beslut som tillåter apotek att expediera recept på oralt licensläkemedel innehållande tolterodin när generell licens finns beviljad.https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/forskrivning/tillstand-for-utlamnande-vid-generell-licens#hmainbody1\n\nFörskrivare kan vända sig till apotek för information om tillgång på läkemedel från annat land. Se även: https://lakemedelsverket.se/licens",
               "updated_at": "2026-12-22"
             }
           ],
@@ -1138514,7 +1138514,7 @@
               "start_date": "2026-03-25",
               "end_date": "2026-12-24",
               "start_text": "2026-03-25",
-              "end_text": "2026-12-24 (Prognos)",
+              "end_text": "2026-12-24",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
               "alternatives_info": "Utbytbara läkemedel: Tradolan Retard, Tramadol Retard Hexal, Dolatramyl, Tramadol Retard Actavis.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTradolan Retard - Blister, 20 tabletter\n\nAlternativ förpackning: Tramadol Retard Krka - Blister, 100 tabletter (Pågående restsituation)",
               "updated_at": "2026-03-25"
@@ -1187059,7 +1187059,19 @@
           "company": "Pierre Fabre Pharma Norden AB",
           "origin": "Original",
           "packaging": "",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Kommande restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-28",
+              "end_date": "2027-01-15",
+              "start_text": "2026-12-28 (Prognos)",
+              "end_text": "2027-01-15 (Prognos)",
+              "reason": "Oväntat stor efterfrågan på läkemedlet",
+              "alternatives_info": "Utbytbara läkemedel: Vinorelbine Orifarm, Vinorelbine Accord, Vinorelbine medac.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nVinorelbine Orifarm - Blister, 1 kapsel (Pågående restsituation)\nVinorelbine medac - Blister, 1 kapsel\nVinorelbine Accord - Blister, 1 kapsel (Pågående restsituation)",
+              "updated_at": "2026-12-22"
+            }
+          ],
           "history": {
             "2701": {
               "status": "PV",
@@ -1187222,7 +1187234,7 @@
               "start_text": "2026-10-30",
               "end_text": "2027-01-29 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Navelbine, Vinorelbine Orifarm, Vinorelbine medac.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nNavelbine - Blister, 1 kapsel\nVinorelbine Orifarm - Blister, 1 kapsel (Pågående restsituation)\nVinorelbine medac - Blister, 1 kapsel",
+              "alternatives_info": "Utbytbara läkemedel: Navelbine, Vinorelbine Orifarm, Vinorelbine medac.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nNavelbine - Blister, 1 kapsel (Kommande restsituation)\nVinorelbine Orifarm - Blister, 1 kapsel (Pågående restsituation)\nVinorelbine medac - Blister, 1 kapsel",
               "updated_at": "2026-08-28"
             }
           ],
@@ -1187442,7 +1187454,7 @@
               "start_text": "2026-10-01",
               "end_text": "2027-01-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Navelbine, Vinorelbine Accord, Vinorelbine medac.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nVinorelbine Accord - Blister, 1 kapsel (Pågående restsituation)\nNavelbine - Blister, 1 kapsel\nVinorelbine medac - Blister, 1 kapsel",
+              "alternatives_info": "Utbytbara läkemedel: Navelbine, Vinorelbine Accord, Vinorelbine medac.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nVinorelbine Accord - Blister, 1 kapsel (Pågående restsituation)\nNavelbine - Blister, 1 kapsel (Kommande restsituation)\nVinorelbine medac - Blister, 1 kapsel",
               "updated_at": "2026-12-08"
             }
           ],
