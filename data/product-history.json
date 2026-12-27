@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:54:59.760814+00:00",
+  "generatedAt": "2026-12-27T11:34:38.645266+00:00",
   "months": [
     2701,
     2612,
@@ -392586,14 +392586,6 @@
           "packaging": "",
           "shortages": [],
           "history": {
-            "2701": {
-              "status": "NEJ",
-              "price": 164.13
-            },
-            "2612": {
-              "status": "NEJ",
-              "price": 164.13
-            },
             "2611": {
               "status": "NEJ",
               "price": 164.13
