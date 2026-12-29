@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:17:03.971737+00:00",
+  "generatedAt": "2026-12-29T22:00:20.109813+00:00",
   "months": [
     2701,
     2612,
@@ -288144,7 +288144,7 @@
               "price": 2095.04
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 263.24
             },
             "2611": {
@@ -288464,7 +288464,7 @@
               "price": 2095.51
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 161.97
             },
             "2611": {
@@ -289118,7 +289118,7 @@
               "price": 191.77
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 202.12
             },
             "2611": {
@@ -289480,7 +289480,7 @@
               "price": 155.54
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 181.42
             },
             "2611": {
@@ -522691,7 +522691,7 @@
               "price": 159.75
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 130.39
             },
             "2611": {
@@ -559857,7 +559857,7 @@
               "price": 301.48
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 501.48
             },
             "2611": {
@@ -560177,7 +560177,7 @@
               "price": 491.75
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 369.49
             },
             "2611": {
@@ -560357,7 +560357,7 @@
               "price": 353.49
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 434.49
             },
             "2611": {
@@ -1016576,7 +1016576,7 @@
               "price": 177.28
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 537.38
             },
             "2611": {
@@ -1017060,7 +1017060,7 @@
               "price": 129.25
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 347.02
             },
             "2611": {
@@ -1017304,7 +1017304,7 @@
               "price": 113.49
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 348.48
             },
             "2611": {
@@ -1017766,7 +1017766,7 @@
               "price": 536.85
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 99.96
             },
             "2611": {
@@ -1017808,7 +1017808,7 @@
               "price": 147.0
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 102.0
             },
             "2611": {
@@ -1057269,14 +1057269,6 @@
           "packaging": "Blister",
           "shortages": [],
           "history": {
-            "2701": {
-              "status": "NEJ",
-              "price": 87.21
-            },
-            "2612": {
-              "status": "NEJ",
-              "price": 461.57
-            },
             "2611": {
               "status": "NEJ",
               "price": 461.57
@@ -1057412,6 +1057404,24 @@
             "2401": {
               "status": "NEJ",
               "price": 479.21
+            }
+          }
+        },
+        {
+          "vnr": "66312",
+          "name": "Sitagliptin/Metformin Glenmark",
+          "company": "Glenmark Pharmaceuticals Nordic AB",
+          "origin": "Generics",
+          "packaging": "",
+          "shortages": [],
+          "history": {
+            "2701": {
+              "status": "NEJ",
+              "price": 87.21
+            },
+            "2612": {
+              "status": "NEJ",
+              "price": 461.57
             }
           }
         },
