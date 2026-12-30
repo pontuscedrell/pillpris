@@ -476,25 +476,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Acetylcystein Viatris",
-        "Varunummer":159683,
-        "Styrka":"200 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Acetylcystein",
-        "Beredningsform":"Brustablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":51.12,
-        "Försäljningspris":109.49,
-        "Inköpspris per minsta enhet":0.51,
-        "Försäljningspris per minsta enhet":1.09,
-        "NPL ID":20060404000017,
-        "NPL pack ID":20070214100036,
-        "Ursprung":"Generics",
-        "Företag":"Viatris AB",
-        "Utbytesgrupps ID":112172
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Acetylcystein 1A Farma",
         "Varunummer":124116,
         "Styrka":"200 mg",
@@ -510,6 +491,25 @@
         "NPL pack ID":20060310100023,
         "Ursprung":"Generics",
         "Företag":"Sandoz A\/S",
+        "Utbytesgrupps ID":112172
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Acetylcystein Viatris",
+        "Varunummer":159683,
+        "Styrka":"200 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Acetylcystein",
+        "Beredningsform":"Brustablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":51.12,
+        "Försäljningspris":109.49,
+        "Inköpspris per minsta enhet":0.51,
+        "Försäljningspris per minsta enhet":1.09,
+        "NPL ID":20060404000017,
+        "NPL pack ID":20070214100036,
+        "Ursprung":"Generics",
+        "Företag":"Viatris AB",
         "Utbytesgrupps ID":112172
     },
     {
@@ -4789,25 +4789,6 @@
     },
     {
         "Status":"PV",
-        "Produktnamn":"Amlodipin Bluefish",
-        "Varunummer":567307,
-        "Styrka":"5 mg",
-        "Förpackningsstorleksgrupp":"T23",
-        "Substans":"Amlodipin",
-        "Beredningsform":"Tablett",
-        "Storlek":100.0,
-        "Apotekens inköpspris":6.78,
-        "Försäljningspris":60.49,
-        "Inköpspris per minsta enhet":0.07,
-        "Försäljningspris per minsta enhet":0.6,
-        "NPL ID":20060701000048,
-        "NPL pack ID":20060821100314,
-        "Ursprung":"Generics",
-        "Företag":"Bluefish Pharmaceuticals AB",
-        "Utbytesgrupps ID":707
-    },
-    {
-        "Status":"R1",
         "Produktnamn":"Amlodipine Teva",
         "Varunummer":164716,
         "Styrka":"5 mg",
@@ -4826,7 +4807,7 @@
         "Utbytesgrupps ID":707
     },
     {
-        "Status":"R2",
+        "Status":"R1",
         "Produktnamn":"Amlodipin Accord",
         "Varunummer":443793,
         "Styrka":"5 mg",
@@ -4845,7 +4826,7 @@
         "Utbytesgrupps ID":707
     },
     {
-        "Status":"Nej",
+        "Status":"R2",
         "Produktnamn":"Amlodipin Zentiva",
         "Varunummer":442567,
         "Styrka":"5 mg",
@@ -4861,6 +4842,25 @@
         "NPL pack ID":20220621100260,
         "Ursprung":"Generics",
         "Företag":"Zentiva Denmark ApS",
+        "Utbytesgrupps ID":707
+    },
+    {
+        "Status":"Nej",
+        "Produktnamn":"Amlodipin Bluefish",
+        "Varunummer":567307,
+        "Styrka":"5 mg",
+        "Förpackningsstorleksgrupp":"T23",
+        "Substans":"Amlodipin",
+        "Beredningsform":"Tablett",
+        "Storlek":100.0,
+        "Apotekens inköpspris":6.78,
+        "Försäljningspris":60.49,
+        "Inköpspris per minsta enhet":0.07,
+        "Försäljningspris per minsta enhet":0.6,
+        "NPL ID":20060701000048,
+        "NPL pack ID":20060821100314,
+        "Ursprung":"Generics",
+        "Företag":"Bluefish Pharmaceuticals AB",
         "Utbytesgrupps ID":707
     },
     {
@@ -18484,25 +18484,6 @@
         "NPL pack ID":20210604100035,
         "Ursprung":"Generics",
         "Företag":"Medical Valley Invest AB",
-        "Utbytesgrupps ID":111175
-    },
-    {
-        "Status":"Nej",
-        "Produktnamn":"Bisostad",
-        "Varunummer":589289,
-        "Styrka":"1,25 mg",
-        "Förpackningsstorleksgrupp":"T16",
-        "Substans":"Bisoprolol",
-        "Beredningsform":"Tablett",
-        "Storlek":20.0,
-        "Apotekens inköpspris":44.0,
-        "Försäljningspris":101.62,
-        "Inköpspris per minsta enhet":2.2,
-        "Försäljningspris per minsta enhet":5.08,
-        "NPL ID":20080404000022,
-        "NPL pack ID":20080602100388,
-        "Ursprung":"Generics",
-        "Företag":"STADA Nordic ApS",
         "Utbytesgrupps ID":111175
     },
     {

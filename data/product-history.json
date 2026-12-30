@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:00:20.109813+00:00",
+  "generatedAt": "2026-12-30T21:47:14.556791+00:00",
   "months": [
     2701,
     2612,
@@ -4641,7 +4641,7 @@
               "price": 136.49
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 114.49
             },
             "2611": {
@@ -4973,7 +4973,7 @@
               "price": 137.42
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 109.49
             },
             "2611": {
@@ -40033,7 +40033,7 @@
               "price": 62.22
             },
             "2612": {
-              "status": "R2",
+              "status": "R1",
               "price": 62.22
             },
             "2611": {
@@ -40397,7 +40397,7 @@
               "price": 137.95
             },
             "2612": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 60.49
             },
             "2611": {
@@ -41333,7 +41333,7 @@
               "price": 154.51
             },
             "2612": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 63.5
             },
             "2611": {
@@ -41499,7 +41499,7 @@
               "price": 61.49
             },
             "2612": {
-              "status": "R1",
+              "status": "PV",
               "price": 62.48
             },
             "2611": {
@@ -56904,7 +56904,19 @@
           "company": "Medical Valley Invest AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-12-31",
+              "start_text": "2026-12-29",
+              "end_text": "2027-12-31 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: EMEND, Aprepitant STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nEMEND - Blister, 1 kaps 125 mg + 2 kaps 80 mg (Kommande restsituation)\nAprepitant STADA - Blister, 1 kapsel 125 mg + 2 kapslar 80 mg (Pågående restsituation)\nEMEND - Blister, 1 kaps 125 mg + 2 kaps 80 mg (PD: Abacus Medicine A/S)",
+              "updated_at": "2026-12-29"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -78669,7 +78681,19 @@
           "company": "Glenmark Pharmaceuticals Nordic AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-04-21",
+              "start_text": "2026-12-29",
+              "end_text": "2027-04-21 (Prognos)",
+              "reason": "Ändring eller hinder i produktionsprocessen",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetin Medical Valley, Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al) (Pågående restsituation)\n\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 56 kapslar (plast/Al) (Pågående restsituation)",
+              "updated_at": "2026-12-29"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -78832,7 +78856,7 @@
               "start_text": "2026-07-02",
               "end_text": "2027-12-31 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Glenmark, Atomoxetine STADA, Atomoxetin Actavis, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al)",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Glenmark, Atomoxetine STADA, Atomoxetin Actavis, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al) (Pågående restsituation)",
               "updated_at": "2026-07-02"
             }
           ],
@@ -79489,7 +79513,7 @@
               "start_text": "2026-04-24",
               "end_text": "2027-01-29 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Medical Valley, Atomoxetine STADA, Atomoxetin Actavis, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 28 kapslar (plast/Al)",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Medical Valley, Atomoxetine STADA, Atomoxetin Actavis, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 28 kapslar (plast/Al) (Pågående restsituation)",
               "updated_at": "2026-06-29"
             }
           ],
@@ -84361,7 +84385,30 @@
           "company": "Glenmark Pharmaceuticals Nordic AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-03-24",
+              "start_text": "2026-12-29",
+              "end_text": "2027-03-24 (Prognos)",
+              "reason": "Kvalitetsdefekt eller att kraven på god tillverkningssed (GMP) inte uppfyllts",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetine Sandoz, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al)\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al)\n\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 56 kapslar (plast/Al) (Pågående restsituation)",
+              "updated_at": "2026-12-29"
+            },
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-03-26",
+              "start_text": "2026-12-29",
+              "end_text": "2027-03-26 (Prognos)",
+              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetine Sandoz, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al)\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al)\n\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 56 kapslar (plast/Al) (Pågående restsituation)",
+              "updated_at": "2026-12-29"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -85314,7 +85361,30 @@
           "company": "Glenmark Pharmaceuticals Nordic AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-03-26",
+              "start_text": "2026-12-29",
+              "end_text": "2027-03-26 (Prognos)",
+              "reason": "Kvalitetsdefekt eller att kraven på god tillverkningssed (GMP) inte uppfyllts",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetine Sandoz, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 28 kapslar (plast/Al) (Pågående restsituation)",
+              "updated_at": "2026-12-29"
+            },
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-03-26",
+              "start_text": "2026-12-29",
+              "end_text": "2027-03-26 (Prognos)",
+              "reason": "Kvalitetsdefekt eller att kraven på god tillverkningssed (GMP) inte uppfyllts",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetine Sandoz, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Atomoxetin Glenmark - Blister, 28 kapslar (plast/Al) (Pågående restsituation)",
+              "updated_at": "2026-12-29"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -85890,7 +85960,19 @@
           "company": "Glenmark Pharmaceuticals Nordic AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [],
+          "shortages": [
+            {
+              "status": "Pågående restsituation",
+              "shortage_type": "Restsituation",
+              "start_date": "2026-12-29",
+              "end_date": "2027-03-26",
+              "start_text": "2026-12-29",
+              "end_text": "2027-03-26 (Prognos)",
+              "reason": "Kvalitetsdefekt eller att kraven på god tillverkningssed (GMP) inte uppfyllts",
+              "alternatives_info": "Utbytbara läkemedel: Atomoxetin Actavis, Atomoxetine Sandoz, Atomoxetin Medical Valley, Atomoxetin Viatris, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Accord.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Actavis - Blister, 30 kapslar\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al)\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetine Accord - Blister, 28 kapslar (plast/Al) (Pågående restsituation)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al)",
+              "updated_at": "2026-12-29"
+            }
+          ],
           "history": {
             "2701": {
               "status": "NEJ",
@@ -86525,7 +86607,7 @@
               "start_text": "2023-11-01",
               "end_text": "2027-06-30 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Viktig information: Företaget har ej uppdaterat prognos slutdatum trots påminnelse från Läkemedelsverket\n\nUtbytbara läkemedel: Atomoxetin Viatris, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetin Glenmark, Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Sandoz, Atomoxetin Actavis.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al)\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al)\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar",
+              "alternatives_info": "Viktig information: Företaget har ej uppdaterat prognos slutdatum trots påminnelse från Läkemedelsverket\n\nUtbytbara läkemedel: Atomoxetin Viatris, Atomoxetin Medical Valley, Atomoxetin Ebb (parallellimporterat av Ebb Medical AB), Atomoxetin Glenmark, Atomoxetine STADA, Atomoxetin Orion, Atomoxetine Sandoz, Atomoxetin Actavis.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nAtomoxetin Orion - Blister, 28 kapslar\nAtomoxetine Sandoz - Blister, 28 kapslar (plast/Al)\nAtomoxetin Glenmark - Blister, 28 kapslar (plast/Al) (Pågående restsituation)\nAtomoxetin Medical Valley - Blister, 30 kapslar (Al)\nAtomoxetin Viatris - Blister, 28 kapslar\nAtomoxetine STADA - Blister, 30 kapslar\nAtomoxetin Actavis - Blister, 30 kapslar",
               "updated_at": "2026-08-13"
             }
           ],
@@ -120167,19 +120249,7 @@
           "company": "STADA Nordic ApS",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-12-29)",
-              "shortage_type": "Restsituation",
-              "start_date": "2026-03-10",
-              "end_date": "2026-12-31",
-              "start_text": "2026-03-10",
-              "end_text": "2026-12-31 (Prognos)",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Avregistreringsdatum: 2026-12-29\n\nUtbytbara läkemedel: Betahistin 2care4, Betahistin Abacus Medicine (parallellimporterat av Abacus Medicine A/S), Menisy, Betahistin Ebb (parallellimporterat av Ebb Medical AB).\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nMenisy - Blister, 100 tabletter\nBetahistin Ebb - Blister, 100 tabletter (parallellimporterat av Ebb Medical AB)\nBetahistin 2care4 - Burk, 100 tabletter\nBetahistin Abacus Medicine - Blister, 100 tabletter (parallellimporterat av Abacus Medicine A/S)",
-              "updated_at": "2026-02-10"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2611": {
               "status": "NEJ",
@@ -132322,14 +132392,6 @@
           "packaging": "Blister",
           "shortages": [],
           "history": {
-            "2701": {
-              "status": "NEJ",
-              "price": 101.62
-            },
-            "2612": {
-              "status": "NEJ",
-              "price": 101.62
-            },
             "2611": {
               "status": "NEJ",
               "price": 101.62
@@ -141020,7 +141082,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 9135.58
             },
             "2612": {
@@ -141224,7 +141286,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 9029.15
             },
             "2612": {
@@ -141378,7 +141440,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 9137.32
             },
             "2612": {
@@ -163465,7 +163527,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 271.39
             },
             "2612": {
@@ -163619,7 +163681,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 224.89
             },
             "2612": {
@@ -163939,7 +164001,7 @@
           ],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 270.94
             },
             "2612": {
@@ -166279,7 +166341,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 143.46
             },
             "2612": {
@@ -167084,7 +167146,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 550.18
             },
             "2612": {
@@ -167238,7 +167300,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 294.0
             },
             "2612": {
@@ -167392,7 +167454,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 550.18
             },
             "2612": {
@@ -167546,7 +167608,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 257.17
             },
             "2612": {
@@ -212094,12 +212156,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-03-26",
-              "end_date": "2026-12-31",
+              "end_date": "2027-01-22",
               "start_text": "2026-03-26",
-              "end_text": "2026-12-31 (Prognos)",
+              "end_text": "2027-01-22 (Prognos)",
               "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
               "alternatives_info": "Dispens: Dispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: \nhttps://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar, sammanfattning av beslut, giltigt fr.o.m. 2026-12-02 t.o.m. 2027-01-31_09001bee8540d491.pdf\n\nDispens beviljad för försäljning av läkemedlet i utländsk förpackning avsedd för den tyska marknaden. Dispensen gäller längst till och med 2027-01-31.\nLänk till sammanfattning av dispensbeslut: https://docetp.mpa.se/LMF/Dabigatran etexilate Medical Valley, Blister, 60 kapslar (Al), sammanfattning av beslut, giltigt fr.o.m. 2026-08-24 t.o.m. 2027-01-31_09001bee85259819.pdf\n\nUtbytbara läkemedel: Dabigatran Etexilate Accord, Dabigatran etexilate Glenmark, Dabigatran etexilate Sandoz, Dabigatran etexilate Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nDabigatran Etexilate Accord - Blister, 60 x 1 kapslar (endos) (Pågående restsituation)\nDabigatran etexilate Sandoz - Burk, 60 kapslar\nDabigatran etexilate Orion - Blister, 60 kapslar\nDabigatran etexilate Glenmark - Blister, 60 kapslar (Pågående restsituation)",
-              "updated_at": "2026-08-21"
+              "updated_at": "2026-12-29"
             }
           ],
           "history": {
@@ -310404,12 +310466,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2025-07-02",
-              "end_date": "2026-12-17",
+              "end_date": "2027-12-31",
               "start_text": "2025-07-02",
-              "end_text": "2026-12-17",
+              "end_text": "2027-12-31 (Prognos)",
               "reason": "Produktionsplanering eller begränsad produktionskapacitet",
               "alternatives_info": "Utbytbara läkemedel: Erlotinib STADA.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nErlotinib STADA - Blister, 30 x 1 tabletter",
-              "updated_at": "2026-06-15"
+              "updated_at": "2026-12-29"
             }
           ],
           "history": {
@@ -502989,7 +503051,7 @@
       "sub": "Kandesartancilexetil",
       "str": "4 mg",
       "form": "Tablett",
-      "size": "100",
+      "size": "98",
       "brands": [
         {
           "vnr": "548295",
@@ -503000,7 +503062,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 81.73
             },
             "2612": {
@@ -503154,7 +503216,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 75.87
             },
             "2612": {
@@ -503520,7 +503582,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 73.49
             },
             "2612": {
@@ -503674,7 +503736,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 77.31
             },
             "2612": {
@@ -503744,7 +503806,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 209.22
             },
             "2612": {
@@ -567542,7 +567604,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 613.49
             },
             "2612": {
@@ -568004,7 +568066,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 760.49
             },
             "2612": {
@@ -729565,7 +729627,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 171.07
             },
             "2612": {
@@ -729719,7 +729781,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 178.49
             },
             "2612": {
@@ -773910,7 +773972,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 220.96
             },
             "2612": {
@@ -898227,7 +898289,7 @@
           ],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 2513.05
             },
             "2612": {
@@ -898431,7 +898493,7 @@
           ],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 1906.25
             },
             "2612": {
@@ -898585,7 +898647,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 2118.38
             },
             "2612": {
@@ -898998,7 +899060,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 2919.83
             },
             "2612": {
@@ -899152,7 +899214,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 3546.25
             },
             "2612": {
@@ -899306,7 +899368,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "NEJ",
+              "status": "R2",
               "price": 4366.55
             },
             "2612": {
@@ -899460,7 +899522,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 4151.51
             },
             "2612": {
@@ -922711,7 +922773,7 @@
           ],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 134.36
             },
             "2612": {
@@ -924468,7 +924530,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 169.95
             },
             "2612": {
@@ -924632,7 +924694,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 173.29
             },
             "2612": {
@@ -1042601,11 +1042663,11 @@
           "packaging": "",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-12-30",
               "end_date": "2027-01-30",
-              "start_text": "2026-12-30 (Prognos)",
+              "start_text": "2026-12-30",
               "end_text": "2027-01-30 (Prognos)",
               "reason": "Kvalitetsdefekt eller att kraven på god tillverkningssed (GMP) inte uppfyllts",
               "alternatives_info": "Utbytbara läkemedel: Simvastatin Krka, Simvastatin Brown, Simvastatin Bluefish, Simvastatin Ebb (parallellimporterat av Ebb Medical AB), Simvastatin SUN, Simvastatin STADA, Simvastatin Sandoz.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nSimvastatin Sandoz - Burk, 250 tabletter (dosdispensering)\nSimvastatin Ebb - Blister, 250 tabletter (parallellimporterat av Ebb Medical AB)\n\nAlternativ förpackning: Simvastatin Teva - Blister, 100 tabletter",
@@ -1138478,12 +1138540,12 @@
               "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2026-03-25",
-              "end_date": "2026-12-24",
+              "end_date": "2028-02-01",
               "start_text": "2026-03-25",
-              "end_text": "2026-12-24",
+              "end_text": "2028-02-01 (Prognos)",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
               "alternatives_info": "Utbytbara läkemedel: Tradolan Retard, Tramadol Retard Hexal, Dolatramyl, Tramadol Retard Actavis.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nTradolan Retard - Blister, 20 tabletter\n\nAlternativ förpackning: Tramadol Retard Krka - Blister, 100 tabletter (Pågående restsituation)",
-              "updated_at": "2026-03-25"
+              "updated_at": "2026-12-29"
             }
           ],
           "history": {
@@ -1198998,7 +1199060,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R2",
+              "status": "R1",
               "price": 2337.78
             },
             "2612": {
@@ -1199772,7 +1199834,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "R1",
+              "status": "PV",
               "price": 1598.75
             },
             "2612": {
@@ -1199858,7 +1199920,7 @@
           "shortages": [],
           "history": {
             "2701": {
-              "status": "PV",
+              "status": "NEJ",
               "price": 1086.25
             },
             "2612": {
