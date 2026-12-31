@@ -1876,7 +1876,6 @@
     "str": "0,5 mg",
     "size": "100 st",
     "names": [
-      "Anagrelid Accordpharma",
       "Anagrelid Avansor",
       "Anagrelide Bluefish",
       "Anagrelide Glenmark",
@@ -1892,8 +1891,7 @@
       "46829",
       "522812",
       "550423",
-      "70715",
-      "82949"
+      "70715"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -3956,7 +3954,6 @@
       "Azelastin/Flutikason Teva",
       "Azelastine/Fluticasone Newbury",
       "Azelastine/Fluticasone Sandoz",
-      "Dymista",
       "Lutonaze",
       "Oriduo"
     ],
@@ -3966,7 +3963,6 @@
       "434302",
       "500146",
       "576374",
-      "584010",
       "80914"
     ],
     "packaging": [],
@@ -4587,11 +4583,9 @@
       "Bicalutamide Bluefish",
       "Bicalutamide Orion",
       "Bicalutamide Teva",
-      "Casodex",
       "Casodex®"
     ],
     "vnr": [
-      "110729",
       "128698",
       "134354",
       "136315",
@@ -5635,13 +5629,11 @@
     "str": "3 mg",
     "size": "50 st",
     "names": [
-      "Budesonid Orifarm",
       "Entocort",
       "Entocort®"
     ],
     "vnr": [
       "383345",
-      "446092",
       "547591",
       "55272",
       "60145"
@@ -5658,14 +5650,12 @@
     "size": "100 st",
     "names": [
       "Budesonid Medical Valley",
-      "Budesonid Orifarm",
       "Entocort",
       "Entocort®"
     ],
     "vnr": [
       "379891",
       "380329",
-      "405777",
       "411709",
       "423076",
       "517119",
@@ -5732,12 +5722,10 @@
     "str": "64 mikrogram/dos",
     "size": "120 st",
     "names": [
-      "Budesonid Orifarm",
       "Desonix",
       "Rhinocort® Aqua"
     ],
     "vnr": [
-      "188180",
       "29665",
       "448134",
       "458114",
@@ -7685,7 +7673,6 @@
     "str": "600 mg",
     "size": "60 st",
     "names": [
-      "Darunavir Accord",
       "Darunavir Amarox",
       "Darunavir Glenmark",
       "Darunavir Krka",
@@ -7696,7 +7683,6 @@
     ],
     "vnr": [
       "148170",
-      "166282",
       "182328",
       "383036",
       "39166",
@@ -7717,7 +7703,6 @@
     "str": "800 mg",
     "size": "30 st",
     "names": [
-      "Darunavir Accord",
       "Darunavir Amarox",
       "Darunavir Glenmark",
       "Darunavir Krka",
@@ -7728,7 +7713,6 @@
     "vnr": [
       "118278",
       "138902",
-      "459415",
       "470954",
       "493870",
       "65893",
@@ -12397,47 +12381,9 @@
     "vnr": [
       "134241",
       "183176",
-      "34313",
       "405823",
       "436603",
       "69332"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "113208",
-    "size_id": "T23",
-    "sub": "Ezetimib + simvastatin",
-    "form": "Tablett",
-    "str": "10 mg/20 mg",
-    "size": "100 st",
-    "names": [
-      "Ezetimib/Simvastatin Krka",
-      "Ezetimibe/Simvastatin Accord"
-    ],
-    "vnr": [
-      "446639",
-      "507334"
-    ],
-    "packaging": [],
-    "packagingMap": {}
-  },
-  {
-    "id": "113202",
-    "size_id": "T23",
-    "sub": "Ezetimib + simvastatin",
-    "form": "Tablett",
-    "str": "10 mg/40 mg",
-    "size": "100 st",
-    "names": [
-      "Ezetimib/Simvastatin Krka",
-      "Ezetimibe/Simvastatin Accord"
-    ],
-    "vnr": [
-      "418714",
-      "469751",
-      "506009"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -13227,7 +13173,6 @@
     "size": "16 st",
     "names": [
       "Fentanyl Lavipharm",
-      "Fentanyl Orifarm",
       "Fentanyl Orion",
       "Fentanyl Sandoz",
       "Fentanyl ratiopharm"
@@ -13236,8 +13181,7 @@
       "174495",
       "31049",
       "390793",
-      "40922",
-      "539116"
+      "40922"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -25137,7 +25081,6 @@
     "vnr": [
       "403706",
       "462455",
-      "520028",
       "537306"
     ],
     "packaging": [],
@@ -30359,7 +30302,6 @@
       "114527",
       "150175",
       "178554",
-      "181345",
       "384907",
       "395329",
       "397511",
@@ -30513,7 +30455,6 @@
       "187219",
       "189609",
       "371185",
-      "389845",
       "412581",
       "451383",
       "468086",
@@ -33372,12 +33313,10 @@
     "names": [
       "Ramipril Ebb",
       "Ramipril HEXAL",
-      "Ramipril Hexal",
       "Ramipril Krka",
       "Ramipril Teva"
     ],
     "vnr": [
-      "118079",
       "198365",
       "425379",
       "523676",
@@ -38563,13 +38502,11 @@
     "names": [
       "Tapentadol Depot Krka",
       "Tapentadol Depot Medical Valley",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "393600",
       "522570",
-      "555624",
       "90135"
     ],
     "packaging": [],
@@ -38585,13 +38522,11 @@
     "names": [
       "Tapentadol Depot Krka",
       "Tapentadol Depot Medical Valley",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "370378",
       "455005",
-      "591702",
       "74075"
     ],
     "packaging": [],
@@ -38607,13 +38542,11 @@
     "names": [
       "Tapentadol Depot Krka",
       "Tapentadol Depot Medical Valley",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "391325",
       "51503",
-      "57244",
       "84167"
     ],
     "packaging": [],
@@ -38647,14 +38580,12 @@
     "names": [
       "Tapentadol Depot Krka",
       "Tapentadol Depot Medical Valley",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "157056",
       "435894",
-      "443062",
-      "476692"
+      "443062"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -38668,11 +38599,9 @@
     "size": "30 st",
     "names": [
       "Tapentadol Depot Krka",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
-      "179323",
       "558047",
       "585838"
     ],
@@ -38723,14 +38652,12 @@
     "names": [
       "Tapentadol Depot Krka",
       "Tapentadol Depot Medical Valley",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "114945",
       "407356",
-      "432372",
-      "495915"
+      "432372"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -38744,13 +38671,11 @@
     "size": "30 st",
     "names": [
       "Tapentadol Depot Krka",
-      "Tapentadol Depot STADA",
-      "Tapimio Depot"
+      "Tapentadol Depot STADA"
     ],
     "vnr": [
       "167368",
-      "386936",
-      "436433"
+      "386936"
     ],
     "packaging": [],
     "packagingMap": {}
