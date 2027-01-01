@@ -662,7 +662,6 @@
     "size": "100 st",
     "names": [
       "Allopurinol Accord",
-      "Allopurinol Nordic Drugs",
       "Allopurinol Orifarm",
       "Allopurinol Orion",
       "Allopurinol Sandoz",
@@ -673,8 +672,7 @@
       "546698",
       "585747",
       "593183",
-      "596699",
-      "82479"
+      "596699"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -687,12 +685,10 @@
     "str": "100 mg",
     "size": "500 st",
     "names": [
-      "Allopurinol Nordic Drugs",
       "Allopurinol Orifarm"
     ],
     "vnr": [
-      "11579",
-      "125898"
+      "11579"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -722,7 +718,6 @@
     "size": "100 st",
     "names": [
       "Allopurinol Accord",
-      "Allopurinol Nordic Drugs",
       "Allopurinol Orifarm",
       "Allopurinol Orion",
       "Allopurinol Sandoz",
@@ -733,8 +728,7 @@
       "191506",
       "409111",
       "415262",
-      "548398",
-      "82487"
+      "548398"
     ],
     "packaging": [],
     "packagingMap": {}
@@ -747,12 +741,10 @@
     "str": "300 mg",
     "size": "500 st",
     "names": [
-      "Allopurinol Nordic Drugs",
       "Allopurinol Orifarm"
     ],
     "vnr": [
-      "11590",
-      "125880"
+      "11590"
     ],
     "packaging": [],
     "packagingMap": {}
