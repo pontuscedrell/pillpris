@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:56:48.885401+00:00",
+  "generatedAt": "2027-01-02T11:56:45.098626+00:00",
   "months": [
     2701,
     2612,
@@ -351857,19 +351857,7 @@
           "company": "Orifarm AB",
           "origin": "ParallelImport",
           "packaging": "",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-12-31)",
-              "shortage_type": "Restsituation",
-              "start_date": "2025-06-02",
-              "end_date": "",
-              "start_text": "2025-06-02",
-              "end_text": "Saknas",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Avregistreringsdatum: 2026-12-31\n\nFörsäljning upphör: Företaget slutar sälja detta läkemedel.\n\nInte utbytbart",
-              "updated_at": "Ingen ändring sedan 2025-11-13"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2611": {
               "status": "NEJ",
@@ -352715,19 +352703,7 @@
           "company": "Accord Healthcare AB",
           "origin": "Generics",
           "packaging": "Blister",
-          "shortages": [
-            {
-              "status": "Pågående restsituation (Avregistrerad 2026-12-31)",
-              "shortage_type": "Restsituation",
-              "start_date": "2024-03-19",
-              "end_date": "",
-              "start_text": "2024-03-19",
-              "end_text": "Saknas",
-              "reason": "Företaget har inte godkänt att Läkemedelsverket publicerar den angivna orsaken.",
-              "alternatives_info": "Avregistreringsdatum: 2026-12-31\n\nInte utbytbart",
-              "updated_at": "2026-09-23"
-            }
-          ],
+          "shortages": [],
           "history": {
             "2611": {
               "status": "NEJ",
@@ -617791,11 +617767,11 @@
           "packaging": "Blister",
           "shortages": [
             {
-              "status": "Kommande restsituation",
+              "status": "Pågående restsituation",
               "shortage_type": "Restsituation",
               "start_date": "2027-01-02",
               "end_date": "2028-01-03",
-              "start_text": "2027-01-02 (Prognos)",
+              "start_text": "2027-01-02",
               "end_text": "2028-01-03 (Prognos)",
               "reason": "Oväntat stor efterfrågan på läkemedlet",
               "alternatives_info": "Utbytbara läkemedel: Levofloxacin Orion.\n\nUtbytbara läkemedel med jämförbara förpackningar enligt TLV:\nFör närvarande tillhandahålls inga jämförbara förpackningar.\nAlternativ förpackning: Levofloxacin Krka - Blister, 10 tabletter\nLevofloxacin Krka - Blister, 7 tabletter",
